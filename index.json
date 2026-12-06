@@ -9,7 +9,7 @@
       "id": "microsoft/azure-skills/skills/entra-app-registration",
       "repo": "microsoft/azure-skills",
       "path": "skills/entra-app-registration",
-      "category": "identity",
+      "category": "entra",
       "source": "curated",
       "added": "2026-12-06",
       "reviewed": false,
@@ -51,13 +51,15 @@
           "review": false
         },
         "checked": "2026-12-06T05:44:14.656Z"
-      }
+      },
+      "note": "Microsoft official skill for app registrations, API permissions and MSAL OAuth integration.",
+      "hidden": false
     },
     {
       "id": "microsoft/azure-skills/skills/entra-agent-id",
       "repo": "microsoft/azure-skills",
       "path": "skills/entra-agent-id",
-      "category": "identity",
+      "category": "entra",
       "source": "curated",
       "added": "2026-12-06",
       "reviewed": false,
@@ -89,7 +91,9 @@
           "review": false
         },
         "checked": "2026-12-06T05:44:15.380Z"
-      }
+      },
+      "note": "Microsoft official skill for Entra Agent ID provisioning via Graph and OAuth token exchange.",
+      "hidden": false
     },
     {
       "id": "microsoft/skills/.github/plugins/azure-sdk-python/skills/azure-identity-py",
@@ -315,7 +319,9 @@
           "review": false
         },
         "checked": "2026-12-06T05:44:17.253Z"
-      }
+      },
+      "note": "Auth0 official skill covering login, tokens, MFA and passkey sign-in for app builders.",
+      "hidden": false
     },
     {
       "id": "wshobson/agents/plugins/developer-essentials/skills/auth-implementation-patterns",
@@ -453,7 +459,9 @@
           "review": false
         },
         "checked": "2026-12-06T05:44:19.324Z"
-      }
+      },
+      "note": "Reviews over-permissioned OAuth grants, which maps to Graph permission least-privilege audits.",
+      "hidden": false
     },
     {
       "id": "mukul975/Anthropic-Cybersecurity-Skills/skills/implementing-cisa-zero-trust-maturity-model",
@@ -2416,8 +2424,8 @@
       "id": "vinayaklatthe/microsoft-security-skills/skills/entra-workload-identity",
       "repo": "vinayaklatthe/microsoft-security-skills",
       "path": "skills/entra-workload-identity",
-      "category": "identity",
-      "source": "discovered",
+      "category": "entra",
+      "source": "curated",
       "added": "2026-12-06",
       "reviewed": false,
       "score": 26,
@@ -2442,7 +2450,9 @@
           "review": false
         },
         "checked": "2026-12-06T05:46:23.538Z"
-      }
+      },
+      "note": "Covers managed identities, service principals and federated credentials that replace client secrets.",
+      "hidden": false
     },
     {
       "id": "telagod/code-abyss/skills/architecting-security",
@@ -2484,8 +2494,8 @@
       "id": "vinayaklatthe/microsoft-security-skills/skills/macos-intune-baseline",
       "repo": "vinayaklatthe/microsoft-security-skills",
       "path": "skills/macos-intune-baseline",
-      "category": "identity",
-      "source": "discovered",
+      "category": "apple",
+      "source": "curated",
       "added": "2026-12-06",
       "reviewed": false,
       "score": 22,
@@ -2510,14 +2520,16 @@
           "review": false
         },
         "checked": "2026-12-06T05:46:22.425Z"
-      }
+      },
+      "note": "Covers Apple Business Manager enrollment, Platform SSO with Entra and FileVault, bridging Apple and Entra.",
+      "hidden": false
     },
     {
       "id": "vinayaklatthe/microsoft-security-skills/skills/entra-id",
       "repo": "vinayaklatthe/microsoft-security-skills",
       "path": "skills/entra-id",
-      "category": "identity",
-      "source": "discovered",
+      "category": "entra",
+      "source": "curated",
       "added": "2026-12-06",
       "reviewed": false,
       "score": 20,
@@ -2542,14 +2554,16 @@
           "review": false
         },
         "checked": "2026-12-06T05:46:20.761Z"
-      }
+      },
+      "note": "Broad Entra ID tenant, authentication methods and hybrid identity guidance that anchors the Entra content.",
+      "hidden": false
     },
     {
       "id": "vinayaklatthe/microsoft-security-skills/skills/entra-external-id",
       "repo": "vinayaklatthe/microsoft-security-skills",
       "path": "skills/entra-external-id",
-      "category": "identity",
-      "source": "discovered",
+      "category": "entra",
+      "source": "curated",
       "added": "2026-12-06",
       "reviewed": false,
       "score": 18,
@@ -2574,14 +2588,16 @@
           "review": false
         },
         "checked": "2026-12-06T05:46:21.608Z"
-      }
+      },
+      "note": "Covers Entra External ID customer identity and B2B guests, the successor to Azure AD B2C.",
+      "hidden": false
     },
     {
       "id": "vinayaklatthe/microsoft-security-skills/skills/agent-identity-governance",
       "repo": "vinayaklatthe/microsoft-security-skills",
       "path": "skills/agent-identity-governance",
-      "category": "identity",
-      "source": "discovered",
+      "category": "entra",
+      "source": "curated",
       "added": "2026-12-06",
       "reviewed": false,
       "score": 16,
@@ -2606,7 +2622,9 @@
           "review": false
         },
         "checked": "2026-12-06T05:46:25.274Z"
-      }
+      },
+      "note": "Covers lifecycle governance of AI agent and non-human identities in Entra.",
+      "hidden": false
     },
     {
       "id": "uphiago/recon-skills/redteam/m365-entra-attack",
@@ -2645,8 +2663,8 @@
       "id": "vinayaklatthe/microsoft-security-skills/skills/entra-id-protection",
       "repo": "vinayaklatthe/microsoft-security-skills",
       "path": "skills/entra-id-protection",
-      "category": "identity",
-      "source": "discovered",
+      "category": "entra",
+      "source": "curated",
       "added": "2026-12-06",
       "reviewed": false,
       "score": 14,
@@ -2671,14 +2689,16 @@
           "review": false
         },
         "checked": "2026-12-06T05:46:22.173Z"
-      }
+      },
+      "note": "Covers risk-based sign-in and user risk policies that pair with Conditional Access.",
+      "hidden": false
     },
     {
       "id": "vinayaklatthe/microsoft-security-skills/skills/conditional-access-mfa",
       "repo": "vinayaklatthe/microsoft-security-skills",
       "path": "skills/conditional-access-mfa",
-      "category": "identity",
-      "source": "discovered",
+      "category": "entra",
+      "source": "curated",
       "added": "2026-12-06",
       "reviewed": false,
       "score": 14,
@@ -2703,14 +2723,16 @@
           "review": false
         },
         "checked": "2026-12-06T05:46:23.298Z"
-      }
+      },
+      "note": "Gives a baseline Conditional Access policy set and MFA enforcement design for Entra tenants.",
+      "hidden": false
     },
     {
       "id": "vinayaklatthe/microsoft-security-skills/skills/passkeys-fido2",
       "repo": "vinayaklatthe/microsoft-security-skills",
       "path": "skills/passkeys-fido2",
-      "category": "identity",
-      "source": "discovered",
+      "category": "passkeys",
+      "source": "curated",
       "added": "2026-12-06",
       "reviewed": false,
       "score": 12,
@@ -2735,7 +2757,9 @@
           "review": false
         },
         "checked": "2026-12-06T05:46:21.304Z"
-      }
+      },
+      "note": "Covers Entra passkey and FIDO2 key rollout, the core topic of a passkeys-focused identity site.",
+      "hidden": false
     },
     {
       "id": "davidortinau/maui-skills/plugins/maui-skills/skills/maui-authentication",
@@ -2866,6 +2890,234 @@
         },
         "checked": "2026-12-06T05:46:21.022Z"
       }
+    },
+    {
+      "id": "vinayaklatthe/microsoft-security-skills/skills/entra-id-governance",
+      "repo": "vinayaklatthe/microsoft-security-skills",
+      "path": "skills/entra-id-governance",
+      "category": "entra",
+      "source": "curated",
+      "added": "2026-12-06",
+      "reviewed": false,
+      "note": "Covers access packages, access reviews and joiner-mover-leaver workflows for identity governance."
+    },
+    {
+      "id": "vinayaklatthe/microsoft-security-skills/skills/azure-pim",
+      "repo": "vinayaklatthe/microsoft-security-skills",
+      "path": "skills/azure-pim",
+      "category": "entra",
+      "source": "curated",
+      "added": "2026-12-06",
+      "reviewed": false,
+      "note": "Covers just-in-time PIM elevation for Entra and Azure roles, a core privileged-access control."
+    },
+    {
+      "id": "vinayaklatthe/microsoft-security-skills/skills/intune-device-mgmt",
+      "repo": "vinayaklatthe/microsoft-security-skills",
+      "path": "skills/intune-device-mgmt",
+      "category": "entra",
+      "source": "curated",
+      "added": "2026-12-06",
+      "reviewed": false,
+      "note": "Covers Intune enrollment and compliance policies that feed device signals into Conditional Access."
+    },
+    {
+      "id": "vinayaklatthe/microsoft-security-skills/skills/intune-app-protection",
+      "repo": "vinayaklatthe/microsoft-security-skills",
+      "path": "skills/intune-app-protection",
+      "category": "entra",
+      "source": "curated",
+      "added": "2026-12-06",
+      "reviewed": false,
+      "note": "Covers Intune MAM policies for protecting corporate data on BYOD iOS and Android devices."
+    },
+    {
+      "id": "vinayaklatthe/microsoft-security-skills/skills/azure-key-vault",
+      "repo": "vinayaklatthe/microsoft-security-skills",
+      "path": "skills/azure-key-vault",
+      "category": "secrets",
+      "source": "curated",
+      "added": "2026-12-06",
+      "reviewed": false,
+      "note": "Covers Key Vault secrets, certificates and rotation, matching certificate and secret expiry topics."
+    },
+    {
+      "id": "GoogleChromeLabs/passkey-skills-demo/.agents/skills/simplewebauthn",
+      "repo": "GoogleChromeLabs/passkey-skills-demo",
+      "path": ".agents/skills/simplewebauthn",
+      "category": "passkeys",
+      "source": "curated",
+      "added": "2026-12-06",
+      "reviewed": false,
+      "note": "Chrome team skill for building passkey registration and sign-in with SimpleWebAuthn."
+    },
+    {
+      "id": "terminalskills/skills/skills/webauthn",
+      "repo": "terminalskills/skills",
+      "path": "skills/webauthn",
+      "category": "passkeys",
+      "source": "curated",
+      "added": "2026-12-06",
+      "reviewed": false,
+      "note": "Builder skill for WebAuthn relying party implementation of passkeys."
+    },
+    {
+      "id": "terminalskills/skills/skills/oauth2-oidc",
+      "repo": "terminalskills/skills",
+      "path": "skills/oauth2-oidc",
+      "category": "identity",
+      "source": "curated",
+      "added": "2026-12-06",
+      "reviewed": false,
+      "note": "Builder skill for OAuth 2.0 and OIDC flows, the protocol layer under Entra and Okta sign-in."
+    },
+    {
+      "id": "terminalskills/skills/skills/keycloak",
+      "repo": "terminalskills/skills",
+      "path": "skills/keycloak",
+      "category": "identity",
+      "source": "curated",
+      "added": "2026-12-06",
+      "reviewed": false,
+      "note": "Covers Keycloak realm and client setup for self-hosted SSO."
+    },
+    {
+      "id": "g1joshi/agent-skills/skills/security/okta",
+      "repo": "g1joshi/agent-skills",
+      "path": "skills/security/okta",
+      "category": "identity",
+      "source": "curated",
+      "added": "2026-12-06",
+      "reviewed": false,
+      "note": "Covers Okta workforce SSO, SAML and API authorization servers."
+    },
+    {
+      "id": "mukul975/Anthropic-Cybersecurity-Skills/skills/implementing-passwordless-auth-with-microsoft-entra",
+      "repo": "mukul975/Anthropic-Cybersecurity-Skills",
+      "path": "skills/implementing-passwordless-auth-with-microsoft-entra",
+      "category": "passkeys",
+      "source": "curated",
+      "added": "2026-12-06",
+      "reviewed": false,
+      "note": "Walks through Entra passwordless deployment with FIDO2, Authenticator and Windows Hello."
+    },
+    {
+      "id": "mukul975/Anthropic-Cybersecurity-Skills/skills/implementing-saml-sso-with-okta",
+      "repo": "mukul975/Anthropic-Cybersecurity-Skills",
+      "path": "skills/implementing-saml-sso-with-okta",
+      "category": "identity",
+      "source": "curated",
+      "added": "2026-12-06",
+      "reviewed": false,
+      "note": "Walks through SAML 2.0 SSO setup with Okta as identity provider."
+    },
+    {
+      "id": "mukul975/Anthropic-Cybersecurity-Skills/skills/building-identity-governance-lifecycle-process",
+      "repo": "mukul975/Anthropic-Cybersecurity-Skills",
+      "path": "skills/building-identity-governance-lifecycle-process",
+      "category": "compliance",
+      "source": "curated",
+      "added": "2026-12-06",
+      "reviewed": false,
+      "note": "Designs IGA programs including Entra ID Governance, role mining and recertification."
+    },
+    {
+      "id": "mukul975/Anthropic-Cybersecurity-Skills/skills/implementing-azure-ad-privileged-identity-management",
+      "repo": "mukul975/Anthropic-Cybersecurity-Skills",
+      "path": "skills/implementing-azure-ad-privileged-identity-management",
+      "category": "entra",
+      "source": "curated",
+      "added": "2026-12-06",
+      "reviewed": false,
+      "note": "Step-by-step PIM configuration that converts standing admin roles to eligible ones."
+    },
+    {
+      "id": "dpearson2699/swift-ios-skills/skills/authentication",
+      "repo": "dpearson2699/swift-ios-skills",
+      "path": "skills/authentication",
+      "category": "apple",
+      "source": "curated",
+      "added": "2026-12-06",
+      "reviewed": false,
+      "note": "Covers Sign in with Apple and platform passkeys via AuthenticationServices on iOS."
+    },
+    {
+      "id": "rshankras/claude-code-apple-skills/skills/generators/auth-flow",
+      "repo": "rshankras/claude-code-apple-skills",
+      "path": "skills/generators/auth-flow",
+      "category": "apple",
+      "source": "curated",
+      "added": "2026-12-06",
+      "reviewed": false,
+      "note": "Generates Sign in with Apple, biometric and Keychain auth code for Apple apps."
+    },
+    {
+      "id": "bagelhole/devops-security-agent-skills/infrastructure/it/mdm-device-management",
+      "repo": "bagelhole/devops-security-agent-skills",
+      "path": "infrastructure/it/mdm-device-management",
+      "category": "apple",
+      "source": "curated",
+      "added": "2026-12-06",
+      "reviewed": false,
+      "note": "Covers MDM enrollment and policy enforcement for macOS and iOS fleets."
+    },
+    {
+      "id": "aradotso/security-skills/skills/macos-security-hardening",
+      "repo": "aradotso/security-skills",
+      "path": "skills/macos-security-hardening",
+      "category": "apple",
+      "source": "curated",
+      "added": "2026-12-06",
+      "reviewed": false,
+      "note": "Covers macOS firewall, privacy and security configuration hardening."
+    }
+  ],
+  "kits": [
+    {
+      "id": "entra-admin",
+      "name": "Entra admin kit",
+      "blurb": "Tenant baseline, Conditional Access, PIM, risk policies, app registrations and workload identities.",
+      "skills": [
+        "vinayaklatthe/microsoft-security-skills/skills/entra-id",
+        "vinayaklatthe/microsoft-security-skills/skills/conditional-access-mfa",
+        "vinayaklatthe/microsoft-security-skills/skills/azure-pim",
+        "vinayaklatthe/microsoft-security-skills/skills/entra-id-protection",
+        "microsoft/azure-skills/skills/entra-app-registration",
+        "vinayaklatthe/microsoft-security-skills/skills/entra-workload-identity"
+      ]
+    },
+    {
+      "id": "passkey-rollout",
+      "name": "Passkey rollout kit",
+      "blurb": "Plan the Entra rollout, then build passkey sign-in into your own apps.",
+      "skills": [
+        "vinayaklatthe/microsoft-security-skills/skills/passkeys-fido2",
+        "mukul975/Anthropic-Cybersecurity-Skills/skills/implementing-passwordless-auth-with-microsoft-entra",
+        "GoogleChromeLabs/passkey-skills-demo/.agents/skills/simplewebauthn",
+        "terminalskills/skills/skills/webauthn"
+      ]
+    },
+    {
+      "id": "apple-fleet",
+      "name": "Apple fleet kit",
+      "blurb": "Enroll, harden and sign in Macs and iPhones, with Platform SSO to Entra.",
+      "skills": [
+        "vinayaklatthe/microsoft-security-skills/skills/macos-intune-baseline",
+        "bagelhole/devops-security-agent-skills/infrastructure/it/mdm-device-management",
+        "aradotso/security-skills/skills/macos-security-hardening",
+        "dpearson2699/swift-ios-skills/skills/authentication"
+      ]
+    },
+    {
+      "id": "code-review",
+      "name": "Secure code review kit",
+      "blurb": "Review every change for vulnerabilities, threats and risky CI workflows.",
+      "skills": [
+        "getsentry/skills/skills/security-review",
+        "trailofbits/skills/plugins/differential-review/skills/differential-review",
+        "openai/skills/skills/.curated/security-threat-model",
+        "getsentry/skills/skills/gha-security-review"
+      ]
     }
   ]
 }

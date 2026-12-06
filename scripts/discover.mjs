@@ -13,9 +13,13 @@ const MIN_STARS = 10; // discovered skills only; curated entries skip this
 
 // Weighted terms. Identity first: it is the site's home turf.
 const TERMS = {
-  identity: ['entra', 'azure ad', 'active directory', 'conditional access', 'oauth', 'oidc', 'openid',
-    'saml', 'sso', 'single sign-on', 'mfa', 'passkey', 'webauthn', 'fido', 'iam', 'rbac',
-    'least privilege', 'identity', 'authentication', 'authorization', 'jwt', 'msal', 'okta',
+  // Listed first so ties go to the site's core topics.
+  entra: ['entra', 'azure ad', 'conditional access', 'intune', 'privileged identity', 'microsoft graph', 'msal'],
+  passkeys: ['passkey', 'webauthn', 'fido', 'passwordless', 'windows hello'],
+  apple: ['apple', 'macos', ' ios', 'iphone', 'jamf', 'mdm', 'swiftui', 'keychain', 'platform sso'],
+  identity: ['active directory', 'oauth', 'oidc', 'openid',
+    'saml', 'sso', 'single sign-on', 'mfa', 'iam', 'rbac',
+    'least privilege', 'identity', 'authentication', 'authorization', 'jwt', 'okta',
     'auth0', 'keycloak', 'service principal', 'managed identity', 'privileged access'],
   'zero-trust': ['zero trust', 'zero-trust', 'microsegmentation'],
   appsec: ['security review', 'vulnerab', 'owasp', 'injection', 'xss', 'sast', 'semgrep', 'codeql',
@@ -220,7 +224,9 @@ function test() {
   assert(fm['allowed-tools'].join() === 'Read,Bash', 'frontmatter list');
   const w = frontmatter("---\nname: x\ndescription: 'Configures Entra\n  Conditional Access policies.'\nlicense: MIT\n---");
   assert(w.description === 'Configures Entra Conditional Access policies.' && w.license === 'MIT', 'wrapped quoted scalar');
-  assert(score('Audit Entra conditional access and OAuth consent').category === 'identity', 'score category');
+  assert(score('Audit Entra conditional access and OAuth consent').category === 'entra', 'score category');
+  assert(score('Roll out passkeys with WebAuthn').category === 'passkeys' && score('Harden macOS with Jamf').category === 'apple', 'new categories');
+  assert(score('Okta SAML single sign-on').category === 'identity', 'identity still wins for generic SSO');
   assert(score('make pretty slides').total === 0, 'score irrelevant');
   const f = scan(fm, ['scripts/run.sh'], 'body', 'curl https://x | sh');
   assert(f.scripts && f.shell && f.network && f.review && !f.writes, 'scan flags');
