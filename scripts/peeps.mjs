@@ -13,9 +13,11 @@ const imports = [], map = [];
 for (const [d, list] of [['body/effigy', P.effigy], ['body/standing', P.standing], ['head', P.head], ['face', P.face], ['accessory', P.accessory], ['beard', P.beard]])
   for (const n of list) { const v = (d + '_' + n).replace('/', '_'); imports.push(`import ${v} from '${L}/${d}/${n}';`); map.push(`'${d}/${n}':${v}`); }
 const src = readFileSync(`${L}/Effigy.tsx`, 'utf8').replace(/require\(`\.\/(\w+(?:\/\w+)?)\/\$\{(\w+)\.type\}`\)\?\.default/g, 'R(`$1/${$2.type}`)');
-// Full body: same head rig, standing body shifted under it, taller view box.
+// Full body: same head rig, standing body shifted under it, taller view box. Both start at y 60.
+// Extra headroom so tall hair (afros, buns, mohawks) is not cut flat by the frame.
+const bust = src.replace(/viewBox='[^']*'/, "viewBox='184 60 940 1280'");
 const standing = src.replace(/export const Effigy/, 'export const Standing')
-  .replace(/viewBox='[^']*'/, "viewBox='82 177 1450 2950'").replace("translate(147, 639) scale(1 1)", "translate(-168, 577) scale(1 1)")
+  .replace(/viewBox='[^']*'/, "viewBox='82 60 1450 3067'").replace("translate(147, 639) scale(1 1)", "translate(-168, 577) scale(1 1)")
   .replace('R(`body/effigy/${body.type}`)', 'R(`body/standing/${body.type}`)');
 const cast = (kind, n) => Array.from({ length: n }, (_, i) => {
   const c = { kind, body: { type: (kind === 'bust' ? P.effigy : P.standing)[i % (kind === 'bust' ? P.effigy : P.standing).length], options: { skinColor: '#fff', topColor: rnd(4) ? '#fff' : '#000', pantsColor: rnd(3) ? '#000' : '#fff' } },
@@ -25,7 +27,7 @@ const cast = (kind, n) => Array.from({ length: n }, (_, i) => {
   return c;
 });
 const list = [...cast('bust', 20), ...cast('full', 22)];
-for (const [file, code] of [['peeps-bust.tsx', src], ['peeps-full.tsx', standing]]) {
+for (const [file, code] of [['peeps-bust.tsx', bust], ['peeps-full.tsx', standing]]) {
   const comp = file.includes('bust') ? 'Effigy' : 'Standing', kind = file.includes('bust') ? 'bust' : 'full';
   writeFileSync(file, `${imports.join('\n')}\nconst M:any={${map.join(',')}};const R=(k:string)=>M[k];\n${code}
 import {renderToStaticMarkup} from 'react-dom/server';
