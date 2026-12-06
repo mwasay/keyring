@@ -1690,7 +1690,8 @@
           "review": false
         },
         "checked": "2026-12-06T04:58:54.308Z"
-      }
+      },
+      "hidden": true
     },
     {
       "id": "mr-daedalium/ostack-saas/cso",
@@ -2035,7 +2036,8 @@
           "review": false
         },
         "checked": "2026-12-06T04:59:26.347Z"
-      }
+      },
+      "hidden": true
     },
     {
       "id": "simota/agent-skills/canon",
@@ -2130,7 +2132,8 @@
           "review": false
         },
         "checked": "2026-12-06T04:59:14.491Z"
-      }
+      },
+      "hidden": true
     },
     {
       "id": "ayam04/fya/skills/fya",
@@ -2203,7 +2206,8 @@
           "review": false
         },
         "checked": "2026-12-06T04:59:09.409Z"
-      }
+      },
+      "hidden": true
     },
     {
       "id": "daymade/claude-code-skills/qa-expert",
@@ -2249,7 +2253,8 @@
           "review": false
         },
         "checked": "2026-12-06T04:58:51.569Z"
-      }
+      },
+      "hidden": true
     },
     {
       "id": "simota/agent-skills/breach",
