@@ -1,0 +1,28 @@
+name: Build crowd art
+on:
+  workflow_dispatch:
+  push:
+    paths: ['scripts/peeps.mjs']
+permissions:
+  contents: write
+jobs:
+  peeps:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: git clone --depth 1 https://github.com/opeepsfun/open-peeps /tmp/op
+      - run: npm i --no-save esbuild react react-dom
+      - env:
+          NODE_PATH: ${{ github.workspace }}/node_modules
+        run: node scripts/peeps.mjs "$(dirname "$(find /tmp/op -name Effigy.tsx -not -path '*/node_modules/*' | head -1)")"
+      - name: Commit busts
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          sha=$(git rev-parse HEAD:peeps/busts.json 2>/dev/null || true)
+          node -e "const fs=require('fs');const b={message:'peeps: rebuild crowd art',content:fs.readFileSync('peeps/busts.json').toString('base64')};if(process.argv[1])b.sha=process.argv[1];fs.writeFileSync('body.json',JSON.stringify(b))" "$sha"
+          gh api -X PUT "repos/${{ github.repository }}/contents/peeps/busts.json" --input body.json > /dev/null
