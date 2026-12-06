@@ -1809,7 +1809,8 @@
           "review": false
         },
         "checked": "2026-12-06T05:44:34.065Z"
-      }
+      },
+      "hidden": true
     },
     {
       "id": "ohmyjahh/xquads-squads/cybersecurity",
@@ -1873,7 +1874,8 @@
           "review": false
         },
         "checked": "2026-12-06T05:44:34.746Z"
-      }
+      },
+      "hidden": true
     },
     {
       "id": "garagon/nanostack/security",
@@ -2172,7 +2174,8 @@
           "review": false
         },
         "checked": "2026-12-06T05:44:39.291Z"
-      }
+      },
+      "hidden": true
     },
     {
       "id": "iEatFishFingers/personal-agents-skills/owasp-audit",
@@ -2297,7 +2300,8 @@
           "review": false
         },
         "checked": "2026-12-06T05:44:40.911Z"
-      }
+      },
+      "hidden": true
     },
     {
       "id": "simota/agent-skills/gauge",
@@ -2345,7 +2349,8 @@
           "review": false
         },
         "checked": "2026-12-06T05:44:41.193Z"
-      }
+      },
+      "hidden": true
     },
     {
       "id": "briiirussell/cybersecurity-skills/skills/iam-audit",
@@ -2472,7 +2477,8 @@
           "review": false
         },
         "checked": "2026-12-06T05:46:32.374Z"
-      }
+      },
+      "hidden": true
     },
     {
       "id": "vinayaklatthe/microsoft-security-skills/skills/macos-intune-baseline",
@@ -2632,7 +2638,8 @@
           "review": false
         },
         "checked": "2026-12-06T05:46:20.054Z"
-      }
+      },
+      "hidden": true
     },
     {
       "id": "vinayaklatthe/microsoft-security-skills/skills/entra-id-protection",
@@ -2825,7 +2832,8 @@
           "review": false
         },
         "checked": "2026-12-06T05:46:22.985Z"
-      }
+      },
+      "hidden": true
     },
     {
       "id": "vinayaklatthe/microsoft-security-skills/skills/paw-design",

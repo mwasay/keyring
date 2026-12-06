@@ -27,7 +27,9 @@ const TERMS = {
   compliance: ['compliance', 'audit', 'gdpr', 'hipaa', 'soc 2', 'iso 27001', 'nist', 'privacy'],
   'supply-chain': ['supply chain', 'sbom', 'dependency', 'github actions', 'provenance'],
 };
-const OFFENSIVE = /^(attacking|exploiting|phishing|bypassing|cracking)[-_]|phishing|\bctf\b|pentest|exploit|red[-_ ]?team|offensive|^xss$/i;
+const OFFENSIVE = /^(attacking|exploiting|phishing|bypassing|cracking)[-_]|phishing|\bctf\b|pentest|exploit|red[-_ ]?team|offensive|^xss$|attack(?!-surface)/i;
+// Descriptions too: red-team kits often have harmless names.
+const OFFENSIVE_DESC = /red[- ]?team|offensive|attack chain|pentest|penetration test|exploit|break an application|jailbreak them/i;
 const SEARCH_TERMS = ['entra', 'oauth', 'identity', '"zero trust"', '"threat model"', 'owasp',
   '"security review"', 'secrets', '"conditional access"', '"incident response"', 'passkey', 'compliance'];
 
@@ -191,7 +193,7 @@ async function discover(index) {
     try {
       const meta = await describe(c.repo, c.path);
       const s = score(`${meta.name} ${meta.description}`);
-      if (meta.archived || (meta.stars || 0) < MIN_STARS || meta.description.length < 40 || s.total < MIN_SCORE || OFFENSIVE.test(meta.name)) continue;
+      if (meta.archived || (meta.stars || 0) < MIN_STARS || meta.description.length < 40 || s.total < MIN_SCORE || OFFENSIVE.test(meta.name) || OFFENSIVE_DESC.test(meta.description)) continue;
       found.push({ id, repo: c.repo, path: c.path, category: s.category, source: 'discovered',
         added: new Date().toISOString().slice(0, 10), reviewed: false, score: s.total, meta });
     } catch (e) { console.warn('candidate', id, e.message); }
@@ -229,6 +231,8 @@ function test() {
   assert(n === 1 && idx.skills.length === 2, 'merge is additive and dedupes by id and name');
   assert(OFFENSIVE.test('attacking-entra-id-with-roadtools') && OFFENSIVE.test('ctf') && OFFENSIVE.test('xss'), 'offensive filter');
   assert(!OFFENSIVE.test('security-review') && !OFFENSIVE.test('gha-security-review'), 'defensive names pass');
+  assert(OFFENSIVE.test('m365-entra-attack') && !OFFENSIVE.test('attack-surface-review'), 'attack names');
+  assert(OFFENSIVE_DESC.test('Okta red-team attack chain') && !OFFENSIVE_DESC.test('Detects OAuth token theft'), 'offensive descriptions');
   console.log('ok');
 }
 
