@@ -3,7 +3,7 @@
   "publisher": "Mohammed Wasay",
   "site": "https://www.mowasay.com/keyring/",
   "spec": "https://agentskills.io",
-  "updated": null,
+  "updated": "2026-12-06T04:59:48.685Z",
   "skills": [
     {
       "id": "microsoft/azure-skills/skills/entra-app-registration",
@@ -13,7 +13,45 @@
       "source": "curated",
       "added": "2026-12-06",
       "reviewed": false,
-      "blurb": "Entra ID app registration, OAuth 2.0, MSAL, API permissions and service principals."
+      "blurb": "Entra ID app registration, OAuth 2.0, MSAL, API permissions and service principals.",
+      "meta": {
+        "name": "entra-app-registration",
+        "description": "Guides Microsoft Entra ID app registration, OAuth 2.0 authentication, and MSAL integration. USE FOR: create app registration, register Azure AD app, configure OAuth, set up authentication, add API permissions, generate service principal, MSAL example, console app auth, Entra ID setup, Azure AD authentication. DO NOT USE FOR: Key Vault secrets (use azure-keyvault-expiration-audit), general Azure resource security guidance.",
+        "license": "MIT",
+        "allowedTools": [],
+        "stars": 1693,
+        "archived": false,
+        "branch": "main",
+        "sha": "9cd2049b35a580e5cd6e6a8288aff5c81e34b4d8",
+        "updated": "2026-07-28T21:00:15Z",
+        "files": [
+          "SKILL.md",
+          "references/BICEP-EXAMPLE.bicep",
+          "references/api-permissions.md",
+          "references/auth-best-practices.md",
+          "references/cli-commands.md",
+          "references/console-app-example.md",
+          "references/first-app-registration.md",
+          "references/oauth-flows.md",
+          "references/sdk/azure-identity-dotnet.md",
+          "references/sdk/azure-identity-java.md",
+          "references/sdk/azure-identity-py.md",
+          "references/sdk/azure-identity-rust.md",
+          "references/sdk/azure-identity-ts.md",
+          "references/sdk/azure-keyvault-py.md",
+          "references/sdk/azure-keyvault-secrets-ts.md",
+          "references/sdk/microsoft-azure-webjobs-extensions-authentication-events-dotnet.md",
+          "references/troubleshooting.md"
+        ],
+        "flags": {
+          "scripts": false,
+          "shell": false,
+          "writes": false,
+          "network": false,
+          "review": false
+        },
+        "checked": "2026-12-06T04:56:48.629Z"
+      }
     },
     {
       "id": "microsoft/azure-skills/skills/entra-agent-id",
@@ -23,7 +61,35 @@
       "source": "curated",
       "added": "2026-12-06",
       "reviewed": false,
-      "blurb": "Provision Entra Agent ID blueprints and agent identities with Microsoft Graph, including OBO token exchange."
+      "blurb": "Provision Entra Agent ID blueprints and agent identities with Microsoft Graph, including OBO token exchange.",
+      "meta": {
+        "name": "entra-agent-id",
+        "description": "Provision Microsoft Entra Agent Identity Blueprints, BlueprintPrincipals, and per-instance Agent Identities via Microsoft Graph, and configure OAuth 2.0 token exchange (fmi_path, OBO, cross-tenant) including the Microsoft Entra SDK for AgentID sidecar. USE FOR: Agent Identity Blueprint, BlueprintPrincipal, agent OAuth, fmi_path token exchange, agent OBO, Workload Identity Federation for agents, polyglot agent auth, Microsoft.Identity.Web.AgentIdentities. DO NOT USE FOR: standard Entra app registration (use entra-app-registration), Microsoft Foundry agent authoring (use microsoft-foundry).",
+        "license": "MIT",
+        "allowedTools": [],
+        "stars": 1693,
+        "archived": false,
+        "branch": "main",
+        "sha": "9cd2049b35a580e5cd6e6a8288aff5c81e34b4d8",
+        "updated": "2026-07-28T21:00:15Z",
+        "files": [
+          "SKILL.md",
+          "references/known-limitations.md",
+          "references/oauth2-token-flow.md",
+          "references/obo-blueprint-setup.md",
+          "references/runtime-token-exchange.md",
+          "references/sdk-sidecar-deployment.md",
+          "references/sdk-sidecar.md"
+        ],
+        "flags": {
+          "scripts": false,
+          "shell": false,
+          "writes": false,
+          "network": false,
+          "review": false
+        },
+        "checked": "2026-12-06T04:56:48.995Z"
+      }
     },
     {
       "id": "microsoft/skills/.github/plugins/azure-sdk-python/skills/azure-identity-py",
@@ -33,7 +99,31 @@
       "source": "curated",
       "added": "2026-12-06",
       "reviewed": false,
-      "blurb": "Azure Identity SDK for Python: DefaultAzureCredential and managed identity."
+      "blurb": "Azure Identity SDK for Python: DefaultAzureCredential and managed identity.",
+      "meta": {
+        "name": "azure-identity-py",
+        "description": "Azure Identity SDK for Python authentication with Microsoft Entra ID. Use for DefaultAzureCredential, managed identity, service principals, and token caching.\nTriggers: \"azure-identity\", \"DefaultAzureCredential\", \"authentication\", \"managed identity\", \"service principal\", \"credential\".",
+        "license": "MIT",
+        "allowedTools": [],
+        "stars": 3313,
+        "archived": false,
+        "branch": "main",
+        "sha": "e19efc27887e5f1a6380b9135cdbdbf10648fba7",
+        "updated": "2026-07-15T21:49:49Z",
+        "files": [
+          "SKILL.md",
+          "references/capabilities.md",
+          "references/non-hero-scenarios.md"
+        ],
+        "flags": {
+          "scripts": false,
+          "shell": false,
+          "writes": false,
+          "network": false,
+          "review": false
+        },
+        "checked": "2026-12-06T04:56:49.976Z"
+      }
     },
     {
       "id": "auth0/agent-skills/plugins/auth0/skills/auth0",
@@ -43,7 +133,189 @@
       "source": "curated",
       "added": "2026-12-06",
       "reviewed": false,
-      "blurb": "Add sign-in, sessions, tokens, MFA and passkeys with Auth0, and protect APIs."
+      "blurb": "Add sign-in, sessions, tokens, MFA and passkeys with Auth0, and protect APIs.",
+      "meta": {
+        "name": "auth0",
+        "description": "Use when adding, fixing, or improving how an app authenticates users or protects an API, or when using or configuring any Auth0 feature — signing users in and out, sessions and tokens, guarding routes and endpoints, MFA, passwordless passkey login (WebAuthn), letting a user's personal AI agent use an app (Personal Agent Protocol, Poppy), SSO, Organizations, RBAC, custom domains, Universal Portals for hosted account and organization self-service, or Universal Login branding. Also use to audit a tenant's health, security, and plan fit (CheckMate), to debug why an auth flow fails, to migrate from",
+        "license": "Apache-2.0",
+        "allowedTools": [],
+        "stars": 60,
+        "archived": false,
+        "branch": "main",
+        "sha": "7f8328c7693c90a322774bac74f4b687f7fb2c52",
+        "updated": "2026-12-03T05:47:53Z",
+        "files": [
+          "SKILL.md",
+          "agents/openai.yaml",
+          "assets/acul/js-templates/login-id.js",
+          "assets/acul/js-templates/login-password.js",
+          "assets/acul/react-templates/login-id.tsx",
+          "assets/acul/react-templates/login-password.tsx",
+          "assets/acul/theme-templates/globals.css",
+          "assets/acul/theme-templates/tailwind.config.ts",
+          "assets/acul/theme-templates/theme-provider.ts",
+          "assets/acul/theme-templates/tokens.css",
+          "assets/audit/report-template.html",
+          "assets/audit/report-template.md",
+          "assets/healthcheck/report-template.html",
+          "assets/healthcheck/report-template.md",
+          "references/feature-acul/index.md",
+          "references/feature-audit-pricing/index.md",
+          "references/feature-audit-remediation/index.md",
+          "references/feature-audit/index.md",
+          "references/feature-branding/index.md",
+          "references/feature-custom-domains/index.md",
+          "references/feature-custom-token-exchange/auth0-android.md",
+          "references/feature-custom-token-exchange/auth0-api-python.md",
+          "references/feature-custom-token-exchange/auth0-auth-js.md",
+          "references/feature-custom-token-exchange/auth0-react.md",
+          "references/feature-custom-token-exchange/auth0-server-js.md",
+          "references/feature-custom-token-exchange/auth0-server-python.md",
+          "references/feature-custom-token-exchange/auth0-spa-js.md",
+          "references/feature-custom-token-exchange/auth0-swift.md",
+          "references/feature-custom-token-exchange/index.md",
+          "references/feature-custom-token-exchange/nextjs-auth0.md",
+          "references/feature-custom-token-exchange/react-native-auth0.md",
+          "references/feature-dpop/index.md",
+          "references/feature-enterprise-connect/auth0-angular.md",
+          "references/feature-enterprise-connect/auth0-express.md",
+          "references/feature-enterprise-connect/auth0-react.md",
+          "references/feature-enterprise-connect/auth0-server-js.md",
+          "references/feature-enterprise-connect/auth0-server-python.md",
+          "references/feature-enterprise-connect/auth0-spa-js.md",
+          "references/feature-enterprise-connect/auth0-vue.md",
+          "references/feature-enterprise-connect/index.md",
+          "references/feature-enterprise-connect/nextjs-auth0.md",
+          "references/feature-healthcheck/index.md",
+          "references/feature-mfa/aspnetcore-api.md",
+          "references/feature-mfa/auth0-android.md",
+          "references/feature-mfa/auth0-angular.md",
+          "references/feature-mfa/auth0-api-python.md",
+          "references/feature-mfa/auth0-auth-js.md",
+          "references/feature-mfa/auth0-react.md",
+          "references/feature-mfa/auth0-server-js.md",
+          "references/feature-mfa/auth0-server-python.md",
+          "references/feature-mfa/auth0-spa-js.md",
+          "references/feature-mfa/auth0-swift.md",
+          "references/feature-mfa/auth0-vue.md",
+          "references/feature-mfa/express-oidc.md",
+          "references/feature-mfa/go-jwt-middleware.md",
+          "references/feature-mfa/index.md",
+          "references/feature-mfa/nextjs-auth0.md",
+          "references/feature-mfa/oidc-client-net.md",
+          "references/feature-mfa/react-native-auth0.md",
+          "references/feature-mfa/spring-security-api.md",
+          "references/feature-migration/index.md",
+          "references/feature-organizations/aspnetcore-api.md",
+          "references/feature-organizations/auth0-android.md",
+          "references/feature-organizations/auth0-angular.md",
+          "references/feature-organizations/auth0-api-js.md",
+          "references/feature-organizations/auth0-api-python.md",
+          "references/feature-organizations/auth0-auth-js.md",
+          "references/feature-organizations/auth0-oidc-client-net.md",
+          "references/feature-organizations/auth0-react.md",
+          "references/feature-organizations/auth0-server-js.md",
+          "references/feature-organizations/auth0-server-python.md",
+          "references/feature-organizations/auth0-spa-js.md",
+          "references/feature-organizations/auth0-swift.md",
+          "references/feature-organizations/auth0-vue.md",
+          "references/feature-organizations/express-oauth2-jwt-bearer.md",
+          "references/feature-organizations/express-oidc.md",
+          "references/feature-organizations/go-jwt-middleware.md",
+          "references/feature-organizations/index.md",
+          "references/feature-organizations/nextjs-auth0.md",
+          "references/feature-organizations/react-native-auth0.md",
+          "references/feature-passkeys/auth0-android.md",
+          "references/feature-passkeys/auth0-angular.md",
+          "references/feature-passkeys/auth0-auth-js.md",
+          "references/feature-passkeys/auth0-react.md",
+          "references/feature-passkeys/auth0-server-js.md",
+          "references/feature-passkeys/auth0-server-python.md",
+          "references/feature-passkeys/auth0-spa-js.md",
+          "references/feature-passkeys/auth0-swift.md",
+          "references/feature-passkeys/auth0-vue.md",
+          "references/feature-passkeys/index.md",
+          "references/feature-passkeys/nextjs-auth0.md",
+          "references/feature-passkeys/react-native-auth0.md",
+          "references/feature-personal-agent-protocol/index.md",
+          "references/feature-token-vault/auth0-api-js.md",
+          "references/feature-token-vault/auth0-api-python.md",
+          "references/feature-token-vault/auth0-auth-js.md",
+          "references/feature-token-vault/auth0-react.md",
+          "references/feature-token-vault/auth0-server-js.md",
+          "references/feature-token-vault/auth0-server-python.md",
+          "references/feature-token-vault/auth0-spa-js.md",
+          "references/feature-token-vault/index.md",
+          "references/feature-token-vault/nextjs-auth0.md",
+          "references/feature-universal-portals/index.md",
+          "references/framework-android/index.md",
+          "references/framework-angular/index.md",
+          "references/framework-api-python/index.md",
+          "references/framework-aspnetcore-api/index.md",
+          "references/framework-aspnetcore-auth/index.md",
+          "references/framework-auth0-api-js/index.md",
+          "references/framework-auth0-auth-js/index.md",
+          "references/framework-auth0-server-js/index.md",
+          "references/framework-expo/index.md",
+          "references/framework-express-jwt/index.md",
+          "references/framework-express/index.md",
+          "references/framework-fastapi-api/index.md",
+          "references/framework-fastify-api/index.md",
+          "references/framework-fastify/index.md",
+          "references/framework-flask/index.md",
+          "references/framework-flutter-native/index.md",
+          "references/framework-flutter-web/index.md",
+          "references/framework-flutter-windows/index.md",
+          "references/framework-go/index.md",
+          "references/framework-ionic-angular/index.md",
+          "references/framework-ionic-react/index.md",
+          "references/framework-ionic-vue/index.md",
+          "references/framework-java-mvc/index.md",
+          "references/framework-kmp/index.md",
+          "references/framework-laravel-api/index.md",
+          "references/framework-laravel/index.md",
+          "references/framework-maui/index.md",
+          "references/framework-net-android/index.md",
+          "references/framework-net-ios/index.md",
+          "references/framework-nextjs/index.md",
+          "references/framework-node-auth0/index.md",
+          "references/framework-node-auth0/migration.md",
+          "references/framework-nuxt/index.md",
+          "references/framework-php-api/index.md",
+          "references/framework-php/index.md",
+          "references/framework-react-native/index.md",
+          "references/framework-react-router/index.md",
+          "references/framework-react/index.md",
+          "references/framework-server-python/index.md",
+          "references/framework-spa-js/index.md",
+          "references/framework-springboot-api/index.md",
+          "references/framework-swift/index.md",
+          "references/framework-tanstack-start/index.md",
+          "references/framework-vue/index.md",
+          "references/framework-winforms/index.md",
+          "references/framework-wpf/index.md",
+          "references/pattern-common-errors/index.md",
+          "references/pattern-multi-tenant/index.md",
+          "references/pattern-rate-limiting/index.md",
+          "references/pattern-security/index.md",
+          "references/pattern-token-handling/index.md",
+          "references/tooling-cli/agent-mode.md",
+          "references/tooling-cli/index.md",
+          "references/tooling-mcp/index.md",
+          "references/tooling-terraform/index.md",
+          "references/tooling-vercel/index.md",
+          "scripts/render_pdf.sh",
+          "scripts/validate-skill.sh"
+        ],
+        "flags": {
+          "scripts": true,
+          "shell": false,
+          "writes": false,
+          "network": false,
+          "review": false
+        },
+        "checked": "2026-12-06T04:56:51.397Z"
+      }
     },
     {
       "id": "wshobson/agents/plugins/developer-essentials/skills/auth-implementation-patterns",
@@ -53,7 +325,30 @@
       "source": "curated",
       "added": "2026-12-06",
       "reviewed": false,
-      "blurb": "JWT, OAuth2, session and RBAC implementation patterns."
+      "blurb": "JWT, OAuth2, session and RBAC implementation patterns.",
+      "meta": {
+        "name": "auth-implementation-patterns",
+        "description": "Master authentication and authorization patterns including JWT, OAuth2, session management, and RBAC to build secure, scalable access control systems. Use when implementing auth systems, securing APIs, or debugging security issues.",
+        "license": "MIT",
+        "allowedTools": [],
+        "stars": 43250,
+        "archived": false,
+        "branch": "main",
+        "sha": "0f73766f80b0b5eb6aa9faaa2fdf90df85a6793f",
+        "updated": "2026-10-30T23:34:03Z",
+        "files": [
+          "SKILL.md",
+          "references/details.md"
+        ],
+        "flags": {
+          "scripts": false,
+          "shell": false,
+          "writes": false,
+          "network": false,
+          "review": false
+        },
+        "checked": "2026-12-06T04:56:52.236Z"
+      }
     },
     {
       "id": "mukul975/Anthropic-Cybersecurity-Skills/skills/auditing-azure-active-directory-configuration",
@@ -63,7 +358,32 @@
       "source": "curated",
       "added": "2026-12-06",
       "reviewed": false,
-      "blurb": "Audit an Entra ID tenant configuration."
+      "blurb": "Audit an Entra ID tenant configuration.",
+      "meta": {
+        "name": "auditing-azure-active-directory-configuration",
+        "description": "'Auditing Microsoft Entra ID (Azure Active Directory) configuration to",
+        "license": "Apache-2.0",
+        "allowedTools": [],
+        "stars": 37199,
+        "archived": false,
+        "branch": "main",
+        "sha": "cb8d79e068f2e2505788ec7ecfc3047c40628483",
+        "updated": "2026-06-01T10:13:29Z",
+        "files": [
+          "LICENSE",
+          "SKILL.md",
+          "references/api-reference.md",
+          "scripts/agent.py"
+        ],
+        "flags": {
+          "scripts": true,
+          "shell": false,
+          "writes": false,
+          "network": true,
+          "review": false
+        },
+        "checked": "2026-12-06T04:56:53.212Z"
+      }
     },
     {
       "id": "mukul975/Anthropic-Cybersecurity-Skills/skills/implementing-conditional-access-policies-azure-ad",
@@ -73,7 +393,32 @@
       "source": "curated",
       "added": "2026-12-06",
       "reviewed": false,
-      "blurb": "Design and roll out Entra Conditional Access policies."
+      "blurb": "Design and roll out Entra Conditional Access policies.",
+      "meta": {
+        "name": "implementing-conditional-access-policies-azure-ad",
+        "description": "Configures Microsoft Entra ID (Azure AD) Conditional Access policies for",
+        "license": "Apache-2.0",
+        "allowedTools": [],
+        "stars": 37199,
+        "archived": false,
+        "branch": "main",
+        "sha": "2fb6a9faff42977f9e64b1f0dcb97bb2a1e67267",
+        "updated": "2026-08-02T16:32:13Z",
+        "files": [
+          "LICENSE",
+          "SKILL.md",
+          "references/api-reference.md",
+          "scripts/agent.py"
+        ],
+        "flags": {
+          "scripts": true,
+          "shell": false,
+          "writes": false,
+          "network": true,
+          "review": false
+        },
+        "checked": "2026-12-06T04:56:53.730Z"
+      }
     },
     {
       "id": "mukul975/Anthropic-Cybersecurity-Skills/skills/performing-oauth-scope-minimization-review",
@@ -83,7 +428,32 @@
       "source": "curated",
       "added": "2026-12-06",
       "reviewed": false,
-      "blurb": "Review OAuth scopes for least privilege."
+      "blurb": "Review OAuth scopes for least privilege.",
+      "meta": {
+        "name": "performing-oauth-scope-minimization-review",
+        "description": "'Performs OAuth 2.0 scope minimization review to identify over-permissioned",
+        "license": "Apache-2.0",
+        "allowedTools": [],
+        "stars": 37199,
+        "archived": false,
+        "branch": "main",
+        "sha": "886658219fa1a169de58b048b2a5d2e6a73ee3f5",
+        "updated": "2026-06-20T14:06:04Z",
+        "files": [
+          "LICENSE",
+          "SKILL.md",
+          "references/api-reference.md",
+          "scripts/agent.py"
+        ],
+        "flags": {
+          "scripts": true,
+          "shell": false,
+          "writes": false,
+          "network": true,
+          "review": false
+        },
+        "checked": "2026-12-06T04:56:54.114Z"
+      }
     },
     {
       "id": "mukul975/Anthropic-Cybersecurity-Skills/skills/implementing-cisa-zero-trust-maturity-model",
@@ -93,7 +463,36 @@
       "source": "curated",
       "added": "2026-12-06",
       "reviewed": false,
-      "blurb": "Assess and plan against the CISA Zero Trust Maturity Model."
+      "blurb": "Assess and plan against the CISA Zero Trust Maturity Model.",
+      "meta": {
+        "name": "implementing-cisa-zero-trust-maturity-model",
+        "description": "Assess, gap-analyze, and progressively implement the CISA Zero Trust",
+        "license": "Apache-2.0",
+        "allowedTools": [],
+        "stars": 37199,
+        "archived": false,
+        "branch": "main",
+        "sha": "2fb6a9faff42977f9e64b1f0dcb97bb2a1e67267",
+        "updated": "2026-08-02T16:32:13Z",
+        "files": [
+          "LICENSE",
+          "SKILL.md",
+          "assets/template.md",
+          "references/api-reference.md",
+          "references/standards.md",
+          "references/workflows.md",
+          "scripts/agent.py",
+          "scripts/process.py"
+        ],
+        "flags": {
+          "scripts": true,
+          "shell": false,
+          "writes": false,
+          "network": false,
+          "review": false
+        },
+        "checked": "2026-12-06T04:56:54.694Z"
+      }
     },
     {
       "id": "openai/skills/skills/.curated/security-threat-model",
@@ -103,7 +502,33 @@
       "source": "curated",
       "added": "2026-12-06",
       "reviewed": false,
-      "blurb": "Repo-grounded threat model: trust boundaries, assets, abuse paths and mitigations."
+      "blurb": "Repo-grounded threat model: trust boundaries, assets, abuse paths and mitigations.",
+      "meta": {
+        "name": "security-threat-model",
+        "description": "Repository-grounded threat modeling that enumerates trust boundaries, assets, attacker capabilities, abuse paths, and mitigations, and writes a concise Markdown threat model. Trigger only when the user explicitly asks to threat model a codebase or path, enumerate threats/abuse paths, or perform AppSec threat modeling. Do not trigger for general architecture summaries, code review, or non-security design work.",
+        "license": null,
+        "allowedTools": [],
+        "stars": 29341,
+        "archived": false,
+        "branch": "main",
+        "sha": "5c8f1e26803bcfaffeceef1e7accbcf7e388417a",
+        "updated": "2026-02-02T15:58:27Z",
+        "files": [
+          "LICENSE.txt",
+          "SKILL.md",
+          "agents/openai.yaml",
+          "references/prompt-template.md",
+          "references/security-controls-and-assets.md"
+        ],
+        "flags": {
+          "scripts": false,
+          "shell": false,
+          "writes": false,
+          "network": false,
+          "review": false
+        },
+        "checked": "2026-12-06T04:56:55.475Z"
+      }
     },
     {
       "id": "wshobson/agents/plugins/security-scanning/skills/stride-analysis-patterns",
@@ -113,7 +538,30 @@
       "source": "curated",
       "added": "2026-12-06",
       "reviewed": false,
-      "blurb": "STRIDE threat analysis patterns."
+      "blurb": "STRIDE threat analysis patterns.",
+      "meta": {
+        "name": "stride-analysis-patterns",
+        "description": "Apply STRIDE methodology to systematically identify threats. Use when analyzing system security, conducting threat modeling sessions, or creating security documentation.",
+        "license": "MIT",
+        "allowedTools": [],
+        "stars": 43250,
+        "archived": false,
+        "branch": "main",
+        "sha": "be57c0b2e3c05c528ca6132b87410b385718775f",
+        "updated": "2026-05-22T12:18:21Z",
+        "files": [
+          "SKILL.md",
+          "references/details.md"
+        ],
+        "flags": {
+          "scripts": false,
+          "shell": false,
+          "writes": false,
+          "network": false,
+          "review": false
+        },
+        "checked": "2026-12-06T04:56:55.991Z"
+      }
     },
     {
       "id": "AgentSecOps/SecOpsAgentKit/skills/threatmodel/pytm",
@@ -123,7 +571,29 @@
       "source": "curated",
       "added": "2026-12-06",
       "reviewed": false,
-      "blurb": "Threat modeling as code with OWASP pytm."
+      "blurb": "Threat modeling as code with OWASP pytm.",
+      "meta": {
+        "name": "pytm",
+        "description": "Python-based threat modeling using pytm library for programmatic STRIDE analysis, data flow diagram generation, and automated security threat identification. Use when: (1) Creating threat models programmatically using Python code, (2) Generating data flow diagrams (DFDs) with automatic STRIDE threat identification, (3) Integrating threat modeling into CI/CD pipelines and shift-left security practices, (4) Analyzing system architecture for security threats across trust boundaries, (5) Producing threat reports with STRIDE categories and mitigation recommendations, (6) Maintaining threat models a",
+        "license": null,
+        "allowedTools": [],
+        "stars": 239,
+        "archived": false,
+        "branch": "main",
+        "sha": "189d23f34f5e6a81170fcde12b76c71c898f8949",
+        "updated": "2026-04-15T08:47:32Z",
+        "files": [
+          "SKILL.md"
+        ],
+        "flags": {
+          "scripts": false,
+          "shell": false,
+          "writes": false,
+          "network": false,
+          "review": false
+        },
+        "checked": "2026-12-06T04:56:56.768Z"
+      }
     },
     {
       "id": "trailofbits/skills/plugins/differential-review/skills/differential-review",
@@ -133,7 +603,41 @@
       "source": "curated",
       "added": "2026-12-06",
       "reviewed": false,
-      "blurb": "Security review of code changes with blast-radius analysis."
+      "blurb": "Security review of code changes with blast-radius analysis.",
+      "meta": {
+        "name": "differential-review",
+        "description": "Performs security-focused differential review of code changes. Adapts analysis depth to codebase size, uses git blame for context, calculates blast radius by counting callers, checks test coverage of modified code, and generates a markdown report. Use when reviewing a PR, commit, or diff for security vulnerabilities, checking whether a change re-introduces a previously fixed bug, asking what else a change could break, or finding which modified code has no test covering it.",
+        "license": "CC-BY-SA-4.0",
+        "allowedTools": [
+          "Read",
+          "Write",
+          "Grep",
+          "Glob",
+          "Bash"
+        ],
+        "stars": 8663,
+        "archived": false,
+        "branch": "main",
+        "sha": "123037ec8aed26f0d86327cc39137ee5043e5deb",
+        "updated": "2026-09-16T22:05:09Z",
+        "files": [
+          "SKILL.md",
+          "adversarial.md",
+          "agents/openai.yaml",
+          "assets/trail-of-bits-mark.svg",
+          "methodology.md",
+          "patterns.md",
+          "reporting.md"
+        ],
+        "flags": {
+          "scripts": false,
+          "shell": true,
+          "writes": true,
+          "network": false,
+          "review": false
+        },
+        "checked": "2026-12-06T04:56:57.594Z"
+      }
     },
     {
       "id": "trailofbits/skills/plugins/sharp-edges/skills/sharp-edges",
@@ -143,7 +647,51 @@
       "source": "curated",
       "added": "2026-12-06",
       "reviewed": false,
-      "blurb": "Find error-prone APIs, dangerous configs and footgun designs."
+      "blurb": "Find error-prone APIs, dangerous configs and footgun designs.",
+      "meta": {
+        "name": "sharp-edges",
+        "description": "Identifies error-prone APIs, dangerous configurations, and footgun designs that enable security mistakes. Use when reviewing API designs, configuration schemas, cryptographic library ergonomics, or evaluating whether code follows 'secure by default' and 'pit of success' principles. Triggers: footgun, misuse-resistant, secure defaults, API usability, dangerous configuration.",
+        "license": "CC-BY-SA-4.0",
+        "allowedTools": [
+          "Read",
+          "Grep",
+          "Glob"
+        ],
+        "stars": 8663,
+        "archived": false,
+        "branch": "main",
+        "sha": "123037ec8aed26f0d86327cc39137ee5043e5deb",
+        "updated": "2026-09-16T22:05:09Z",
+        "files": [
+          "SKILL.md",
+          "agents/openai.yaml",
+          "assets/trail-of-bits-mark.svg",
+          "references/auth-patterns.md",
+          "references/case-studies.md",
+          "references/config-patterns.md",
+          "references/crypto-apis.md",
+          "references/lang-c.md",
+          "references/lang-csharp.md",
+          "references/lang-go.md",
+          "references/lang-java.md",
+          "references/lang-javascript.md",
+          "references/lang-kotlin.md",
+          "references/lang-php.md",
+          "references/lang-python.md",
+          "references/lang-ruby.md",
+          "references/lang-rust.md",
+          "references/lang-swift.md",
+          "references/language-specific.md"
+        ],
+        "flags": {
+          "scripts": false,
+          "shell": false,
+          "writes": false,
+          "network": false,
+          "review": false
+        },
+        "checked": "2026-12-06T04:56:57.896Z"
+      }
     },
     {
       "id": "trailofbits/skills/plugins/static-analysis/skills/semgrep",
@@ -153,7 +701,45 @@
       "source": "curated",
       "added": "2026-12-06",
       "reviewed": false,
-      "blurb": "Run and triage Semgrep scans."
+      "blurb": "Run and triage Semgrep scans.",
+      "meta": {
+        "name": "semgrep",
+        "description": "Runs a Semgrep security scan over a codebase: detects languages, selects rulesets, presents the plan for explicit approval, then runs every approved ruleset through scripts/run-scans.sh, which batches the semgrep processes and writes scans.json, and merges the output to SARIF. Supports two scan modes, \"run all\" for full ruleset coverage and \"important only\" for security findings at medium-to-high confidence and impact. Uses Semgrep Pro for cross-file taint analysis when it is available. Use when asked to scan code for vulnerabilities, run a security audit with Semgrep, find bugs, or perform st",
+        "license": "CC-BY-SA-4.0",
+        "allowedTools": [
+          "Bash",
+          "Read",
+          "Glob",
+          "AskUserQuestion",
+          "TaskCreate",
+          "TaskList",
+          "TaskUpdate"
+        ],
+        "stars": 8663,
+        "archived": false,
+        "branch": "main",
+        "sha": "196a9073ab10d35bacf111f945e02c00b2c6883a",
+        "updated": "2026-10-23T09:26:17Z",
+        "files": [
+          "SKILL.md",
+          "agents/openai.yaml",
+          "assets/trail-of-bits-mark.svg",
+          "references/rulesets.md",
+          "references/scan-modes.md",
+          "scripts/merge_sarif.py",
+          "scripts/run-scans.sh",
+          "scripts/test_merge_sarif.py",
+          "workflows/scan-workflow.md"
+        ],
+        "flags": {
+          "scripts": true,
+          "shell": true,
+          "writes": false,
+          "network": false,
+          "review": false
+        },
+        "checked": "2026-12-06T04:56:58.860Z"
+      }
     },
     {
       "id": "trailofbits/skills/plugins/static-analysis/skills/codeql",
@@ -163,7 +749,74 @@
       "source": "curated",
       "added": "2026-12-06",
       "reviewed": false,
-      "blurb": "Run and triage CodeQL analysis."
+      "blurb": "Run and triage CodeQL analysis.",
+      "meta": {
+        "name": "codeql",
+        "description": "Scans a codebase for security vulnerabilities using CodeQL's interprocedural data flow and taint tracking analysis. Triggers on \"run codeql\", \"codeql scan\", \"build codeql database\", \"SAST scan\", \"taint analysis\", \"dataflow analysis\", or \"find vulnerabilities in this repo\". Covers Python, JavaScript/TypeScript, Go, Java/Kotlin, C/C++, C#, Ruby, and Swift. Supports \"run all\" (security-and-quality + security-experimental) and \"important only\" (high-precision) scan modes, and creates data extension models for project-specific sources and sinks. For fast single-file pattern matching, or when no bui",
+        "license": "CC-BY-SA-4.0",
+        "allowedTools": [
+          "Bash",
+          "Read",
+          "Write",
+          "Edit",
+          "Glob",
+          "Grep",
+          "AskUserQuestion",
+          "TaskCreate",
+          "TaskList",
+          "TaskUpdate",
+          "TaskGet"
+        ],
+        "stars": 8663,
+        "archived": false,
+        "branch": "main",
+        "sha": "196a9073ab10d35bacf111f945e02c00b2c6883a",
+        "updated": "2026-10-23T09:26:17Z",
+        "files": [
+          "SKILL.md",
+          "agents/openai.yaml",
+          "assets/trail-of-bits-mark.svg",
+          "references/build-fixes.md",
+          "references/diagnostic-query-templates.md",
+          "references/extension-yaml-format.md",
+          "references/important-only-suite.md",
+          "references/language-details.md",
+          "references/macos-arm64e-workaround.md",
+          "references/performance-tuning.md",
+          "references/quality-assessment.md",
+          "references/ruleset-catalog.md",
+          "references/run-all-suite.md",
+          "references/sarif-processing.md",
+          "references/threat-models.md",
+          "scripts/build_log.sh",
+          "scripts/check_db_quality.py",
+          "scripts/find_databases.sh",
+          "scripts/generate_suite.sh",
+          "scripts/pyproject.toml",
+          "scripts/test_build_log.py",
+          "scripts/test_build_mode_claims.py",
+          "scripts/test_check_db_quality.py",
+          "scripts/test_find_databases.py",
+          "scripts/test_generation_scripts.py",
+          "scripts/test_script_flags.py",
+          "scripts/test_section_pointers.py",
+          "scripts/test_shell_blocks.py",
+          "scripts/test_suite_templates.py",
+          "scripts/test_verify_query_suite.py",
+          "scripts/verify_query_suite.py",
+          "workflows/build-database.md",
+          "workflows/create-data-extensions.md",
+          "workflows/run-analysis.md"
+        ],
+        "flags": {
+          "scripts": true,
+          "shell": true,
+          "writes": true,
+          "network": false,
+          "review": false
+        },
+        "checked": "2026-12-06T04:57:00.632Z"
+      }
     },
     {
       "id": "getsentry/skills/skills/security-review",
@@ -173,7 +826,57 @@
       "source": "curated",
       "added": "2026-12-06",
       "reviewed": false,
-      "blurb": "OWASP-style review for injection, XSS, authn, authz and crypto issues."
+      "blurb": "OWASP-style review for injection, XSS, authn, authz and crypto issues.",
+      "meta": {
+        "name": "security-review",
+        "description": "Security code review for vulnerabilities. Use when asked to \"security review\", \"find vulnerabilities\", \"check for security issues\", \"audit security\", \"OWASP review\", or review code for injection, XSS, authentication, authorization, cryptography issues. Provides systematic review with confidence-based reporting.",
+        "license": "Apache-2.0",
+        "allowedTools": [
+          "Read",
+          "Grep",
+          "Glob",
+          "Bash",
+          "Task"
+        ],
+        "stars": 1228,
+        "archived": false,
+        "branch": "main",
+        "sha": "6d20de492725c78e805aa0741507bb90d1982cc7",
+        "updated": "2026-10-19T22:57:58Z",
+        "files": [
+          "LICENSE",
+          "SKILL.md",
+          "SPEC.md",
+          "infrastructure/docker.md",
+          "languages/javascript.md",
+          "languages/python.md",
+          "references/api-security.md",
+          "references/authentication.md",
+          "references/authorization.md",
+          "references/business-logic.md",
+          "references/cryptography.md",
+          "references/csrf.md",
+          "references/data-protection.md",
+          "references/deserialization.md",
+          "references/error-handling.md",
+          "references/file-security.md",
+          "references/injection.md",
+          "references/logging.md",
+          "references/misconfiguration.md",
+          "references/modern-threats.md",
+          "references/ssrf.md",
+          "references/supply-chain.md",
+          "references/xss.md"
+        ],
+        "flags": {
+          "scripts": false,
+          "shell": true,
+          "writes": false,
+          "network": false,
+          "review": false
+        },
+        "checked": "2026-12-06T04:57:01.370Z"
+      }
     },
     {
       "id": "getsentry/skills/skills/django-access-review",
@@ -183,7 +886,39 @@
       "source": "curated",
       "added": "2026-12-06",
       "reviewed": false,
-      "blurb": "Django access control and IDOR review."
+      "blurb": "Django access control and IDOR review.",
+      "meta": {
+        "name": "django-access-review",
+        "description": "Django access control and IDOR security review. Use when reviewing Django views, DRF viewsets, ORM queries, or any Python/Django code handling user authorization. Trigger keywords: \"IDOR\", \"access control\", \"authorization\", \"Django permissions\", \"object permissions\", \"tenant isolation\", \"broken access\".",
+        "license": "Apache-2.0",
+        "allowedTools": [
+          "Read",
+          "Grep",
+          "Glob",
+          "Bash",
+          "Task"
+        ],
+        "stars": 1228,
+        "archived": false,
+        "branch": "main",
+        "sha": "3482d8dd35315adf34607f1c12bf793e14890bfe",
+        "updated": "2026-09-28T23:37:52Z",
+        "files": [
+          "SKILL.md",
+          "references/django-orm.md",
+          "references/django-views.md",
+          "references/drf-permissions.md",
+          "references/tenant-isolation.md"
+        ],
+        "flags": {
+          "scripts": false,
+          "shell": true,
+          "writes": false,
+          "network": false,
+          "review": false
+        },
+        "checked": "2026-12-06T04:57:01.715Z"
+      }
     },
     {
       "id": "semgrep/skills/skills/code-security",
@@ -193,7 +928,62 @@
       "source": "curated",
       "added": "2026-12-06",
       "reviewed": false,
-      "blurb": "Secure-coding rules across 15+ languages, OWASP Top 10 and IaC."
+      "blurb": "Secure-coding rules across 15+ languages, OWASP Top 10 and IaC.",
+      "meta": {
+        "name": "code-security",
+        "description": "Security guidelines for writing secure code. Use when writing code, reviewing code for vulnerabilities, or asking about secure coding practices like 'check for SQL injection' or 'review security'. IMPORTANT: Always consult this skill when writing or reviewing any code that handles user input, authentication, file operations, database queries, network requests, cryptography, or infrastructure configuration (Terraform, Kubernetes, Docker, GitHub Actions) — even if the user doesn't explicitly mention security. Also use when users ask to 'review my code', 'check this for bugs', or 'is this safe'.",
+        "license": null,
+        "allowedTools": [],
+        "stars": 355,
+        "archived": false,
+        "branch": "main",
+        "sha": "76e3de23165db5576fde040ad41ecd705c2792f1",
+        "updated": "2026-04-25T01:51:32Z",
+        "files": [
+          "AGENTS.md",
+          "README.md",
+          "SKILL.md",
+          "metadata.json",
+          "rules/_sections.md",
+          "rules/_template.md",
+          "rules/authentication-jwt.md",
+          "rules/best-practice.md",
+          "rules/code-injection.md",
+          "rules/command-injection.md",
+          "rules/correctness.md",
+          "rules/csrf.md",
+          "rules/docker.md",
+          "rules/github-actions.md",
+          "rules/insecure-crypto.md",
+          "rules/insecure-deserialization.md",
+          "rules/insecure-transport.md",
+          "rules/kubernetes.md",
+          "rules/maintainability.md",
+          "rules/memory-safety.md",
+          "rules/path-traversal.md",
+          "rules/performance.md",
+          "rules/prototype-pollution.md",
+          "rules/race-condition.md",
+          "rules/regex-dos.md",
+          "rules/secrets.md",
+          "rules/sql-injection.md",
+          "rules/ssrf.md",
+          "rules/terraform-aws.md",
+          "rules/terraform-azure.md",
+          "rules/terraform-gcp.md",
+          "rules/unsafe-functions.md",
+          "rules/xss.md",
+          "rules/xxe.md"
+        ],
+        "flags": {
+          "scripts": false,
+          "shell": false,
+          "writes": false,
+          "network": false,
+          "review": false
+        },
+        "checked": "2026-12-06T04:57:02.537Z"
+      }
     },
     {
       "id": "semgrep/skills/skills/llm-security",
@@ -203,7 +993,42 @@
       "source": "curated",
       "added": "2026-12-06",
       "reviewed": false,
-      "blurb": "OWASP Top 10 for LLM applications guidance."
+      "blurb": "OWASP Top 10 for LLM applications guidance.",
+      "meta": {
+        "name": "llm-security",
+        "description": "Security guidelines for LLM applications based on OWASP Top 10 for LLM 2025. Use when building LLM apps, reviewing AI security, implementing RAG systems, or asking about LLM vulnerabilities like 'prompt injection' or 'check LLM security'. IMPORTANT: Always consult this skill when building chatbots, AI agents, RAG pipelines, tool-using LLMs, agentic systems, or any application that calls an LLM API (OpenAI, Anthropic, Gemini, etc.) — even if the user doesn't explicitly mention security. Also use when users import 'openai', 'anthropic', 'langchain', 'llamaindex', or similar LLM libraries.",
+        "license": null,
+        "allowedTools": [],
+        "stars": 355,
+        "archived": false,
+        "branch": "main",
+        "sha": "dfffdd51ee2aeab394f3b2e4c7aaf5f2db647365",
+        "updated": "2026-04-25T01:55:15Z",
+        "files": [
+          "AGENTS.md",
+          "README.md",
+          "SKILL.md",
+          "rules/_sections.md",
+          "rules/data-poisoning.md",
+          "rules/excessive-agency.md",
+          "rules/misinformation.md",
+          "rules/output-handling.md",
+          "rules/prompt-injection.md",
+          "rules/sensitive-disclosure.md",
+          "rules/supply-chain.md",
+          "rules/system-prompt-leakage.md",
+          "rules/unbounded-consumption.md",
+          "rules/vector-embedding.md"
+        ],
+        "flags": {
+          "scripts": false,
+          "shell": false,
+          "writes": false,
+          "network": false,
+          "review": false
+        },
+        "checked": "2026-12-06T04:57:03.584Z"
+      }
     },
     {
       "id": "openai/skills/skills/.curated/security-best-practices",
@@ -213,7 +1038,41 @@
       "source": "curated",
       "added": "2026-12-06",
       "reviewed": false,
-      "blurb": "Language and framework security best-practice review."
+      "blurb": "Language and framework security best-practice review.",
+      "meta": {
+        "name": "security-best-practices",
+        "description": "Perform language and framework specific security best-practice reviews and suggest improvements. Trigger only when the user explicitly requests security best practices guidance, a security review/report, or secure-by-default coding help. Trigger only for supported languages (python, javascript/typescript, go). Do not trigger for general code review, debugging, or non-security tasks.",
+        "license": null,
+        "allowedTools": [],
+        "stars": 29341,
+        "archived": false,
+        "branch": "main",
+        "sha": "5c8f1e26803bcfaffeceef1e7accbcf7e388417a",
+        "updated": "2026-02-02T15:58:27Z",
+        "files": [
+          "LICENSE.txt",
+          "SKILL.md",
+          "agents/openai.yaml",
+          "references/golang-general-backend-security.md",
+          "references/javascript-express-web-server-security.md",
+          "references/javascript-general-web-frontend-security.md",
+          "references/javascript-jquery-web-frontend-security.md",
+          "references/javascript-typescript-nextjs-web-server-security.md",
+          "references/javascript-typescript-react-web-frontend-security.md",
+          "references/javascript-typescript-vue-web-frontend-security.md",
+          "references/python-django-web-server-security.md",
+          "references/python-fastapi-web-server-security.md",
+          "references/python-flask-web-server-security.md"
+        ],
+        "flags": {
+          "scripts": false,
+          "shell": false,
+          "writes": false,
+          "network": false,
+          "review": false
+        },
+        "checked": "2026-12-06T04:57:03.887Z"
+      }
     },
     {
       "id": "trailofbits/skills/plugins/supply-chain-risk-auditor/skills/supply-chain-risk-auditor",
@@ -223,7 +1082,47 @@
       "source": "curated",
       "added": "2026-12-06",
       "reviewed": false,
-      "blurb": "Audit dependencies for advisories, abandoned upstreams and install scripts."
+      "blurb": "Audit dependencies for advisories, abandoned upstreams and install scripts.",
+      "meta": {
+        "name": "supply-chain-risk-auditor",
+        "description": "Audits a project's dependencies for supply-chain risk: version-matched advisories for direct dependencies and the full lockfile tree, abandoned or archived upstreams, npm publisher concentration, and install-time script execution. Use when asked to audit dependencies, assess supply-chain or third-party package risk, or review a dependency tree before an engagement.",
+        "license": "CC-BY-SA-4.0",
+        "allowedTools": [
+          "Read",
+          "Write",
+          "Bash",
+          "Glob",
+          "Grep"
+        ],
+        "stars": 8663,
+        "archived": false,
+        "branch": "main",
+        "sha": "123037ec8aed26f0d86327cc39137ee5043e5deb",
+        "updated": "2026-09-16T22:05:09Z",
+        "files": [
+          "SKILL.md",
+          "agents/openai.yaml",
+          "assets/trail-of-bits-mark.svg",
+          "scripts/collect.py",
+          "scripts/model.py",
+          "scripts/pyproject.toml",
+          "scripts/render.py",
+          "scripts/sources.py",
+          "scripts/test_collect.py",
+          "scripts/test_model.py",
+          "scripts/test_render.py",
+          "scripts/test_sources.py",
+          "scripts/uv.lock"
+        ],
+        "flags": {
+          "scripts": true,
+          "shell": true,
+          "writes": true,
+          "network": true,
+          "review": false
+        },
+        "checked": "2026-12-06T04:57:05.437Z"
+      }
     },
     {
       "id": "trailofbits/skills/plugins/agentic-actions-auditor/skills/agentic-actions-auditor",
@@ -233,7 +1132,48 @@
       "source": "curated",
       "added": "2026-12-06",
       "reviewed": false,
-      "blurb": "Audit GitHub Actions AI-agent integrations for injection paths."
+      "blurb": "Audit GitHub Actions AI-agent integrations for injection paths.",
+      "meta": {
+        "name": "agentic-actions-auditor",
+        "description": "Audits GitHub Actions workflows for security vulnerabilities in AI agent integrations including Claude Code Action, Gemini CLI, OpenAI Codex, and GitHub AI Inference. Detects attack vectors where attacker-controlled input reaches AI agents running in CI/CD pipelines, including env var intermediary patterns, direct expression injection, dangerous sandbox configurations, and wildcard user allowlists. Use when reviewing workflow files that invoke AI coding agents, auditing CI/CD pipeline security for prompt injection risks, or evaluating agentic action configurations.",
+        "license": "CC-BY-SA-4.0",
+        "allowedTools": [
+          "Read",
+          "Grep",
+          "Glob",
+          "Bash"
+        ],
+        "stars": 8663,
+        "archived": false,
+        "branch": "main",
+        "sha": "123037ec8aed26f0d86327cc39137ee5043e5deb",
+        "updated": "2026-09-16T22:05:09Z",
+        "files": [
+          "SKILL.md",
+          "agents/openai.yaml",
+          "assets/trail-of-bits-mark.svg",
+          "references/action-profiles.md",
+          "references/cross-file-resolution.md",
+          "references/foundations.md",
+          "references/vector-a-env-var-intermediary.md",
+          "references/vector-b-direct-expression-injection.md",
+          "references/vector-c-cli-data-fetch.md",
+          "references/vector-d-pr-target-checkout.md",
+          "references/vector-e-error-log-injection.md",
+          "references/vector-f-subshell-expansion.md",
+          "references/vector-g-eval-of-ai-output.md",
+          "references/vector-h-dangerous-sandbox-configs.md",
+          "references/vector-i-wildcard-allowlists.md"
+        ],
+        "flags": {
+          "scripts": false,
+          "shell": true,
+          "writes": false,
+          "network": false,
+          "review": false
+        },
+        "checked": "2026-12-06T04:57:05.770Z"
+      }
     },
     {
       "id": "getsentry/skills/skills/gha-security-review",
@@ -243,7 +1183,44 @@
       "source": "curated",
       "added": "2026-12-06",
       "reviewed": false,
-      "blurb": "Review GitHub Actions workflows for pwn requests and exploitation paths."
+      "blurb": "Review GitHub Actions workflows for pwn requests and exploitation paths.",
+      "meta": {
+        "name": "gha-security-review",
+        "description": "GitHub Actions security review for workflow exploitation vulnerabilities. Use when asked to \"review GitHub Actions\", \"audit workflows\", \"check CI security\", \"GHA security\", \"workflow security review\", or review .github/workflows/ for pwn requests, expression injection, credential theft, and supply chain attacks. Exploitation-focused with concrete PoC scenarios.",
+        "license": "Apache-2.0",
+        "allowedTools": [
+          "Read",
+          "Grep",
+          "Glob",
+          "Bash",
+          "Task"
+        ],
+        "stars": 1228,
+        "archived": false,
+        "branch": "main",
+        "sha": "b11ee5163295996fa6449c4842749811c82ac77c",
+        "updated": "2026-09-29T16:12:07Z",
+        "files": [
+          "SKILL.md",
+          "references/ai-prompt-injection-via-ci.md",
+          "references/comment-triggered-commands.md",
+          "references/credential-escalation.md",
+          "references/expression-injection.md",
+          "references/permissions-and-secrets.md",
+          "references/pwn-request.md",
+          "references/real-world-attacks.md",
+          "references/runner-infrastructure.md",
+          "references/supply-chain.md"
+        ],
+        "flags": {
+          "scripts": false,
+          "shell": true,
+          "writes": false,
+          "network": false,
+          "review": false
+        },
+        "checked": "2026-12-06T04:57:06.128Z"
+      }
     },
     {
       "id": "AgentSecOps/SecOpsAgentKit/skills/devsecops/secrets-gitleaks",
@@ -253,7 +1230,41 @@
       "source": "curated",
       "added": "2026-12-06",
       "reviewed": false,
-      "blurb": "Detect hardcoded secrets with Gitleaks in pre-commit and CI."
+      "blurb": "Detect hardcoded secrets with Gitleaks in pre-commit and CI.",
+      "meta": {
+        "name": "secrets-gitleaks",
+        "description": "Hardcoded secret detection and prevention in git repositories and codebases using Gitleaks. Identifies passwords, API keys, tokens, and credentials through regex-based pattern matching and entropy analysis. Use when: (1) Scanning repositories for exposed secrets and credentials, (2) Implementing pre-commit hooks to prevent secret leakage, (3) Integrating secret detection into CI/CD pipelines, (4) Auditing codebases for compliance violations (PCI-DSS, SOC2, GDPR), (5) Establishing baseline secret detection and tracking new exposures, (6) Remediating historical secret exposures in git history.",
+        "license": null,
+        "allowedTools": [],
+        "stars": 239,
+        "archived": false,
+        "branch": "main",
+        "sha": "189d23f34f5e6a81170fcde12b76c71c898f8949",
+        "updated": "2026-04-15T08:47:32Z",
+        "files": [
+          "SKILL.md",
+          "assets/.gitkeep",
+          "assets/config-balanced.toml",
+          "assets/config-custom.toml",
+          "assets/config-strict.toml",
+          "assets/github-action.yml",
+          "assets/gitlab-ci.yml",
+          "assets/precommit-config.yaml",
+          "references/EXAMPLE.md",
+          "references/compliance_mapping.md",
+          "references/detection_rules.md",
+          "references/false_positives.md",
+          "references/remediation_guide.md"
+        ],
+        "flags": {
+          "scripts": false,
+          "shell": false,
+          "writes": false,
+          "network": false,
+          "review": false
+        },
+        "checked": "2026-12-06T04:57:06.529Z"
+      }
     },
     {
       "id": "wshobson/agents/plugins/cicd-automation/skills/secrets-management",
@@ -263,7 +1274,29 @@
       "source": "curated",
       "added": "2026-12-06",
       "reviewed": false,
-      "blurb": "Manage CI/CD secrets with Vault and AWS Secrets Manager."
+      "blurb": "Manage CI/CD secrets with Vault and AWS Secrets Manager.",
+      "meta": {
+        "name": "secrets-management",
+        "description": "Implement secure secrets management for CI/CD pipelines using Vault, AWS Secrets Manager, or native platform solutions. Use when handling sensitive credentials, rotating secrets, or securing CI/CD environments.",
+        "license": "MIT",
+        "allowedTools": [],
+        "stars": 43250,
+        "archived": false,
+        "branch": "main",
+        "sha": "0f73766f80b0b5eb6aa9faaa2fdf90df85a6793f",
+        "updated": "2026-10-30T23:34:03Z",
+        "files": [
+          "SKILL.md"
+        ],
+        "flags": {
+          "scripts": false,
+          "shell": false,
+          "writes": false,
+          "network": false,
+          "review": false
+        },
+        "checked": "2026-12-06T04:57:06.842Z"
+      }
     },
     {
       "id": "microsoft/skills/.github/plugins/azure-sdk-python/skills/azure-keyvault-py",
@@ -273,7 +1306,31 @@
       "source": "curated",
       "added": "2026-12-06",
       "reviewed": false,
-      "blurb": "Azure Key Vault SDK for Python."
+      "blurb": "Azure Key Vault SDK for Python.",
+      "meta": {
+        "name": "azure-keyvault-py",
+        "description": "Azure Key Vault SDK for Python. Use for secrets, keys, and certificates management with secure storage.\nTriggers: \"key vault\", \"SecretClient\", \"KeyClient\", \"CertificateClient\", \"secrets\", \"encryption keys\".",
+        "license": "MIT",
+        "allowedTools": [],
+        "stars": 3313,
+        "archived": false,
+        "branch": "main",
+        "sha": "e19efc27887e5f1a6380b9135cdbdbf10648fba7",
+        "updated": "2026-07-15T21:49:49Z",
+        "files": [
+          "SKILL.md",
+          "references/capabilities.md",
+          "references/non-hero-scenarios.md"
+        ],
+        "flags": {
+          "scripts": false,
+          "shell": false,
+          "writes": false,
+          "network": false,
+          "review": false
+        },
+        "checked": "2026-12-06T04:57:07.227Z"
+      }
     },
     {
       "id": "microsoft/azure-skills/skills/azure-compliance",
@@ -283,7 +1340,44 @@
       "source": "curated",
       "added": "2026-12-06",
       "reviewed": false,
-      "blurb": "Azure compliance and security audits with azqr, plus Key Vault expiry checks."
+      "blurb": "Azure compliance and security audits with azqr, plus Key Vault expiry checks.",
+      "meta": {
+        "name": "azure-compliance",
+        "description": "Run Azure compliance and security audits with azqr plus Key Vault expiration checks. Covers best-practice assessment, resource review, policy/compliance validation, and security posture checks. WHEN: compliance scan, security audit, BEFORE running azqr (compliance cli tool), Azure best practices, Key Vault expiration check, expired certificates, expiring secrets, orphaned resources, compliance assessment.",
+        "license": "MIT",
+        "allowedTools": [],
+        "stars": 1693,
+        "archived": false,
+        "branch": "main",
+        "sha": "74f27068b21b85807e35ae69ab3976756b060c03",
+        "updated": "2026-10-02T16:39:16Z",
+        "files": [
+          "SKILL.md",
+          "references/auth-best-practices.md",
+          "references/azqr-recommendations.md",
+          "references/azqr-remediation-patterns.md",
+          "references/azure-keyvault-expiration-audit.md",
+          "references/azure-quick-review.md",
+          "references/azure-resource-graph.md",
+          "references/sdk/azure-keyvault-certificates-rust.md",
+          "references/sdk/azure-keyvault-keys-rust.md",
+          "references/sdk/azure-keyvault-keys-ts.md",
+          "references/sdk/azure-keyvault-py.md",
+          "references/sdk/azure-keyvault-secrets-rust.md",
+          "references/sdk/azure-keyvault-secrets-ts.md",
+          "references/sdk/azure-security-keyvault-keys-dotnet.md",
+          "references/sdk/azure-security-keyvault-keys-java.md",
+          "references/sdk/azure-security-keyvault-secrets-java.md"
+        ],
+        "flags": {
+          "scripts": false,
+          "shell": false,
+          "writes": false,
+          "network": false,
+          "review": false
+        },
+        "checked": "2026-12-06T04:57:07.575Z"
+      }
     },
     {
       "id": "MicrosoftDocs/Agent-Skills/skills/azure-sentinel",
@@ -293,7 +1387,29 @@
       "source": "curated",
       "added": "2026-12-06",
       "reviewed": false,
-      "blurb": "Microsoft Sentinel expertise drawn from Microsoft Learn."
+      "blurb": "Microsoft Sentinel expertise drawn from Microsoft Learn.",
+      "meta": {
+        "name": "azure-sentinel",
+        "description": "Expert knowledge for Azure Sentinel development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when configuring Sentinel connectors, KQL analytics, automation/playbooks, ASIM schemas, or data lake integrations, and other Azure Sentinel related development tasks. Not for Azure Defender For Cloud (use azure-defender-for-cloud), Azure Security (use azure-security), Azure Monitor (use azure-monitor), Azure External Attack Surface Management (use azure-external-",
+        "license": "CC-BY-4.0",
+        "allowedTools": [],
+        "stars": 829,
+        "archived": false,
+        "branch": "main",
+        "sha": "6ecdaf59cde880d0ef3d1715357b6c0b0c6696d8",
+        "updated": "2026-11-02T00:05:04Z",
+        "files": [
+          "SKILL.md"
+        ],
+        "flags": {
+          "scripts": false,
+          "shell": false,
+          "writes": false,
+          "network": false,
+          "review": false
+        },
+        "checked": "2026-12-06T04:57:08.400Z"
+      }
     },
     {
       "id": "MicrosoftDocs/Agent-Skills/skills/azure-defender-for-cloud",
@@ -303,7 +1419,29 @@
       "source": "curated",
       "added": "2026-12-06",
       "reviewed": false,
-      "blurb": "Defender for Cloud expertise drawn from Microsoft Learn."
+      "blurb": "Defender for Cloud expertise drawn from Microsoft Learn.",
+      "meta": {
+        "name": "azure-defender-for-cloud",
+        "description": "Expert knowledge for Azure Defender For Cloud development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when securing VMs/containers, integrating SIEM/XDR, automating via API/CLI/ARG, or planning multicloud deployment, and other Azure Defender For Cloud related development tasks. Not for Azure Defender For Iot (use azure-defender-for-iot), Azure DDoS Protection (use azure-ddos-protection), Azure External Attack Surface Management (use azure-external-attack",
+        "license": "CC-BY-4.0",
+        "allowedTools": [],
+        "stars": 829,
+        "archived": false,
+        "branch": "main",
+        "sha": "9b16b5c7c7716949c83fc4bbdc448e0ada7f93a3",
+        "updated": "2026-11-09T00:06:15Z",
+        "files": [
+          "SKILL.md"
+        ],
+        "flags": {
+          "scripts": false,
+          "shell": false,
+          "writes": false,
+          "network": false,
+          "review": false
+        },
+        "checked": "2026-12-06T04:57:08.762Z"
+      }
     },
     {
       "id": "MicrosoftDocs/Agent-Skills/skills/azure-key-vault",
@@ -313,7 +1451,29 @@
       "source": "curated",
       "added": "2026-12-06",
       "reviewed": false,
-      "blurb": "Azure Key Vault expertise drawn from Microsoft Learn."
+      "blurb": "Azure Key Vault expertise drawn from Microsoft Learn.",
+      "meta": {
+        "name": "azure-key-vault",
+        "description": "Expert knowledge for Azure Key Vault development including troubleshooting, best practices, decision making, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when using Key Vault/Managed HSM with Private Link, Entra ID RBAC, BYOK/HSM keys, Event Grid, or Terraform, and other Azure Key Vault related development tasks. Not for Azure Cloud Hsm (use azure-cloud-hsm), Azure Dedicated HSM (use azure-dedicated-hsm), Azure Attestation (use azure-attestation), Azure Information Protection (use azure-information-protection).",
+        "license": "CC-BY-4.0",
+        "allowedTools": [],
+        "stars": 829,
+        "archived": false,
+        "branch": "main",
+        "sha": "9b16b5c7c7716949c83fc4bbdc448e0ada7f93a3",
+        "updated": "2026-11-09T00:06:15Z",
+        "files": [
+          "SKILL.md"
+        ],
+        "flags": {
+          "scripts": false,
+          "shell": false,
+          "writes": false,
+          "network": false,
+          "review": false
+        },
+        "checked": "2026-12-06T04:57:09.064Z"
+      }
     },
     {
       "id": "MicrosoftDocs/Agent-Skills/skills/azure-security",
@@ -323,7 +1483,29 @@
       "source": "curated",
       "added": "2026-12-06",
       "reviewed": false,
-      "blurb": "Azure security services expertise drawn from Microsoft Learn."
+      "blurb": "Azure security services expertise drawn from Microsoft Learn.",
+      "meta": {
+        "name": "azure-security",
+        "description": "Expert knowledge for Azure Security development including best practices, decision making, security, configuration, integrations & coding patterns, and deployment. Use when configuring Azure antimalware, container SBOM/signing, CMK encryption, AKS/VM hardening, or Key Vault keys, and other Azure Security related development tasks. Not for Azure Defender For Cloud (use azure-defender-for-cloud), Azure Information Protection (use azure-information-protection), Azure DDoS Protection (use azure-ddos-protection), Azure Web Application Firewall (use azure-web-application-firewall).",
+        "license": "CC-BY-4.0",
+        "allowedTools": [],
+        "stars": 829,
+        "archived": false,
+        "branch": "main",
+        "sha": "326540fbb5cc3c629ba90ad2afd24bff06ed759a",
+        "updated": "2026-09-28T01:14:23Z",
+        "files": [
+          "SKILL.md"
+        ],
+        "flags": {
+          "scripts": false,
+          "shell": false,
+          "writes": false,
+          "network": false,
+          "review": false
+        },
+        "checked": "2026-12-06T04:57:09.408Z"
+      }
     },
     {
       "id": "AgentSecOps/SecOpsAgentKit/skills/incident-response/ir-velociraptor",
@@ -333,7 +1515,41 @@
       "source": "curated",
       "added": "2026-12-06",
       "reviewed": false,
-      "blurb": "DFIR collection and hunting with Velociraptor."
+      "blurb": "DFIR collection and hunting with Velociraptor.",
+      "meta": {
+        "name": "ir-velociraptor",
+        "description": "Endpoint visibility, digital forensics, and incident response using Velociraptor Query Language (VQL) for evidence collection and threat hunting at scale. Use when: (1) Conducting forensic investigations across multiple endpoints, (2) Hunting for indicators of compromise or suspicious activities, (3) Collecting endpoint telemetry and artifacts for incident analysis, (4) Performing live response and evidence preservation, (5) Monitoring endpoints for security events, (6) Creating custom forensic artifacts for specific threat scenarios.",
+        "license": null,
+        "allowedTools": [],
+        "stars": 239,
+        "archived": false,
+        "branch": "main",
+        "sha": "189d23f34f5e6a81170fcde12b76c71c898f8949",
+        "updated": "2026-04-15T08:47:32Z",
+        "files": [
+          "SKILL.md",
+          "assets/.gitkeep",
+          "assets/artifact-template.yaml",
+          "assets/ci-config-template.yml",
+          "assets/hunt-template.yaml",
+          "assets/offline-collector-config.yaml",
+          "assets/rule-template.yaml",
+          "references/EXAMPLE.md",
+          "references/WORKFLOW_CHECKLIST.md",
+          "references/artifact-development.md",
+          "references/deployment-guide.md",
+          "references/mitre-attack-mapping.md",
+          "references/vql-patterns.md"
+        ],
+        "flags": {
+          "scripts": false,
+          "shell": false,
+          "writes": false,
+          "network": false,
+          "review": false
+        },
+        "checked": "2026-12-06T04:57:09.781Z"
+      }
     },
     {
       "id": "wshobson/agents/plugins/incident-response/skills/incident-runbook-templates",
@@ -343,7 +1559,30 @@
       "source": "curated",
       "added": "2026-12-06",
       "reviewed": false,
-      "blurb": "Incident runbooks with escalation and recovery steps."
+      "blurb": "Incident runbooks with escalation and recovery steps.",
+      "meta": {
+        "name": "incident-runbook-templates",
+        "description": "Create structured incident response runbooks with step-by-step procedures, escalation paths, and recovery actions. Use this skill when building a service outage runbook for a payment processing system; creating database incident procedures covering connection pool exhaustion, replication lag, and disk space alerts; onboarding new on-call engineers who need step-by-step recovery guides written for a 3 AM brain; or standardizing escalation matrices across multiple engineering teams.",
+        "license": "MIT",
+        "allowedTools": [],
+        "stars": 43250,
+        "archived": false,
+        "branch": "main",
+        "sha": "be57c0b2e3c05c528ca6132b87410b385718775f",
+        "updated": "2026-05-22T12:18:21Z",
+        "files": [
+          "SKILL.md",
+          "references/details.md"
+        ],
+        "flags": {
+          "scripts": false,
+          "shell": false,
+          "writes": false,
+          "network": false,
+          "review": false
+        },
+        "checked": "2026-12-06T04:57:10.070Z"
+      }
     },
     {
       "id": "mukul975/Anthropic-Cybersecurity-Skills/skills/building-incident-response-playbook",
@@ -353,7 +1592,755 @@
       "source": "curated",
       "added": "2026-12-06",
       "reviewed": false,
-      "blurb": "Design incident response playbooks."
+      "blurb": "Design incident response playbooks.",
+      "meta": {
+        "name": "building-incident-response-playbook",
+        "description": "Designs and documents structured incident response playbooks with step-by-step",
+        "license": "Apache-2.0",
+        "allowedTools": [],
+        "stars": 37199,
+        "archived": false,
+        "branch": "main",
+        "sha": "2fb6a9faff42977f9e64b1f0dcb97bb2a1e67267",
+        "updated": "2026-08-02T16:32:13Z",
+        "files": [
+          "LICENSE",
+          "SKILL.md",
+          "references/api-reference.md",
+          "scripts/agent.py"
+        ],
+        "flags": {
+          "scripts": true,
+          "shell": false,
+          "writes": false,
+          "network": true,
+          "review": false
+        },
+        "checked": "2026-12-06T04:57:10.535Z"
+      }
+    },
+    {
+      "id": "jmanuelrosa/agent-catalog/skills/owasp",
+      "repo": "jmanuelrosa/agent-catalog",
+      "path": "skills/owasp",
+      "category": "identity",
+      "source": "discovered",
+      "added": "2026-12-06",
+      "reviewed": false,
+      "score": 22,
+      "meta": {
+        "name": "owasp",
+        "description": "The OWASP Cheat Sheet Series distilled into read-only checks, one reference per security topic, each check tagged with the staff-engineer seat that owns it. Use when implementing, reviewing, or assessing code that touches authentication, MFA or passkeys, sessions and cookies, JWT, OAuth or SAML, authorization and tenancy, injection, XML or deserialization, XSS and CSP, CSRF, clickjacking and cross-origin, security headers, TLS and web caching, third-party scripts, REST, GraphQL, gRPC, WebSockets or webhooks, SSRF, file upload, cryptography and keys, secrets, security logging and error handling",
+        "license": "MIT",
+        "allowedTools": [],
+        "stars": 0,
+        "archived": false,
+        "branch": "main",
+        "sha": "e53970468c52e40df587a88c38e92c618ad5627b",
+        "updated": "2026-10-31T00:10:29Z",
+        "files": [
+          "SKILL.md",
+          "SOURCES.md",
+          "SPEC.md",
+          "references/abuse-dos-and-business-logic.md",
+          "references/ai-agents-and-mcp.md",
+          "references/authentication.md",
+          "references/authorization-testing.md",
+          "references/authorization.md",
+          "references/ci-cd.md",
+          "references/client-code-and-third-party.md",
+          "references/cloud-and-infrastructure.md",
+          "references/containers-and-kubernetes.md",
+          "references/cross-origin-and-browser.md",
+          "references/cryptography-and-keys.md",
+          "references/embedded-and-vehicles.md",
+          "references/file-upload.md",
+          "references/graphql-grpc-and-websockets.md",
+          "references/http-headers-tls-and-caching.md",
+          "references/injection.md",
+          "references/llm-prompt-injection-and-rag.md",
+          "references/logging-and-error-handling.md",
+          "references/mfa-passkeys-and-transaction-signing.md",
+          "references/mobile.md",
+          "references/multi-tenancy.md",
+          "references/network-zero-trust-and-microservices.md",
+          "references/privacy-and-payments.md",
+          "references/rest-and-webhooks.md",
+          "references/secrets-management.md",
+          "references/secure-sdlc.md",
+          "references/sessions-and-cookies.md",
+          "references/ssrf.md",
+          "references/stack-c-toolchain.md",
+          "references/stack-dotnet.md",
+          "references/stack-java.md",
+          "references/stack-nodejs-and-nextjs.md",
+          "references/stack-php.md",
+          "references/stack-python.md",
+          "references/stack-ruby-on-rails.md",
+          "references/supply-chain-and-dependencies.md",
+          "references/tokens-and-federation.md",
+          "references/xml-and-deserialization.md",
+          "references/xss-and-csp.md"
+        ],
+        "flags": {
+          "scripts": false,
+          "shell": false,
+          "writes": false,
+          "network": false,
+          "review": false
+        },
+        "checked": "2026-12-06T04:58:54.308Z"
+      }
+    },
+    {
+      "id": "mr-daedalium/ostack-saas/cso",
+      "repo": "mr-daedalium/ostack-saas",
+      "path": "cso",
+      "category": "threat-modeling",
+      "source": "discovered",
+      "added": "2026-12-06",
+      "reviewed": false,
+      "score": 20,
+      "meta": {
+        "name": "cso",
+        "description": "Chief Security Officer mode. Performs OWASP Top 10 audit, STRIDE threat modeling,\nattack surface analysis, auth flow verification, secret detection, dependency CVE\nscanning, supply chain risk assessment, and data classification review.\nUse when: \"security audit\", \"threat model\", \"pentest review\", \"OWASP\", \"CSO review\".",
+        "license": "MIT",
+        "allowedTools": [
+          "Bash",
+          "Read",
+          "Grep",
+          "Glob",
+          "Write",
+          "AskUserQuestion"
+        ],
+        "stars": 116,
+        "archived": false,
+        "branch": "main",
+        "sha": "a75734e0c66e790d22aa9f46e125685341716f4e",
+        "updated": "2026-03-29T03:45:51Z",
+        "files": [
+          "SKILL.md",
+          "SKILL.md.tmpl"
+        ],
+        "flags": {
+          "scripts": false,
+          "shell": true,
+          "writes": true,
+          "network": false,
+          "review": false
+        },
+        "checked": "2026-12-06T04:59:18.431Z"
+      }
+    },
+    {
+      "id": "darfaz/clawmoat/skill",
+      "repo": "darfaz/clawmoat",
+      "path": "skill",
+      "category": "appsec",
+      "source": "discovered",
+      "added": "2026-12-06",
+      "reviewed": false,
+      "score": 12,
+      "meta": {
+        "name": "clawmoat",
+        "description": "Real-time AI agent security scanner. Detects prompt injection, jailbreak attempts, credential/secret leaks, PII exposure, and dangerous tool calls. Activate when: (1) scanning inbound messages or tool outputs for prompt injection, (2) checking outbound content for credential leaks or PII, (3) auditing agent session logs for security events, (4) evaluating tool call safety before execution, (5) user asks about security scanning or threat detection. Covers OWASP Top 10 Agentic AI risks.",
+        "license": "MIT",
+        "allowedTools": [],
+        "stars": 46,
+        "archived": false,
+        "branch": "main",
+        "sha": "922f89a838ca19e3e9fea792061adfe3dd1cbd7e",
+        "updated": "2026-02-16T23:00:32Z",
+        "files": [
+          "README.md",
+          "SKILL.md",
+          "scripts/audit.sh",
+          "scripts/scan.sh",
+          "scripts/test.sh"
+        ],
+        "flags": {
+          "scripts": true,
+          "shell": false,
+          "writes": false,
+          "network": false,
+          "review": false
+        },
+        "checked": "2026-12-06T04:59:13.667Z"
+      }
+    },
+    {
+      "id": "yariv1025/skills/owasp-top-10",
+      "repo": "yariv1025/skills",
+      "path": "owasp-top-10",
+      "category": "identity",
+      "source": "discovered",
+      "added": "2026-12-06",
+      "reviewed": false,
+      "score": 12,
+      "meta": {
+        "name": "owasp-top-10",
+        "description": "OWASP Top 10 web application security risks - prevention, detection, and remediation. Use when implementing or reviewing access control, authentication, crypto/sensitive data, input validation and injection, secure design, security configuration, dependency management, session/identity, deserialization or CI/CD integrity, logging and monitoring, or server-side requests (SSRF).",
+        "license": null,
+        "allowedTools": [],
+        "stars": 2,
+        "archived": false,
+        "branch": "main",
+        "sha": "fd1eff0181da0bc1a7c38fb3915290d2066b2841",
+        "updated": "2026-02-05T12:19:37Z",
+        "files": [
+          "SKILL.md",
+          "references/a01-broken-access-control.md",
+          "references/a02-cryptographic-failures.md",
+          "references/a03-injection.md",
+          "references/a04-insecure-design.md",
+          "references/a05-security-misconfiguration.md",
+          "references/a06-vulnerable-components.md",
+          "references/a07-authentication-failures.md",
+          "references/a08-integrity-failures.md",
+          "references/a09-logging-monitoring-failures.md",
+          "references/a10-ssrf.md"
+        ],
+        "flags": {
+          "scripts": false,
+          "shell": false,
+          "writes": false,
+          "network": false,
+          "review": false
+        },
+        "checked": "2026-12-06T04:59:05.225Z"
+      }
+    },
+    {
+      "id": "ohmyjahh/xquads-squads/cybersecurity",
+      "repo": "ohmyjahh/xquads-squads",
+      "path": "cybersecurity",
+      "category": "appsec",
+      "source": "discovered",
+      "added": "2026-12-06",
+      "reviewed": false,
+      "score": 10,
+      "meta": {
+        "name": "cybersecurity",
+        "description": "Squad de 15 agentes de seguranca ofensiva e defensiva (Georgia Weidman, Peter Kim, Jim Manico, Chris Sanders, Omar Santos, Marcus Carey) cobrindo pentest, red team, blue team, AppSec, recon e resposta a incidente. Use SOMENTE em contexto autorizado: teste de intrusao contratado, CTF, pesquisa de seguranca ou defesa da propria infraestrutura. Gatilhos: pentest, vulnerabilidade, OWASP, recon, hardening, incidente de seguranca, auditoria de seguranca, CVE, exploit, blue team, red team.",
+        "license": "MIT",
+        "allowedTools": [],
+        "stars": 284,
+        "archived": false,
+        "branch": "main",
+        "sha": "b4610d092bf16ceffd6b21345f2ac5e220e8b318",
+        "updated": "2026-09-25T15:21:52Z",
+        "files": [
+          "README.md",
+          "SKILL.md",
+          "agents/busterer.md",
+          "agents/cartographer.md",
+          "agents/chris-sanders.md",
+          "agents/command-generator.md",
+          "agents/cyber-chief.md",
+          "agents/dirber.md",
+          "agents/fuzzer.md",
+          "agents/georgia-weidman.md",
+          "agents/jim-manico.md",
+          "agents/marcus-carey.md",
+          "agents/omar-santos.md",
+          "agents/peter-kim.md",
+          "agents/ripper.md",
+          "agents/rogue.md",
+          "agents/shannon-runner.md",
+          "checklists/output-quality.md",
+          "config/config.yaml",
+          "data/routing-catalog.yaml",
+          "data/security-tools-catalog.yaml",
+          "squad.yaml",
+          "tasks/analyze-vulnerability.md",
+          "tasks/assess-security.md",
+          "tasks/audit-app-security.md",
+          "tasks/diagnose.md",
+          "tasks/generate-commands.md",
+          "tasks/respond-incident.md",
+          "tasks/review.md",
+          "tasks/run-pentest.md",
+          "tasks/run-recon.md",
+          "workflows/wf-incident-response.yaml",
+          "workflows/wf-pentest-engagement.yaml"
+        ],
+        "flags": {
+          "scripts": false,
+          "shell": false,
+          "writes": false,
+          "network": false,
+          "review": false
+        },
+        "checked": "2026-12-06T04:59:03.938Z"
+      }
+    },
+    {
+      "id": "garagon/nanostack/security",
+      "repo": "garagon/nanostack",
+      "path": "security",
+      "category": "appsec",
+      "source": "discovered",
+      "added": "2026-12-06",
+      "reviewed": false,
+      "score": 10,
+      "meta": {
+        "name": "security",
+        "description": "Use before shipping to production. Performs OWASP Top 10 audit and STRIDE threat modeling against the codebase. Supports --quick, --standard, --thorough modes. Also use when the user asks to check security, audit code, or review for vulnerabilities. Triggers on /security.",
+        "license": "Apache-2.0",
+        "allowedTools": [],
+        "stars": 209,
+        "archived": false,
+        "branch": "main",
+        "sha": "0372aed555589e3d856b7eeff7051266ee564f4d",
+        "updated": "2026-09-10T13:14:53Z",
+        "files": [
+          "SKILL.md",
+          "agents/openai.yaml",
+          "references/owasp-checklist.md",
+          "templates/security-report.md"
+        ],
+        "flags": {
+          "scripts": false,
+          "shell": false,
+          "writes": false,
+          "network": false,
+          "review": false
+        },
+        "checked": "2026-12-06T04:58:58.367Z"
+      }
+    },
+    {
+      "id": "AgriciDaniel/pya/skills/pya",
+      "repo": "AgriciDaniel/pya",
+      "path": "skills/pya",
+      "category": "identity",
+      "source": "discovered",
+      "added": "2026-12-06",
+      "reviewed": false,
+      "score": 8,
+      "meta": {
+        "name": "pya",
+        "description": "Audits a codebase for security problems with parallel read-only specialist agents and a verifier pass. Covers code vulnerabilities, authorization, secrets, dependencies and malicious packages checked against a dated threat feed, infrastructure and CI pipelines, malware and backdoors mapped to MITRE ATT&CK, AI-generated code smells, business logic, and AI agent, MCP and LLM risks. Produces a scored report (0 to 100, grade A to F) with a prioritized fix queue.",
+        "license": "MIT",
+        "allowedTools": [
+          "Read",
+          "Grep",
+          "Glob",
+          "Agent",
+          "Bash(python3",
+          "-I",
+          "\"${CLAUDE_SKILL_DIR}/scripts/*)",
+          "Bash(python3",
+          "-I",
+          "${CLAUDE_SKILL_DIR}/scripts/*)",
+          "Bash(git",
+          "-C",
+          "*",
+          "diff",
+          "*)",
+          "Bash(git",
+          "-C",
+          "*",
+          "merge-base",
+          "*)",
+          "Bash(git",
+          "-C",
+          "*",
+          "rev-parse",
+          "*)"
+        ],
+        "stars": 317,
+        "archived": false,
+        "branch": "main",
+        "sha": "e64ca2f4382805f11770f36fe9d68160e4e7fced",
+        "updated": "2026-10-23T13:12:28Z",
+        "files": [
+          "SKILL.md",
+          "feed/2026-10.json",
+          "feed/README.md",
+          "feed/schema.json",
+          "references/agentic-security.md",
+          "references/compliance-matrix.md",
+          "references/false-positive-suppression.md",
+          "references/iac-patterns/dockerfile.md",
+          "references/iac-patterns/github-actions.md",
+          "references/iac-patterns/kubernetes.md",
+          "references/iac-patterns/terraform.md",
+          "references/language-patterns/c-cpp.md",
+          "references/language-patterns/csharp.md",
+          "references/language-patterns/go.md",
+          "references/language-patterns/java.md",
+          "references/language-patterns/javascript-typescript.md",
+          "references/language-patterns/php.md",
+          "references/language-patterns/python.md",
+          "references/language-patterns/ruby.md",
+          "references/language-patterns/rust.md",
+          "references/language-patterns/shell-bash.md",
+          "references/language-patterns/swift-kotlin.md",
+          "references/report-template.md",
+          "references/response-order.md",
+          "references/scoring-rubric.md",
+          "references/seeds.json",
+          "references/semgrep-patterns.md",
+          "references/standards.md",
+          "references/threat-intelligence.md",
+          "references/vulnerability-taxonomy.md",
+          "scripts/_pya_common.py",
+          "scripts/feed_match.py",
+          "scripts/inventory.py",
+          "scripts/ioc_scan.py",
+          "scripts/run_tools.py",
+          "scripts/score.py",
+          "scripts/update_kev.py",
+          "scripts/validate_feed.py"
+        ],
+        "flags": {
+          "scripts": true,
+          "shell": true,
+          "writes": false,
+          "network": true,
+          "review": false
+        },
+        "checked": "2026-12-06T04:59:16.333Z"
+      }
+    },
+    {
+      "id": "zakirkun/ice-tea/skills/web/xss",
+      "repo": "zakirkun/ice-tea",
+      "path": "skills/web/xss",
+      "category": "appsec",
+      "source": "discovered",
+      "added": "2026-12-06",
+      "reviewed": false,
+      "score": 8,
+      "meta": {
+        "name": "cross-site-scripting-xss-detection",
+        "description": "Detects DOM-based XSS vulnerabilities by tracing user input to dangerous sinks like innerHTML, eval, and document.write. Use when reviewing JavaScript or TypeScript for XSS risks, unsafe DOM manipulation, or security audit.",
+        "license": null,
+        "allowedTools": [],
+        "stars": 40,
+        "archived": false,
+        "branch": "main",
+        "sha": "23b05b56cb8df3906ed2ff67bde0b5589e3e239e",
+        "updated": "2026-04-23T19:59:24Z",
+        "files": [
+          "SKILL.md",
+          "patterns.yaml"
+        ],
+        "flags": {
+          "scripts": false,
+          "shell": false,
+          "writes": false,
+          "network": false,
+          "review": false
+        },
+        "checked": "2026-12-06T04:59:26.347Z"
+      }
+    },
+    {
+      "id": "simota/agent-skills/canon",
+      "repo": "simota/agent-skills",
+      "path": "canon",
+      "category": "compliance",
+      "source": "discovered",
+      "added": "2026-12-06",
+      "reviewed": false,
+      "score": 6,
+      "meta": {
+        "name": "canon",
+        "description": "Assessing standards, regulatory controls, and legal-document coverage with cited evidence and proposed wording. Use for OWASP/WCAG/SOC2/PCI/HIPAA or ToS/privacy/DPA reviews; not legal advice or code fixes.",
+        "license": "MIT",
+        "allowedTools": [],
+        "stars": 107,
+        "archived": false,
+        "branch": "main",
+        "sha": "86e932e42173c3177a031c7a9949d0bfd40c3251",
+        "updated": "2026-10-14T22:22:22Z",
+        "files": [
+          "SKILL.md",
+          "_common",
+          "reference/_common",
+          "reference/anthropic-skill-standards.md",
+          "reference/autorun-schema.md",
+          "reference/compliance-templates.md",
+          "reference/cookie-consent.md",
+          "reference/dpa-review.md",
+          "reference/eula-review.md",
+          "reference/fix-prompt-generation.md",
+          "reference/gdpr-compliance.md",
+          "reference/legal-document-checklists.md",
+          "reference/legal-review-examples.md",
+          "reference/legal-review-handoffs.md",
+          "reference/legal-review-patterns.md",
+          "reference/nist-csf.md",
+          "reference/pci-dss.md",
+          "reference/recipes-index.md",
+          "reference/reference-index.md",
+          "reference/regulatory-audit-readiness.md",
+          "reference/regulatory-compliance-reporting.md",
+          "reference/regulatory-control-mapping.md",
+          "reference/regulatory-frameworks.md",
+          "reference/regulatory-gdpr-eu-ai-act.md",
+          "reference/regulatory-handoff-formats.md",
+          "reference/regulatory-vendor-risk-assessment.md",
+          "reference/security-standards.md"
+        ],
+        "flags": {
+          "scripts": false,
+          "shell": false,
+          "writes": false,
+          "network": false,
+          "review": false
+        },
+        "checked": "2026-12-06T04:59:03.096Z"
+      }
+    },
+    {
+      "id": "ypyik0669/ctf-codex/skills/ctf",
+      "repo": "ypyik0669/ctf-codex",
+      "path": "skills/ctf",
+      "category": "appsec",
+      "source": "discovered",
+      "added": "2026-12-06",
+      "reviewed": false,
+      "score": 6,
+      "meta": {
+        "name": "ctf",
+        "description": "Runtime-first CTF, authorized challenge, universal pre-release defensive security audit, and responsible safety bug bounty workflow. Use when the user asks for CTF, bug bounty-style proof paths, challenge targets, web/API/rev/pwn/crypto/mobile/cloud proof-of-concept work, signature verification analysis, replay/mutation probes, reverse-engineering resistance, API key/payment/auth leakage checks, release-blocking security review for any user-owned web/API/app/cloud/package project, or responsible AI safety vulnerability reports with scope, reproducibility, tangible harm, and remediation.",
+        "license": "MIT",
+        "allowedTools": [],
+        "stars": 64,
+        "archived": false,
+        "branch": "master",
+        "sha": "38d1081c276e39ca1abaa728bb4b9476ec0d65d6",
+        "updated": "2026-06-13T16:44:34Z",
+        "files": [
+          "SKILL.md",
+          "agents/openai.yaml",
+          "references/core-contract.md",
+          "references/defensive-prompts.md",
+          "references/release-audit.md",
+          "references/safety-bounty.md"
+        ],
+        "flags": {
+          "scripts": false,
+          "shell": false,
+          "writes": false,
+          "network": false,
+          "review": false
+        },
+        "checked": "2026-12-06T04:59:14.491Z"
+      }
+    },
+    {
+      "id": "ayam04/fya/skills/fya",
+      "repo": "ayam04/fya",
+      "path": "skills/fya",
+      "category": "appsec",
+      "source": "discovered",
+      "added": "2026-12-06",
+      "reviewed": false,
+      "score": 6,
+      "meta": {
+        "name": "fya",
+        "description": "Use when the user wants to security-test or break an application they own or are authorized to test. Triggers include \"scan my app\", \"pentest my localhost\", \"break my app\", \"security test this API\", \"check my APK for vulnerabilities\", \"run an OWASP scan\", \"find security issues in my web app\", \"black box / gray box / white box test this\", \"fuzz my inputs\", \"static analysis of my code\", \"check this repo for secrets\", or pointing Claude at a localhost URL, an .apk file, or a source code directory and asking what is wrong with it. Performs dynamic, non-destructive black/gray-box testing of a runni",
+        "license": null,
+        "allowedTools": [],
+        "stars": 42,
+        "archived": false,
+        "branch": "main",
+        "sha": "7551308caaf9e573a9dd936ebe4b2c58e377432d",
+        "updated": "2026-08-18T10:24:09Z",
+        "files": [
+          "SKILL.md",
+          "references/apk.md",
+          "references/checks.md",
+          "references/report-template.md",
+          "references/strategies.md",
+          "references/tls-api.md",
+          "references/web.md",
+          "scripts/apk_scan.py"
+        ],
+        "flags": {
+          "scripts": true,
+          "shell": false,
+          "writes": false,
+          "network": false,
+          "review": false
+        },
+        "checked": "2026-12-06T04:59:17.352Z"
+      }
+    },
+    {
+      "id": "iEatFishFingers/personal-agents-skills/owasp-audit",
+      "repo": "iEatFishFingers/personal-agents-skills",
+      "path": "owasp-audit",
+      "category": "appsec",
+      "source": "discovered",
+      "added": "2026-12-06",
+      "reviewed": false,
+      "score": 6,
+      "meta": {
+        "name": "owasp-audit",
+        "description": "Run a security lead that sends 10 auditor agents through an app, one per OWASP Top 10 risk (with the OWASP Mobile Top 10 folded in), merges their findings into one ranked list, optionally fixes them, and then has 2 gate agents jointly verify that the fixes close the holes and nothing broken gets committed. Use when the user asks for a \"security audit\", \"security review\", \"OWASP\", \"top 10\", \"pen test my app\", \"check for security holes\", or wants security findings re-checked (\"security retest\").",
+        "license": null,
+        "allowedTools": [],
+        "stars": 0,
+        "archived": false,
+        "branch": "main",
+        "sha": "52c12ff4695c3fc2c8aa9333a67a1d55134d0cee",
+        "updated": "2026-11-11T11:27:53Z",
+        "files": [
+          "SKILL.md",
+          "auditors.md",
+          "gate.md"
+        ],
+        "flags": {
+          "scripts": false,
+          "shell": false,
+          "writes": false,
+          "network": false,
+          "review": false
+        },
+        "checked": "2026-12-06T04:59:09.409Z"
+      }
+    },
+    {
+      "id": "daymade/claude-code-skills/qa-expert",
+      "repo": "daymade/claude-code-skills",
+      "path": "qa-expert",
+      "category": "appsec",
+      "source": "discovered",
+      "added": "2026-12-06",
+      "reviewed": false,
+      "score": 4,
+      "meta": {
+        "name": "qa-expert",
+        "description": "Sets up QA testing processes: test strategies, Google Testing Standards test cases, P0-P4 bug tracking, quality metrics, progress reports, autonomous execution via master prompts, and OWASP security testing, with third-party QA handoff docs. Use when establishing QA infrastructure, writing test cases, executing test plans, or tracking bugs. Not for auditing an already-rendered UI (use frontend-visual-qa).",
+        "license": "MIT",
+        "allowedTools": [],
+        "stars": 1564,
+        "archived": false,
+        "branch": "main",
+        "sha": "c7e6aeb50e664bc99bfd550cf78a3959a28b9d5d",
+        "updated": "2026-11-14T12:06:36Z",
+        "files": [
+          "SKILL.md",
+          "assets/templates/TEST-CASE-TEMPLATE.md",
+          "references/admission-recovery-acceptance.md",
+          "references/async-edit-conflict-acceptance.md",
+          "references/day1_onboarding.md",
+          "references/file-persistence-cli-acceptance.md",
+          "references/google_testing_standards.md",
+          "references/ground_truth_principle.md",
+          "references/llm_prompts_library.md",
+          "references/master_qa_prompt.md",
+          "references/migration-fixture-acceptance.md",
+          "references/runtime-compatibility-acceptance.md",
+          "references/transaction-recovery-acceptance.md",
+          "scripts/calculate_metrics.py",
+          "scripts/init_qa_project.py"
+        ],
+        "flags": {
+          "scripts": true,
+          "shell": false,
+          "writes": false,
+          "network": false,
+          "review": false
+        },
+        "checked": "2026-12-06T04:58:51.569Z"
+      }
+    },
+    {
+      "id": "simota/agent-skills/breach",
+      "repo": "simota/agent-skills",
+      "path": "breach",
+      "category": "appsec",
+      "source": "discovered",
+      "added": "2026-12-06",
+      "reviewed": false,
+      "score": 4,
+      "meta": {
+        "name": "breach",
+        "description": "Designing red team attack scenarios, threat models, MITRE ATT&CK/OWASP application, Purple Team exercises, and AI/LLM red teaming. Use when adversarial security validation is needed.",
+        "license": "MIT",
+        "allowedTools": [],
+        "stars": 107,
+        "archived": false,
+        "branch": "main",
+        "sha": "350ad2b18cb8092a3c8c0ccc15e97622a78f2634",
+        "updated": "2026-10-14T14:19:20Z",
+        "files": [
+          "SKILL.md",
+          "_common",
+          "reference/_common",
+          "reference/ai-red-teaming.md",
+          "reference/attack-playbooks.md",
+          "reference/autorun-schema.md",
+          "reference/handoffs.md",
+          "reference/phishing-campaign-design.md",
+          "reference/recipes-index.md",
+          "reference/social-engineering-design.md",
+          "reference/supply-chain-attack-design.md",
+          "reference/threat-modeling.md"
+        ],
+        "flags": {
+          "scripts": false,
+          "shell": false,
+          "writes": false,
+          "network": false,
+          "review": false
+        },
+        "checked": "2026-12-06T04:59:02.783Z"
+      }
+    },
+    {
+      "id": "simota/agent-skills/gauge",
+      "repo": "simota/agent-skills",
+      "path": "gauge",
+      "category": "compliance",
+      "source": "discovered",
+      "added": "2026-12-06",
+      "reviewed": false,
+      "score": 4,
+      "meta": {
+        "name": "gauge",
+        "description": "Auditing SKILL.md normalization and compliance: scans the 21-item checklist, classifies violations, produces fix snippets. Use when auditing SKILL.md compliance or ecosystem health.",
+        "license": "MIT",
+        "allowedTools": [],
+        "stars": 107,
+        "archived": false,
+        "branch": "main",
+        "sha": "e7cdf4572c7ba74d462a1feecf65c30a36fefb05",
+        "updated": "2026-10-19T12:49:06Z",
+        "files": [
+          "SKILL.md",
+          "_common",
+          "reference/_common",
+          "reference/architect",
+          "reference/autorun-schema.md",
+          "reference/compass",
+          "reference/content-quality-audit.md",
+          "reference/detection-patterns.md",
+          "reference/fix-templates.md",
+          "reference/launch",
+          "reference/nexus",
+          "reference/normalization-checklist.md",
+          "reference/official-standards.md",
+          "reference/report-templates.md",
+          "reference/self-evolution.md",
+          "reference/staleness-detection.md",
+          "reference/web-sources.md"
+        ],
+        "flags": {
+          "scripts": false,
+          "shell": false,
+          "writes": false,
+          "network": false,
+          "review": false
+        },
+        "checked": "2026-12-06T04:59:20.520Z"
+      }
     }
   ]
 }
