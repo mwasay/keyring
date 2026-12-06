@@ -1,0 +1,359 @@
+{
+  "name": "Keyring",
+  "publisher": "Mohammed Wasay",
+  "site": "https://www.mowasay.com/keyring/",
+  "spec": "https://agentskills.io",
+  "updated": null,
+  "skills": [
+    {
+      "id": "microsoft/azure-skills/skills/entra-app-registration",
+      "repo": "microsoft/azure-skills",
+      "path": "skills/entra-app-registration",
+      "category": "identity",
+      "source": "curated",
+      "added": "2026-12-06",
+      "reviewed": false,
+      "blurb": "Entra ID app registration, OAuth 2.0, MSAL, API permissions and service principals."
+    },
+    {
+      "id": "microsoft/azure-skills/skills/entra-agent-id",
+      "repo": "microsoft/azure-skills",
+      "path": "skills/entra-agent-id",
+      "category": "identity",
+      "source": "curated",
+      "added": "2026-12-06",
+      "reviewed": false,
+      "blurb": "Provision Entra Agent ID blueprints and agent identities with Microsoft Graph, including OBO token exchange."
+    },
+    {
+      "id": "microsoft/skills/.github/plugins/azure-sdk-python/skills/azure-identity-py",
+      "repo": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-python/skills/azure-identity-py",
+      "category": "identity",
+      "source": "curated",
+      "added": "2026-12-06",
+      "reviewed": false,
+      "blurb": "Azure Identity SDK for Python: DefaultAzureCredential and managed identity."
+    },
+    {
+      "id": "auth0/agent-skills/plugins/auth0/skills/auth0",
+      "repo": "auth0/agent-skills",
+      "path": "plugins/auth0/skills/auth0",
+      "category": "identity",
+      "source": "curated",
+      "added": "2026-12-06",
+      "reviewed": false,
+      "blurb": "Add sign-in, sessions, tokens, MFA and passkeys with Auth0, and protect APIs."
+    },
+    {
+      "id": "wshobson/agents/plugins/developer-essentials/skills/auth-implementation-patterns",
+      "repo": "wshobson/agents",
+      "path": "plugins/developer-essentials/skills/auth-implementation-patterns",
+      "category": "identity",
+      "source": "curated",
+      "added": "2026-12-06",
+      "reviewed": false,
+      "blurb": "JWT, OAuth2, session and RBAC implementation patterns."
+    },
+    {
+      "id": "mukul975/Anthropic-Cybersecurity-Skills/skills/auditing-azure-active-directory-configuration",
+      "repo": "mukul975/Anthropic-Cybersecurity-Skills",
+      "path": "skills/auditing-azure-active-directory-configuration",
+      "category": "identity",
+      "source": "curated",
+      "added": "2026-12-06",
+      "reviewed": false,
+      "blurb": "Audit an Entra ID tenant configuration."
+    },
+    {
+      "id": "mukul975/Anthropic-Cybersecurity-Skills/skills/implementing-conditional-access-policies-azure-ad",
+      "repo": "mukul975/Anthropic-Cybersecurity-Skills",
+      "path": "skills/implementing-conditional-access-policies-azure-ad",
+      "category": "identity",
+      "source": "curated",
+      "added": "2026-12-06",
+      "reviewed": false,
+      "blurb": "Design and roll out Entra Conditional Access policies."
+    },
+    {
+      "id": "mukul975/Anthropic-Cybersecurity-Skills/skills/performing-oauth-scope-minimization-review",
+      "repo": "mukul975/Anthropic-Cybersecurity-Skills",
+      "path": "skills/performing-oauth-scope-minimization-review",
+      "category": "identity",
+      "source": "curated",
+      "added": "2026-12-06",
+      "reviewed": false,
+      "blurb": "Review OAuth scopes for least privilege."
+    },
+    {
+      "id": "mukul975/Anthropic-Cybersecurity-Skills/skills/implementing-cisa-zero-trust-maturity-model",
+      "repo": "mukul975/Anthropic-Cybersecurity-Skills",
+      "path": "skills/implementing-cisa-zero-trust-maturity-model",
+      "category": "zero-trust",
+      "source": "curated",
+      "added": "2026-12-06",
+      "reviewed": false,
+      "blurb": "Assess and plan against the CISA Zero Trust Maturity Model."
+    },
+    {
+      "id": "openai/skills/skills/.curated/security-threat-model",
+      "repo": "openai/skills",
+      "path": "skills/.curated/security-threat-model",
+      "category": "threat-modeling",
+      "source": "curated",
+      "added": "2026-12-06",
+      "reviewed": false,
+      "blurb": "Repo-grounded threat model: trust boundaries, assets, abuse paths and mitigations."
+    },
+    {
+      "id": "wshobson/agents/plugins/security-scanning/skills/stride-analysis-patterns",
+      "repo": "wshobson/agents",
+      "path": "plugins/security-scanning/skills/stride-analysis-patterns",
+      "category": "threat-modeling",
+      "source": "curated",
+      "added": "2026-12-06",
+      "reviewed": false,
+      "blurb": "STRIDE threat analysis patterns."
+    },
+    {
+      "id": "AgentSecOps/SecOpsAgentKit/skills/threatmodel/pytm",
+      "repo": "AgentSecOps/SecOpsAgentKit",
+      "path": "skills/threatmodel/pytm",
+      "category": "threat-modeling",
+      "source": "curated",
+      "added": "2026-12-06",
+      "reviewed": false,
+      "blurb": "Threat modeling as code with OWASP pytm."
+    },
+    {
+      "id": "trailofbits/skills/plugins/differential-review/skills/differential-review",
+      "repo": "trailofbits/skills",
+      "path": "plugins/differential-review/skills/differential-review",
+      "category": "appsec",
+      "source": "curated",
+      "added": "2026-12-06",
+      "reviewed": false,
+      "blurb": "Security review of code changes with blast-radius analysis."
+    },
+    {
+      "id": "trailofbits/skills/plugins/sharp-edges/skills/sharp-edges",
+      "repo": "trailofbits/skills",
+      "path": "plugins/sharp-edges/skills/sharp-edges",
+      "category": "appsec",
+      "source": "curated",
+      "added": "2026-12-06",
+      "reviewed": false,
+      "blurb": "Find error-prone APIs, dangerous configs and footgun designs."
+    },
+    {
+      "id": "trailofbits/skills/plugins/static-analysis/skills/semgrep",
+      "repo": "trailofbits/skills",
+      "path": "plugins/static-analysis/skills/semgrep",
+      "category": "appsec",
+      "source": "curated",
+      "added": "2026-12-06",
+      "reviewed": false,
+      "blurb": "Run and triage Semgrep scans."
+    },
+    {
+      "id": "trailofbits/skills/plugins/static-analysis/skills/codeql",
+      "repo": "trailofbits/skills",
+      "path": "plugins/static-analysis/skills/codeql",
+      "category": "appsec",
+      "source": "curated",
+      "added": "2026-12-06",
+      "reviewed": false,
+      "blurb": "Run and triage CodeQL analysis."
+    },
+    {
+      "id": "getsentry/skills/skills/security-review",
+      "repo": "getsentry/skills",
+      "path": "skills/security-review",
+      "category": "appsec",
+      "source": "curated",
+      "added": "2026-12-06",
+      "reviewed": false,
+      "blurb": "OWASP-style review for injection, XSS, authn, authz and crypto issues."
+    },
+    {
+      "id": "getsentry/skills/skills/django-access-review",
+      "repo": "getsentry/skills",
+      "path": "skills/django-access-review",
+      "category": "appsec",
+      "source": "curated",
+      "added": "2026-12-06",
+      "reviewed": false,
+      "blurb": "Django access control and IDOR review."
+    },
+    {
+      "id": "semgrep/skills/skills/code-security",
+      "repo": "semgrep/skills",
+      "path": "skills/code-security",
+      "category": "appsec",
+      "source": "curated",
+      "added": "2026-12-06",
+      "reviewed": false,
+      "blurb": "Secure-coding rules across 15+ languages, OWASP Top 10 and IaC."
+    },
+    {
+      "id": "semgrep/skills/skills/llm-security",
+      "repo": "semgrep/skills",
+      "path": "skills/llm-security",
+      "category": "appsec",
+      "source": "curated",
+      "added": "2026-12-06",
+      "reviewed": false,
+      "blurb": "OWASP Top 10 for LLM applications guidance."
+    },
+    {
+      "id": "openai/skills/skills/.curated/security-best-practices",
+      "repo": "openai/skills",
+      "path": "skills/.curated/security-best-practices",
+      "category": "appsec",
+      "source": "curated",
+      "added": "2026-12-06",
+      "reviewed": false,
+      "blurb": "Language and framework security best-practice review."
+    },
+    {
+      "id": "trailofbits/skills/plugins/supply-chain-risk-auditor/skills/supply-chain-risk-auditor",
+      "repo": "trailofbits/skills",
+      "path": "plugins/supply-chain-risk-auditor/skills/supply-chain-risk-auditor",
+      "category": "supply-chain",
+      "source": "curated",
+      "added": "2026-12-06",
+      "reviewed": false,
+      "blurb": "Audit dependencies for advisories, abandoned upstreams and install scripts."
+    },
+    {
+      "id": "trailofbits/skills/plugins/agentic-actions-auditor/skills/agentic-actions-auditor",
+      "repo": "trailofbits/skills",
+      "path": "plugins/agentic-actions-auditor/skills/agentic-actions-auditor",
+      "category": "supply-chain",
+      "source": "curated",
+      "added": "2026-12-06",
+      "reviewed": false,
+      "blurb": "Audit GitHub Actions AI-agent integrations for injection paths."
+    },
+    {
+      "id": "getsentry/skills/skills/gha-security-review",
+      "repo": "getsentry/skills",
+      "path": "skills/gha-security-review",
+      "category": "supply-chain",
+      "source": "curated",
+      "added": "2026-12-06",
+      "reviewed": false,
+      "blurb": "Review GitHub Actions workflows for pwn requests and exploitation paths."
+    },
+    {
+      "id": "AgentSecOps/SecOpsAgentKit/skills/devsecops/secrets-gitleaks",
+      "repo": "AgentSecOps/SecOpsAgentKit",
+      "path": "skills/devsecops/secrets-gitleaks",
+      "category": "secrets",
+      "source": "curated",
+      "added": "2026-12-06",
+      "reviewed": false,
+      "blurb": "Detect hardcoded secrets with Gitleaks in pre-commit and CI."
+    },
+    {
+      "id": "wshobson/agents/plugins/cicd-automation/skills/secrets-management",
+      "repo": "wshobson/agents",
+      "path": "plugins/cicd-automation/skills/secrets-management",
+      "category": "secrets",
+      "source": "curated",
+      "added": "2026-12-06",
+      "reviewed": false,
+      "blurb": "Manage CI/CD secrets with Vault and AWS Secrets Manager."
+    },
+    {
+      "id": "microsoft/skills/.github/plugins/azure-sdk-python/skills/azure-keyvault-py",
+      "repo": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-python/skills/azure-keyvault-py",
+      "category": "secrets",
+      "source": "curated",
+      "added": "2026-12-06",
+      "reviewed": false,
+      "blurb": "Azure Key Vault SDK for Python."
+    },
+    {
+      "id": "microsoft/azure-skills/skills/azure-compliance",
+      "repo": "microsoft/azure-skills",
+      "path": "skills/azure-compliance",
+      "category": "compliance",
+      "source": "curated",
+      "added": "2026-12-06",
+      "reviewed": false,
+      "blurb": "Azure compliance and security audits with azqr, plus Key Vault expiry checks."
+    },
+    {
+      "id": "MicrosoftDocs/Agent-Skills/skills/azure-sentinel",
+      "repo": "MicrosoftDocs/Agent-Skills",
+      "path": "skills/azure-sentinel",
+      "category": "cloud-security",
+      "source": "curated",
+      "added": "2026-12-06",
+      "reviewed": false,
+      "blurb": "Microsoft Sentinel expertise drawn from Microsoft Learn."
+    },
+    {
+      "id": "MicrosoftDocs/Agent-Skills/skills/azure-defender-for-cloud",
+      "repo": "MicrosoftDocs/Agent-Skills",
+      "path": "skills/azure-defender-for-cloud",
+      "category": "cloud-security",
+      "source": "curated",
+      "added": "2026-12-06",
+      "reviewed": false,
+      "blurb": "Defender for Cloud expertise drawn from Microsoft Learn."
+    },
+    {
+      "id": "MicrosoftDocs/Agent-Skills/skills/azure-key-vault",
+      "repo": "MicrosoftDocs/Agent-Skills",
+      "path": "skills/azure-key-vault",
+      "category": "secrets",
+      "source": "curated",
+      "added": "2026-12-06",
+      "reviewed": false,
+      "blurb": "Azure Key Vault expertise drawn from Microsoft Learn."
+    },
+    {
+      "id": "MicrosoftDocs/Agent-Skills/skills/azure-security",
+      "repo": "MicrosoftDocs/Agent-Skills",
+      "path": "skills/azure-security",
+      "category": "cloud-security",
+      "source": "curated",
+      "added": "2026-12-06",
+      "reviewed": false,
+      "blurb": "Azure security services expertise drawn from Microsoft Learn."
+    },
+    {
+      "id": "AgentSecOps/SecOpsAgentKit/skills/incident-response/ir-velociraptor",
+      "repo": "AgentSecOps/SecOpsAgentKit",
+      "path": "skills/incident-response/ir-velociraptor",
+      "category": "incident-response",
+      "source": "curated",
+      "added": "2026-12-06",
+      "reviewed": false,
+      "blurb": "DFIR collection and hunting with Velociraptor."
+    },
+    {
+      "id": "wshobson/agents/plugins/incident-response/skills/incident-runbook-templates",
+      "repo": "wshobson/agents",
+      "path": "plugins/incident-response/skills/incident-runbook-templates",
+      "category": "incident-response",
+      "source": "curated",
+      "added": "2026-12-06",
+      "reviewed": false,
+      "blurb": "Incident runbooks with escalation and recovery steps."
+    },
+    {
+      "id": "mukul975/Anthropic-Cybersecurity-Skills/skills/building-incident-response-playbook",
+      "repo": "mukul975/Anthropic-Cybersecurity-Skills",
+      "path": "skills/building-incident-response-playbook",
+      "category": "incident-response",
+      "source": "curated",
+      "added": "2026-12-06",
+      "reviewed": false,
+      "blurb": "Design incident response playbooks."
+    }
+  ]
+}
