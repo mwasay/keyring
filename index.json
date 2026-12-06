@@ -3,7 +3,7 @@
   "publisher": "Mohammed Wasay",
   "site": "https://www.mowasay.com/keyring/",
   "spec": "https://agentskills.io",
-  "updated": "2026-12-06T04:59:48.685Z",
+  "updated": "2026-12-06T05:46:47.732Z",
   "skills": [
     {
       "id": "microsoft/azure-skills/skills/entra-app-registration",
@@ -50,7 +50,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-06T04:56:48.629Z"
+        "checked": "2026-12-06T05:44:14.656Z"
       }
     },
     {
@@ -88,7 +88,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-06T04:56:48.995Z"
+        "checked": "2026-12-06T05:44:15.380Z"
       }
     },
     {
@@ -122,7 +122,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-06T04:56:49.976Z"
+        "checked": "2026-12-06T05:44:16.251Z"
       }
     },
     {
@@ -314,7 +314,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-06T04:56:51.397Z"
+        "checked": "2026-12-06T05:44:17.253Z"
       }
     },
     {
@@ -347,7 +347,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-06T04:56:52.236Z"
+        "checked": "2026-12-06T05:44:17.949Z"
       }
     },
     {
@@ -361,10 +361,10 @@
       "blurb": "Audit an Entra ID tenant configuration.",
       "meta": {
         "name": "auditing-azure-active-directory-configuration",
-        "description": "'Auditing Microsoft Entra ID (Azure Active Directory) configuration to",
+        "description": "'Auditing Microsoft Entra ID (Azure Active Directory) configuration to identify risky authentication policies, overly permissive role assignments, stale accounts, conditional access gaps, and guest user risks using AzureAD PowerShell, Microsoft Graph API, and ScoutSuite.",
         "license": "Apache-2.0",
         "allowedTools": [],
-        "stars": 37199,
+        "stars": 37200,
         "archived": false,
         "branch": "main",
         "sha": "cb8d79e068f2e2505788ec7ecfc3047c40628483",
@@ -382,7 +382,7 @@
           "network": true,
           "review": false
         },
-        "checked": "2026-12-06T04:56:53.212Z"
+        "checked": "2026-12-06T05:44:18.763Z"
       }
     },
     {
@@ -396,10 +396,10 @@
       "blurb": "Design and roll out Entra Conditional Access policies.",
       "meta": {
         "name": "implementing-conditional-access-policies-azure-ad",
-        "description": "Configures Microsoft Entra ID (Azure AD) Conditional Access policies for",
+        "description": "Configures Microsoft Entra ID (Azure AD) Conditional Access policies for zero trust access control, covering signal-based policy design, device compliance requirements, risk-based authentication, named locations, and session controls aligned to NIST SP 1800-35. Use when deploying or hardening conditional access policies, building zero trust security architecture in Entra ID, or preparing for a security assessment of Azure AD access controls.",
         "license": "Apache-2.0",
         "allowedTools": [],
-        "stars": 37199,
+        "stars": 37200,
         "archived": false,
         "branch": "main",
         "sha": "2fb6a9faff42977f9e64b1f0dcb97bb2a1e67267",
@@ -417,7 +417,7 @@
           "network": true,
           "review": false
         },
-        "checked": "2026-12-06T04:56:53.730Z"
+        "checked": "2026-12-06T05:44:19.045Z"
       }
     },
     {
@@ -431,10 +431,10 @@
       "blurb": "Review OAuth scopes for least privilege.",
       "meta": {
         "name": "performing-oauth-scope-minimization-review",
-        "description": "'Performs OAuth 2.0 scope minimization review to identify over-permissioned",
+        "description": "'Performs OAuth 2.0 scope minimization review to identify over-permissioned third-party application integrations, excessive API scopes, unused token grants, and risky OAuth consent patterns across identity providers and SaaS platforms. Activates for requests involving OAuth scope audit, API permission review, third-party app risk assessment, or consent grant minimization.",
         "license": "Apache-2.0",
         "allowedTools": [],
-        "stars": 37199,
+        "stars": 37200,
         "archived": false,
         "branch": "main",
         "sha": "886658219fa1a169de58b048b2a5d2e6a73ee3f5",
@@ -452,7 +452,7 @@
           "network": true,
           "review": false
         },
-        "checked": "2026-12-06T04:56:54.114Z"
+        "checked": "2026-12-06T05:44:19.324Z"
       }
     },
     {
@@ -466,10 +466,10 @@
       "blurb": "Assess and plan against the CISA Zero Trust Maturity Model.",
       "meta": {
         "name": "implementing-cisa-zero-trust-maturity-model",
-        "description": "Assess, gap-analyze, and progressively implement the CISA Zero Trust",
+        "description": "Assess, gap-analyze, and progressively implement the CISA Zero Trust Maturity Model v2.0 across five pillars (Identity, Devices, Networks, Applications & Workloads, Data) and three cross-cutting capabilities (Visibility/Analytics, Automation/Orchestration, Governance), from Traditional through Optimal maturity. Use for a federal/enterprise ZTMM assessment, phased roadmap, or mapping controls to NIST SP 800-207 and EO 14028.",
         "license": "Apache-2.0",
         "allowedTools": [],
-        "stars": 37199,
+        "stars": 37200,
         "archived": false,
         "branch": "main",
         "sha": "2fb6a9faff42977f9e64b1f0dcb97bb2a1e67267",
@@ -491,7 +491,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-06T04:56:54.694Z"
+        "checked": "2026-12-06T05:44:19.716Z"
       }
     },
     {
@@ -527,7 +527,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-06T04:56:55.475Z"
+        "checked": "2026-12-06T05:44:20.358Z"
       }
     },
     {
@@ -560,7 +560,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-06T04:56:55.991Z"
+        "checked": "2026-12-06T05:44:20.667Z"
       }
     },
     {
@@ -592,7 +592,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-06T04:56:56.768Z"
+        "checked": "2026-12-06T05:44:21.492Z"
       }
     },
     {
@@ -636,7 +636,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-06T04:56:57.594Z"
+        "checked": "2026-12-06T05:44:22.227Z"
       }
     },
     {
@@ -690,7 +690,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-06T04:56:57.896Z"
+        "checked": "2026-12-06T05:44:22.468Z"
       }
     },
     {
@@ -738,7 +738,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-06T04:56:58.860Z"
+        "checked": "2026-12-06T05:44:22.964Z"
       }
     },
     {
@@ -815,7 +815,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-06T04:57:00.632Z"
+        "checked": "2026-12-06T05:44:24.201Z"
       }
     },
     {
@@ -875,7 +875,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-06T04:57:01.370Z"
+        "checked": "2026-12-06T05:44:24.879Z"
       }
     },
     {
@@ -917,7 +917,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-06T04:57:01.715Z"
+        "checked": "2026-12-06T05:44:25.127Z"
       }
     },
     {
@@ -982,7 +982,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-06T04:57:02.537Z"
+        "checked": "2026-12-06T05:44:25.843Z"
       }
     },
     {
@@ -1027,7 +1027,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-06T04:57:03.584Z"
+        "checked": "2026-12-06T05:44:26.108Z"
       }
     },
     {
@@ -1071,7 +1071,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-06T04:57:03.887Z"
+        "checked": "2026-12-06T05:44:26.378Z"
       }
     },
     {
@@ -1121,7 +1121,7 @@
           "network": true,
           "review": false
         },
-        "checked": "2026-12-06T04:57:05.437Z"
+        "checked": "2026-12-06T05:44:27.107Z"
       }
     },
     {
@@ -1172,7 +1172,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-06T04:57:05.770Z"
+        "checked": "2026-12-06T05:44:27.390Z"
       }
     },
     {
@@ -1219,7 +1219,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-06T04:57:06.128Z"
+        "checked": "2026-12-06T05:44:27.655Z"
       }
     },
     {
@@ -1263,7 +1263,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-06T04:57:06.529Z"
+        "checked": "2026-12-06T05:44:27.888Z"
       }
     },
     {
@@ -1295,7 +1295,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-06T04:57:06.842Z"
+        "checked": "2026-12-06T05:44:28.170Z"
       }
     },
     {
@@ -1329,7 +1329,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-06T04:57:07.227Z"
+        "checked": "2026-12-06T05:44:28.522Z"
       }
     },
     {
@@ -1376,7 +1376,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-06T04:57:07.575Z"
+        "checked": "2026-12-06T05:44:28.778Z"
       }
     },
     {
@@ -1408,7 +1408,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-06T04:57:08.400Z"
+        "checked": "2026-12-06T05:44:29.530Z"
       }
     },
     {
@@ -1440,7 +1440,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-06T04:57:08.762Z"
+        "checked": "2026-12-06T05:44:29.753Z"
       }
     },
     {
@@ -1472,7 +1472,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-06T04:57:09.064Z"
+        "checked": "2026-12-06T05:44:30.029Z"
       }
     },
     {
@@ -1504,7 +1504,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-06T04:57:09.408Z"
+        "checked": "2026-12-06T05:44:30.267Z"
       }
     },
     {
@@ -1548,7 +1548,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-06T04:57:09.781Z"
+        "checked": "2026-12-06T05:44:30.505Z"
       }
     },
     {
@@ -1581,7 +1581,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-06T04:57:10.070Z"
+        "checked": "2026-12-06T05:44:30.760Z"
       }
     },
     {
@@ -1595,10 +1595,10 @@
       "blurb": "Design incident response playbooks.",
       "meta": {
         "name": "building-incident-response-playbook",
-        "description": "Designs and documents structured incident response playbooks with step-by-step",
+        "description": "Designs and documents structured incident response playbooks with step-by-step procedures per incident type, decision trees, escalation criteria, RACI matrices, and SOAR platform integration, aligned to NIST SP 800-61r3 and SANS PICERL. Use when creating or maturing an IR program, documenting response runbooks for a new incident type, or designing SOAR playbooks.",
         "license": "Apache-2.0",
         "allowedTools": [],
-        "stars": 37199,
+        "stars": 37200,
         "archived": false,
         "branch": "main",
         "sha": "2fb6a9faff42977f9e64b1f0dcb97bb2a1e67267",
@@ -1616,7 +1616,7 @@
           "network": true,
           "review": false
         },
-        "checked": "2026-12-06T04:57:10.535Z"
+        "checked": "2026-12-06T05:44:31.085Z"
       }
     },
     {
@@ -1689,7 +1689,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-06T04:58:54.308Z"
+        "checked": "2026-12-06T05:44:31.864Z"
       },
       "hidden": true
     },
@@ -1730,7 +1730,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-06T04:59:18.431Z"
+        "checked": "2026-12-06T05:44:32.519Z"
       }
     },
     {
@@ -1766,7 +1766,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-06T04:59:13.667Z"
+        "checked": "2026-12-06T05:44:33.352Z"
       }
     },
     {
@@ -1808,7 +1808,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-06T04:59:05.225Z"
+        "checked": "2026-12-06T05:44:34.065Z"
       }
     },
     {
@@ -1872,7 +1872,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-06T04:59:03.938Z"
+        "checked": "2026-12-06T05:44:34.746Z"
       }
     },
     {
@@ -1907,7 +1907,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-06T04:58:58.367Z"
+        "checked": "2026-12-06T05:44:35.447Z"
       }
     },
     {
@@ -2002,7 +2002,7 @@
           "network": true,
           "review": false
         },
-        "checked": "2026-12-06T04:59:16.333Z"
+        "checked": "2026-12-06T05:44:36.420Z"
       }
     },
     {
@@ -2035,7 +2035,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-06T04:59:26.347Z"
+        "checked": "2026-12-06T05:44:37.195Z"
       },
       "hidden": true
     },
@@ -2094,7 +2094,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-06T04:59:03.096Z"
+        "checked": "2026-12-06T05:44:37.962Z"
       }
     },
     {
@@ -2131,7 +2131,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-06T04:59:14.491Z"
+        "checked": "2026-12-06T05:44:38.571Z"
       },
       "hidden": true
     },
@@ -2171,7 +2171,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-06T04:59:17.352Z"
+        "checked": "2026-12-06T05:44:39.291Z"
       }
     },
     {
@@ -2205,7 +2205,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-06T04:59:09.409Z"
+        "checked": "2026-12-06T05:44:39.862Z"
       },
       "hidden": true
     },
@@ -2252,7 +2252,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-06T04:58:51.569Z"
+        "checked": "2026-12-06T05:44:40.667Z"
       },
       "hidden": true
     },
@@ -2296,7 +2296,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-06T04:59:02.783Z"
+        "checked": "2026-12-06T05:44:40.911Z"
       }
     },
     {
@@ -2344,7 +2344,519 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-06T04:59:20.520Z"
+        "checked": "2026-12-06T05:44:41.193Z"
+      }
+    },
+    {
+      "id": "briiirussell/cybersecurity-skills/skills/iam-audit",
+      "repo": "briiirussell/cybersecurity-skills",
+      "path": "skills/iam-audit",
+      "category": "identity",
+      "source": "discovered",
+      "added": "2026-12-06",
+      "reviewed": false,
+      "score": 28,
+      "meta": {
+        "name": "iam-audit",
+        "description": "Audit, design, and migrate Identity and Access Management — cloud provider IAM (AWS, GCP, Azure), identity providers (Okta, Entra ID / Azure AD, Auth0, Google Workspace), application authorization (RBAC, ABAC, ReBAC), and federated identity. Use when the user mentions 'IAM,' 'identity,' 'access management,' 'least privilege,' 'role design,' 'SSO,' 'SAML,' 'OIDC,' 'OAuth,' 'JIT access,' 'just-in-time access,' 'break-glass,' 'service accounts,' 'RBAC,' 'ABAC,' 'privilege creep,' 'role explosion,' 'identity governance,' 'IAM strategy,' 'identity migration,' 'Okta,' 'Entra ID,' 'Azure AD,' 'Auth0,",
+        "license": "MIT",
+        "allowedTools": [
+          "Read",
+          "Grep",
+          "Glob",
+          "WebSearch",
+          "Bash(aws",
+          "accessanalyzer",
+          "list-findings:*)",
+          "Bash(aws",
+          "iam",
+          "get-account-authorization-details:*)",
+          "Bash(gcloud",
+          "asset",
+          "analyze-iam-policy:*)",
+          "Bash(gcloud",
+          "policy-intelligence",
+          "query-activity:*)",
+          "Bash(az",
+          "role",
+          "assignment",
+          "list:*)"
+        ],
+        "stars": 543,
+        "archived": false,
+        "branch": "main",
+        "sha": "e00916e62d94f0ed85934e6e151dc8fb62f43b13",
+        "updated": "2026-10-30T05:51:05Z",
+        "files": [
+          "SKILL.md",
+          "references/ad-tier0-paths.md",
+          "references/findings-format.md",
+          "references/findings.schema.json",
+          "references/severity-calibration.md",
+          "references/to-sarif.mjs",
+          "references/validate-findings.mjs",
+          "references/verification.md"
+        ],
+        "flags": {
+          "scripts": true,
+          "shell": true,
+          "writes": false,
+          "network": false,
+          "review": false
+        },
+        "checked": "2026-12-06T05:46:26.694Z"
+      }
+    },
+    {
+      "id": "vinayaklatthe/microsoft-security-skills/skills/entra-workload-identity",
+      "repo": "vinayaklatthe/microsoft-security-skills",
+      "path": "skills/entra-workload-identity",
+      "category": "identity",
+      "source": "discovered",
+      "added": "2026-12-06",
+      "reviewed": false,
+      "score": 26,
+      "meta": {
+        "name": "entra-workload-identity",
+        "description": "Guidance for Microsoft Entra workload identities — managed identities, service principals, and workload identity federation. Covers system-assigned vs user-assigned managed identity, federated credentials (GitHub Actions, Azure DevOps, Kubernetes, other OIDC issuers) to eliminate secrets, Workload Identities Premium (Conditional Access for workloads, risk detection, lifecycle reviews), credential hygiene (no client secrets where federation works), least-privilege RBAC, and integration with Defender for Cloud CIEM (Defender CSPM; Microsoft Entra Permissions Management is retired). WHEN: managed",
+        "license": "MIT",
+        "allowedTools": [],
+        "stars": 183,
+        "archived": false,
+        "branch": "main",
+        "sha": "02e37e1977773e6897cc3d60710b6c766c233e90",
+        "updated": "2026-10-29T12:20:38Z",
+        "files": [
+          "SKILL.md"
+        ],
+        "flags": {
+          "scripts": false,
+          "shell": false,
+          "writes": false,
+          "network": false,
+          "review": false
+        },
+        "checked": "2026-12-06T05:46:23.538Z"
+      }
+    },
+    {
+      "id": "telagod/code-abyss/skills/architecting-security",
+      "repo": "telagod/code-abyss",
+      "path": "skills/architecting-security",
+      "category": "identity",
+      "source": "discovered",
+      "added": "2026-12-06",
+      "reviewed": false,
+      "score": 22,
+      "meta": {
+        "name": "architecting-security",
+        "description": "安全架构与治理：威胁建模 (STRIDE/PASTA/LINDDUN)、零信任身份架构、IAM/SSO/MFA/PAM、合规框架 (SOC2/PCI/HIPAA/GDPR)、DLP、隐私工程、安全控制设计。Use when designing security architecture, threat modeling new systems, implementing zero-trust identity, designing IAM/SSO/PAM, building compliance evidence chains, or planning privacy-by-design.",
+        "license": "MIT",
+        "allowedTools": [],
+        "stars": 244,
+        "archived": false,
+        "branch": "main",
+        "sha": "668be387e2eab9cb327347e4b5bd8a93410c365b",
+        "updated": "2026-07-05T12:03:15Z",
+        "files": [
+          "SKILL.md",
+          "references/compliance-and-evidence.md",
+          "references/identity-and-zero-trust.md",
+          "references/threat-modeling.md"
+        ],
+        "flags": {
+          "scripts": false,
+          "shell": false,
+          "writes": false,
+          "network": false,
+          "review": false
+        },
+        "checked": "2026-12-06T05:46:32.374Z"
+      }
+    },
+    {
+      "id": "vinayaklatthe/microsoft-security-skills/skills/macos-intune-baseline",
+      "repo": "vinayaklatthe/microsoft-security-skills",
+      "path": "skills/macos-intune-baseline",
+      "category": "identity",
+      "source": "discovered",
+      "added": "2026-12-06",
+      "reviewed": false,
+      "score": 22,
+      "meta": {
+        "name": "macos-intune-baseline",
+        "description": "Guidance for hardening macOS endpoints managed by Microsoft Intune — automated device enrollment via Apple Business Manager (ABM), platform single sign-on (PSSO) with Entra ID, FileVault disk encryption escrow, security configuration profiles (Gatekeeper, XProtect, system extensions allowlist, firewall, login window, Privacy Preferences Policy Control / PPPC), Microsoft Defender for Endpoint on macOS, app management (VPP / managed apps / shell scripts via Intune), patching strategy (managed software updates / DDM), Conditional Access compliance signal, and cross-platform identity model. WHEN: ",
+        "license": "MIT",
+        "allowedTools": [],
+        "stars": 183,
+        "archived": false,
+        "branch": "main",
+        "sha": "02e37e1977773e6897cc3d60710b6c766c233e90",
+        "updated": "2026-10-29T12:20:38Z",
+        "files": [
+          "SKILL.md"
+        ],
+        "flags": {
+          "scripts": false,
+          "shell": false,
+          "writes": false,
+          "network": false,
+          "review": false
+        },
+        "checked": "2026-12-06T05:46:22.425Z"
+      }
+    },
+    {
+      "id": "vinayaklatthe/microsoft-security-skills/skills/entra-id",
+      "repo": "vinayaklatthe/microsoft-security-skills",
+      "path": "skills/entra-id",
+      "category": "identity",
+      "source": "discovered",
+      "added": "2026-12-06",
+      "reviewed": false,
+      "score": 20,
+      "meta": {
+        "name": "entra-id",
+        "description": "Guidance for Microsoft Entra ID (formerly Azure AD) — cloud identity and access management and the control plane for Zero Trust. Covers tenant and identity model, authentication methods (passkeys, FIDO2, certificate-based), hybrid identity with Entra Connect or Cloud Sync, app registrations and consent governance, groups and administrative units, break-glass accounts, and Zero Trust identity foundations. WHEN: Microsoft Entra ID, Azure AD, identity provider setup, SSO, hybrid identity, Entra Connect, Cloud Sync, authentication methods, passwordless, passkey, FIDO2, certificate-based auth, app ",
+        "license": "MIT",
+        "allowedTools": [],
+        "stars": 183,
+        "archived": false,
+        "branch": "main",
+        "sha": "02e37e1977773e6897cc3d60710b6c766c233e90",
+        "updated": "2026-10-29T12:20:38Z",
+        "files": [
+          "SKILL.md"
+        ],
+        "flags": {
+          "scripts": false,
+          "shell": false,
+          "writes": false,
+          "network": false,
+          "review": false
+        },
+        "checked": "2026-12-06T05:46:20.761Z"
+      }
+    },
+    {
+      "id": "vinayaklatthe/microsoft-security-skills/skills/entra-external-id",
+      "repo": "vinayaklatthe/microsoft-security-skills",
+      "path": "skills/entra-external-id",
+      "category": "identity",
+      "source": "discovered",
+      "added": "2026-12-06",
+      "reviewed": false,
+      "score": 18,
+      "meta": {
+        "name": "entra-external-id",
+        "description": "Guidance for Microsoft Entra External ID — the unified customer identity and access management (CIAM) and external collaboration platform that replaces Azure AD B2C (for new tenants) and consolidates B2B guest scenarios. Covers external tenant creation, user flows (sign-up/sign-in, password reset), custom branding, identity providers (Google, Facebook, Apple, SAML/OIDC), email OTP and passkey support, custom attributes, custom authentication extensions (replaces B2C custom policies), API connectors, Conditional Access for external users, self-service sign-up in workforce tenants, B2B collabora",
+        "license": "MIT",
+        "allowedTools": [],
+        "stars": 183,
+        "archived": false,
+        "branch": "main",
+        "sha": "61d3aea5252fdb6d1b160e862c111188eaac9657",
+        "updated": "2026-06-18T15:39:28Z",
+        "files": [
+          "SKILL.md"
+        ],
+        "flags": {
+          "scripts": false,
+          "shell": false,
+          "writes": false,
+          "network": false,
+          "review": false
+        },
+        "checked": "2026-12-06T05:46:21.608Z"
+      }
+    },
+    {
+      "id": "vinayaklatthe/microsoft-security-skills/skills/agent-identity-governance",
+      "repo": "vinayaklatthe/microsoft-security-skills",
+      "path": "skills/agent-identity-governance",
+      "category": "identity",
+      "source": "discovered",
+      "added": "2026-12-06",
+      "reviewed": false,
+      "score": 16,
+      "meta": {
+        "name": "agent-identity-governance",
+        "description": "Guidance for governing the identities of AI agents and non-human identities (NHIs) — Microsoft 365 Copilot Studio agents, Microsoft Foundry agents, custom AI agents, and traditional service principals/managed identities — through their full lifecycle. Covers ownership and tagging, scoped permissions and consent (delegated vs application; Sites.Selected; mailbox-scoped Graph), credential hygiene (federated credentials, certificates, no secrets), Conditional Access for workloads, agent-level access reviews via Entra ID Governance, lifecycle workflows for agent decommissioning, audit (agent promp",
+        "license": "MIT",
+        "allowedTools": [],
+        "stars": 183,
+        "archived": false,
+        "branch": "main",
+        "sha": "02e37e1977773e6897cc3d60710b6c766c233e90",
+        "updated": "2026-10-29T12:20:38Z",
+        "files": [
+          "SKILL.md"
+        ],
+        "flags": {
+          "scripts": false,
+          "shell": false,
+          "writes": false,
+          "network": false,
+          "review": false
+        },
+        "checked": "2026-12-06T05:46:25.274Z"
+      }
+    },
+    {
+      "id": "uphiago/recon-skills/redteam/m365-entra-attack",
+      "repo": "uphiago/recon-skills",
+      "path": "redteam/m365-entra-attack",
+      "category": "identity",
+      "source": "discovered",
+      "added": "2026-12-06",
+      "reviewed": false,
+      "score": 14,
+      "meta": {
+        "name": "m365-entra-attack",
+        "description": "Microsoft 365 / Entra ID red-team attack chain — current 2026 reality. AADSTS code reference, user enumeration vectors (with hardening status), Smart Lockout math, Conditional Access bypass options, ROPC + SAML SSO browser flow, Burp/Playwright templates. Built from authorized red-team work where ROPC spray surfaced pre-existing lockouts and CA-blocked credentials, plus real-time external attacker activity correlation. Use for any M365/Entra credential attack, password spray, user enumeration, CA-bypass exploration, or active-attacker-detection scenario.",
+        "license": "MIT",
+        "allowedTools": [],
+        "stars": 1420,
+        "archived": false,
+        "branch": "main",
+        "sha": "caeff98290ccb8508fde67fd7681c8d00ce8c903",
+        "updated": "2026-11-07T03:42:53Z",
+        "files": [
+          "SKILL.md"
+        ],
+        "flags": {
+          "scripts": false,
+          "shell": false,
+          "writes": false,
+          "network": false,
+          "review": false
+        },
+        "checked": "2026-12-06T05:46:20.054Z"
+      }
+    },
+    {
+      "id": "vinayaklatthe/microsoft-security-skills/skills/entra-id-protection",
+      "repo": "vinayaklatthe/microsoft-security-skills",
+      "path": "skills/entra-id-protection",
+      "category": "identity",
+      "source": "discovered",
+      "added": "2026-12-06",
+      "reviewed": false,
+      "score": 14,
+      "meta": {
+        "name": "entra-id-protection",
+        "description": "Guidance for Microsoft Entra ID Protection — risk-based identity security that detects user and sign-in risk and automates remediation. Covers risk detections, risk-based Conditional Access, self-remediation via MFA / secure password change, risky-user investigation, and streaming risk to Sentinel. WHEN: Entra ID Protection, identity risk policy, risky users, risky sign-ins, user risk policy, sign-in risk policy, risk-based Conditional Access, leaked credentials, anonymous IP detection, atypical travel, automate identity remediation, alert about leaked credentials, user flagged as risky, force",
+        "license": "MIT",
+        "allowedTools": [],
+        "stars": 183,
+        "archived": false,
+        "branch": "main",
+        "sha": "c18b0bd16e2667b188182ab9a1800826447dad3b",
+        "updated": "2026-06-11T12:19:17Z",
+        "files": [
+          "SKILL.md"
+        ],
+        "flags": {
+          "scripts": false,
+          "shell": false,
+          "writes": false,
+          "network": false,
+          "review": false
+        },
+        "checked": "2026-12-06T05:46:22.173Z"
+      }
+    },
+    {
+      "id": "vinayaklatthe/microsoft-security-skills/skills/conditional-access-mfa",
+      "repo": "vinayaklatthe/microsoft-security-skills",
+      "path": "skills/conditional-access-mfa",
+      "category": "identity",
+      "source": "discovered",
+      "added": "2026-12-06",
+      "reviewed": false,
+      "score": 14,
+      "meta": {
+        "name": "conditional-access-mfa",
+        "description": "Guidance for Microsoft Entra Conditional Access (CA) and multifactor authentication — the Zero Trust policy engine that enforces grant/block decisions based on user, device, location, app, and risk signals. Covers a baseline 6-policy set, authentication strengths for phishing-resistant MFA, report-only rollout, break-glass exclusions, session controls, and policy lifecycle. WHEN: Conditional Access, MFA enforcement, require compliant device, block legacy authentication, Zero Trust access policy, phishing-resistant MFA, FIDO2, passkey, session controls, sign-in frequency, CA policy design, requ",
+        "license": "MIT",
+        "allowedTools": [],
+        "stars": 183,
+        "archived": false,
+        "branch": "main",
+        "sha": "c18b0bd16e2667b188182ab9a1800826447dad3b",
+        "updated": "2026-06-11T12:19:17Z",
+        "files": [
+          "SKILL.md"
+        ],
+        "flags": {
+          "scripts": false,
+          "shell": false,
+          "writes": false,
+          "network": false,
+          "review": false
+        },
+        "checked": "2026-12-06T05:46:23.298Z"
+      }
+    },
+    {
+      "id": "vinayaklatthe/microsoft-security-skills/skills/passkeys-fido2",
+      "repo": "vinayaklatthe/microsoft-security-skills",
+      "path": "skills/passkeys-fido2",
+      "category": "identity",
+      "source": "discovered",
+      "added": "2026-12-06",
+      "reviewed": false,
+      "score": 12,
+      "meta": {
+        "name": "passkeys-fido2",
+        "description": "Guidance for rolling out passkeys (device-bound and synced) and FIDO2 security keys in Microsoft Entra ID as the primary phishing-resistant authentication method. Covers passkey types (device-bound in Microsoft Authenticator, synced passkeys via platform providers, hardware security keys), Conditional Access authentication strength, registration campaigns, Temporary Access Pass (TAP) bootstrapping, lifecycle (lost device, attestation), Conditional Access requiring phishing-resistant MFA, decommissioning legacy methods (SMS, voice, weaker app push), and integration with Windows Hello for Busine",
+        "license": "MIT",
+        "allowedTools": [],
+        "stars": 183,
+        "archived": false,
+        "branch": "main",
+        "sha": "02e37e1977773e6897cc3d60710b6c766c233e90",
+        "updated": "2026-10-29T12:20:38Z",
+        "files": [
+          "SKILL.md"
+        ],
+        "flags": {
+          "scripts": false,
+          "shell": false,
+          "writes": false,
+          "network": false,
+          "review": false
+        },
+        "checked": "2026-12-06T05:46:21.304Z"
+      }
+    },
+    {
+      "id": "davidortinau/maui-skills/plugins/maui-skills/skills/maui-authentication",
+      "repo": "davidortinau/maui-skills",
+      "path": "plugins/maui-skills/skills/maui-authentication",
+      "category": "identity",
+      "source": "discovered",
+      "added": "2026-12-06",
+      "reviewed": false,
+      "score": 12,
+      "meta": {
+        "name": "maui-authentication",
+        "description": "Add authentication to .NET MAUI apps. Covers WebAuthenticator for generic OAuth 2.0 / social login, and MSAL.NET for Microsoft Entra ID (Azure AD) with broker support (Microsoft Authenticator), token caching, Conditional Access, platform-specific setup (Android, iOS, Windows), DelegatingHandler for bearer token API calls, and Blazor Hybrid integration. USE FOR: \"add authentication\", \"OAuth login\", \"MSAL.NET\", \"social login\", \"WebAuthenticator\", \"Entra ID MAUI\", \"Azure AD login\", \"Google login MAUI\", \"Apple login MAUI\", \"token caching\", \"bearer token\", \"sign in\". DO NOT USE FOR: secure local st",
+        "license": "MIT",
+        "allowedTools": [],
+        "stars": 181,
+        "archived": false,
+        "branch": "main",
+        "sha": "0f66779686c3cd3aa9e9009feb6ac05f6895b71a",
+        "updated": "2026-03-26T20:24:21Z",
+        "files": [
+          "SKILL.md",
+          "references/authentication-api.md"
+        ],
+        "flags": {
+          "scripts": false,
+          "shell": false,
+          "writes": false,
+          "network": false,
+          "review": false
+        },
+        "checked": "2026-12-06T05:46:37.286Z"
+      }
+    },
+    {
+      "id": "plurigrid/asi/plugins/asi/skills/detecting-oauth-token-theft",
+      "repo": "plurigrid/asi",
+      "path": "plugins/asi/skills/detecting-oauth-token-theft",
+      "category": "identity",
+      "source": "discovered",
+      "added": "2026-12-06",
+      "reviewed": false,
+      "score": 12,
+      "meta": {
+        "name": "detecting-oauth-token-theft",
+        "description": "Detects and responds to OAuth token theft and replay attacks in cloud environments, focusing on Microsoft Entra ID (Azure AD) token protection, conditional access policies, and sign-in anomaly detection. Covers access token theft, refresh token replay, Primary Refresh Token (PRT) abuse, and pass-the-cookie attacks. Activates for requests involving OAuth token theft detection, token replay prevention, Azure AD conditional access token protection, or cloud identity attack investigation.",
+        "license": "MIT",
+        "allowedTools": [],
+        "stars": 74,
+        "archived": false,
+        "branch": "main",
+        "sha": "d996e665ab0e80ebed58ba5005db527c74b730e2",
+        "updated": "2026-04-04T21:11:33Z",
+        "files": [
+          "SKILL.md"
+        ],
+        "flags": {
+          "scripts": false,
+          "shell": false,
+          "writes": false,
+          "network": false,
+          "review": false
+        },
+        "checked": "2026-12-06T05:46:38.842Z"
+      }
+    },
+    {
+      "id": "uphiago/recon-skills/redteam/okta-attack",
+      "repo": "uphiago/recon-skills",
+      "path": "redteam/okta-attack",
+      "category": "identity",
+      "source": "discovered",
+      "added": "2026-12-06",
+      "reviewed": false,
+      "score": 10,
+      "meta": {
+        "name": "okta-attack",
+        "description": "Okta-as-IdP red-team attack chain — tenant discovery, user enumeration (multiple vectors), authentication flow analysis (factors enumeration, push-notification fatigue, SMS bypass), password spray with lockout discipline, Okta-specific phishing primitives (kits, FastPass abuse, OIDC redirect_uri tampering), MFA enumeration, post-compromise admin API surface. Many enterprise orgs use Okta instead of (or alongside) Entra ID. Distinct endpoints, distinct rate-limiting, distinct factor flows. Use when recon shows `<tenant>.okta.com`, `<tenant>.okta-emea.com`, `<tenant>.oktapreview.com`, or autodis",
+        "license": "MIT",
+        "allowedTools": [],
+        "stars": 1420,
+        "archived": false,
+        "branch": "main",
+        "sha": "1fa632be6e15e5d10e175d3c3a486552b85c84d9",
+        "updated": "2026-11-07T03:43:44Z",
+        "files": [
+          "SKILL.md"
+        ],
+        "flags": {
+          "scripts": false,
+          "shell": false,
+          "writes": false,
+          "network": false,
+          "review": false
+        },
+        "checked": "2026-12-06T05:46:22.985Z"
+      }
+    },
+    {
+      "id": "vinayaklatthe/microsoft-security-skills/skills/paw-design",
+      "repo": "vinayaklatthe/microsoft-security-skills",
+      "path": "skills/paw-design",
+      "category": "identity",
+      "source": "discovered",
+      "added": "2026-12-06",
+      "reviewed": false,
+      "score": 10,
+      "meta": {
+        "name": "paw-design",
+        "description": "Guidance for designing Privileged Access Workstations (PAW) and the Microsoft privileged access strategy (enterprise access model, clean source principle, tiered admin isolation). Covers when to use Enterprise vs Specialized vs Privileged device profiles, hardening (Entra-join, Intune, app allowlisting, Credential Guard), Conditional Access enforcement, and rollout. WHEN: privileged access workstation, PAW, secure admin workstation, enterprise access model, privileged access strategy, admin isolation, secured workstation, clean source principle, tier 0 protection, control plane, dedicated admi",
+        "license": "MIT",
+        "allowedTools": [],
+        "stars": 183,
+        "archived": false,
+        "branch": "main",
+        "sha": "c18b0bd16e2667b188182ab9a1800826447dad3b",
+        "updated": "2026-06-11T12:19:17Z",
+        "files": [
+          "SKILL.md"
+        ],
+        "flags": {
+          "scripts": false,
+          "shell": false,
+          "writes": false,
+          "network": false,
+          "review": false
+        },
+        "checked": "2026-12-06T05:46:21.022Z"
       }
     }
   ]
