@@ -24,7 +24,5 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           git diff --quiet index.json && exit 0
-          gh api -X PUT "repos/${{ github.repository }}/contents/index.json" \
-            -f message="index: daily refresh $(date -u +%F)" \
-            -f content="$(base64 -w0 index.json)" \
-            -f sha="$(git rev-parse HEAD:index.json)"
+          node -e "const fs=require('fs');fs.writeFileSync('body.json',JSON.stringify({message:'index: daily refresh '+new Date().toISOString().slice(0,10),content:fs.readFileSync('index.json').toString('base64'),sha:process.argv[1]}))" "$(git rev-parse HEAD:index.json)"
+          gh api -X PUT "repos/${{ github.repository }}/contents/index.json" --input body.json > /dev/null
