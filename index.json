@@ -3,7 +3,7 @@
   "publisher": "Mohammed Wasay",
   "site": "https://www.mowasay.com/keyring/",
   "spec": "https://agentskills.io",
-  "updated": "2026-12-24T16:36:34.940Z",
+  "updated": "2026-12-25T16:41:14.559Z",
   "skills": [
     {
       "id": "microsoft/azure-skills/skills/entra-app-registration",
@@ -50,7 +50,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-24T16:31:24.272Z"
+        "checked": "2026-12-25T16:36:56.605Z"
       },
       "note": "Microsoft official skill for app registrations, API permissions and MSAL OAuth integration.",
       "hidden": false
@@ -90,7 +90,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-24T16:31:24.592Z"
+        "checked": "2026-12-25T16:36:56.883Z"
       },
       "note": "Microsoft official skill for Entra Agent ID provisioning via Graph and OAuth token exchange.",
       "hidden": false
@@ -109,7 +109,7 @@
         "description": "Azure Identity SDK for Python authentication with Microsoft Entra ID. Use for DefaultAzureCredential, managed identity, service principals, and token caching.\nTriggers: \"azure-identity\", \"DefaultAzureCredential\", \"authentication\", \"managed identity\", \"service principal\", \"credential\".",
         "license": "MIT",
         "allowedTools": [],
-        "stars": 3369,
+        "stars": 3375,
         "archived": false,
         "branch": "main",
         "sha": "e19efc27887e5f1a6380b9135cdbdbf10648fba7",
@@ -126,7 +126,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-24T16:31:25.636Z"
+        "checked": "2026-12-25T16:36:57.789Z"
       }
     },
     {
@@ -339,7 +339,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-24T16:31:27.272Z"
+        "checked": "2026-12-25T16:36:59.140Z"
       },
       "note": "Auth0 official skill covering login, tokens, MFA and passkey sign-in for app builders.",
       "hidden": false
@@ -358,7 +358,7 @@
         "description": "Master authentication and authorization patterns including JWT, OAuth2, session management, and RBAC to build secure, scalable access control systems. Use when implementing auth systems, securing APIs, or debugging security issues.",
         "license": "MIT",
         "allowedTools": [],
-        "stars": 44085,
+        "stars": 44108,
         "archived": false,
         "branch": "main",
         "sha": "0f73766f80b0b5eb6aa9faaa2fdf90df85a6793f",
@@ -374,7 +374,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-24T16:31:28.214Z"
+        "checked": "2026-12-25T16:36:59.796Z"
       }
     },
     {
@@ -391,7 +391,7 @@
         "description": "'Auditing Microsoft Entra ID (Azure Active Directory) configuration to identify risky authentication policies, overly permissive role assignments, stale accounts, conditional access gaps, and guest user risks using AzureAD PowerShell, Microsoft Graph API, and ScoutSuite.",
         "license": "Apache-2.0",
         "allowedTools": [],
-        "stars": 38106,
+        "stars": 38159,
         "archived": false,
         "branch": "main",
         "sha": "cb8d79e068f2e2505788ec7ecfc3047c40628483",
@@ -409,7 +409,7 @@
           "network": true,
           "review": false
         },
-        "checked": "2026-12-24T16:31:29.386Z"
+        "checked": "2026-12-25T16:37:00.661Z"
       }
     },
     {
@@ -426,7 +426,7 @@
         "description": "Configures Microsoft Entra ID (Azure AD) Conditional Access policies for zero trust access control, covering signal-based policy design, device compliance requirements, risk-based authentication, named locations, and session controls aligned to NIST SP 1800-35. Use when deploying or hardening conditional access policies, building zero trust security architecture in Entra ID, or preparing for a security assessment of Azure AD access controls.",
         "license": "Apache-2.0",
         "allowedTools": [],
-        "stars": 38106,
+        "stars": 38159,
         "archived": false,
         "branch": "main",
         "sha": "2fb6a9faff42977f9e64b1f0dcb97bb2a1e67267",
@@ -444,7 +444,7 @@
           "network": true,
           "review": false
         },
-        "checked": "2026-12-24T16:31:29.894Z"
+        "checked": "2026-12-25T16:37:01.031Z"
       }
     },
     {
@@ -461,7 +461,7 @@
         "description": "'Performs OAuth 2.0 scope minimization review to identify over-permissioned third-party application integrations, excessive API scopes, unused token grants, and risky OAuth consent patterns across identity providers and SaaS platforms. Activates for requests involving OAuth scope audit, API permission review, third-party app risk assessment, or consent grant minimization.",
         "license": "Apache-2.0",
         "allowedTools": [],
-        "stars": 38106,
+        "stars": 38159,
         "archived": false,
         "branch": "main",
         "sha": "886658219fa1a169de58b048b2a5d2e6a73ee3f5",
@@ -479,7 +479,7 @@
           "network": true,
           "review": false
         },
-        "checked": "2026-12-24T16:31:30.310Z"
+        "checked": "2026-12-25T16:37:01.362Z"
       },
       "note": "Reviews over-permissioned OAuth grants, which maps to Graph permission least-privilege audits.",
       "hidden": false
@@ -498,7 +498,7 @@
         "description": "Assess, gap-analyze, and progressively implement the CISA Zero Trust Maturity Model v2.0 across five pillars (Identity, Devices, Networks, Applications & Workloads, Data) and three cross-cutting capabilities (Visibility/Analytics, Automation/Orchestration, Governance), from Traditional through Optimal maturity. Use for a federal/enterprise ZTMM assessment, phased roadmap, or mapping controls to NIST SP 800-207 and EO 14028.",
         "license": "Apache-2.0",
         "allowedTools": [],
-        "stars": 38106,
+        "stars": 38159,
         "archived": false,
         "branch": "main",
         "sha": "2fb6a9faff42977f9e64b1f0dcb97bb2a1e67267",
@@ -520,7 +520,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-24T16:31:30.921Z"
+        "checked": "2026-12-25T16:37:01.734Z"
       }
     },
     {
@@ -537,7 +537,7 @@
         "description": "Repository-grounded threat modeling that enumerates trust boundaries, assets, attacker capabilities, abuse paths, and mitigations, and writes a concise Markdown threat model. Trigger only when the user explicitly asks to threat model a codebase or path, enumerate threats/abuse paths, or perform AppSec threat modeling. Do not trigger for general architecture summaries, code review, or non-security design work.",
         "license": null,
         "allowedTools": [],
-        "stars": 30760,
+        "stars": 30786,
         "archived": false,
         "branch": "main",
         "sha": "5c8f1e26803bcfaffeceef1e7accbcf7e388417a",
@@ -556,7 +556,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-24T16:31:31.925Z"
+        "checked": "2026-12-25T16:37:02.460Z"
       }
     },
     {
@@ -573,7 +573,7 @@
         "description": "Apply STRIDE methodology to systematically identify threats. Use when analyzing system security, conducting threat modeling sessions, or creating security documentation.",
         "license": "MIT",
         "allowedTools": [],
-        "stars": 44085,
+        "stars": 44108,
         "archived": false,
         "branch": "main",
         "sha": "463a5167eea19f07f73167f26bdb6a47350b1663",
@@ -589,7 +589,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-24T16:31:32.280Z"
+        "checked": "2026-12-25T16:37:02.688Z"
       }
     },
     {
@@ -623,7 +623,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-24T16:31:33.344Z"
+        "checked": "2026-12-25T16:37:03.485Z"
       }
     },
     {
@@ -646,7 +646,7 @@
           "Glob",
           "Bash"
         ],
-        "stars": 9131,
+        "stars": 9150,
         "archived": false,
         "branch": "main",
         "sha": "123037ec8aed26f0d86327cc39137ee5043e5deb",
@@ -667,7 +667,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-24T16:31:34.270Z"
+        "checked": "2026-12-25T16:37:04.216Z"
       }
     },
     {
@@ -688,7 +688,7 @@
           "Grep",
           "Glob"
         ],
-        "stars": 9131,
+        "stars": 9150,
         "archived": false,
         "branch": "main",
         "sha": "123037ec8aed26f0d86327cc39137ee5043e5deb",
@@ -721,7 +721,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-24T16:31:34.621Z"
+        "checked": "2026-12-25T16:37:04.471Z"
       }
     },
     {
@@ -746,7 +746,7 @@
           "TaskList",
           "TaskUpdate"
         ],
-        "stars": 9131,
+        "stars": 9150,
         "archived": false,
         "branch": "main",
         "sha": "196a9073ab10d35bacf111f945e02c00b2c6883a",
@@ -769,7 +769,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-24T16:31:35.247Z"
+        "checked": "2026-12-25T16:37:04.930Z"
       }
     },
     {
@@ -798,7 +798,7 @@
           "TaskUpdate",
           "TaskGet"
         ],
-        "stars": 9131,
+        "stars": 9150,
         "archived": false,
         "branch": "main",
         "sha": "196a9073ab10d35bacf111f945e02c00b2c6883a",
@@ -846,7 +846,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-24T16:31:37.159Z"
+        "checked": "2026-12-25T16:37:06.266Z"
       }
     },
     {
@@ -869,7 +869,7 @@
           "Bash",
           "Task"
         ],
-        "stars": 1271,
+        "stars": 1272,
         "archived": false,
         "branch": "main",
         "sha": "6d20de492725c78e805aa0741507bb90d1982cc7",
@@ -906,7 +906,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-24T16:31:38.050Z"
+        "checked": "2026-12-25T16:37:06.919Z"
       }
     },
     {
@@ -929,7 +929,7 @@
           "Bash",
           "Task"
         ],
-        "stars": 1271,
+        "stars": 1272,
         "archived": false,
         "branch": "main",
         "sha": "3482d8dd35315adf34607f1c12bf793e14890bfe",
@@ -948,7 +948,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-24T16:31:38.505Z"
+        "checked": "2026-12-25T16:37:07.165Z"
       }
     },
     {
@@ -1013,7 +1013,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-24T16:31:39.440Z"
+        "checked": "2026-12-25T16:37:08.310Z"
       }
     },
     {
@@ -1058,7 +1058,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-24T16:31:39.790Z"
+        "checked": "2026-12-25T16:37:08.563Z"
       }
     },
     {
@@ -1075,7 +1075,7 @@
         "description": "Perform language and framework specific security best-practice reviews and suggest improvements. Trigger only when the user explicitly requests security best practices guidance, a security review/report, or secure-by-default coding help. Trigger only for supported languages (python, javascript/typescript, go). Do not trigger for general code review, debugging, or non-security tasks.",
         "license": null,
         "allowedTools": [],
-        "stars": 30760,
+        "stars": 30786,
         "archived": false,
         "branch": "main",
         "sha": "5c8f1e26803bcfaffeceef1e7accbcf7e388417a",
@@ -1102,7 +1102,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-24T16:31:40.220Z"
+        "checked": "2026-12-25T16:37:08.810Z"
       }
     },
     {
@@ -1125,7 +1125,7 @@
           "Glob",
           "Grep"
         ],
-        "stars": 9131,
+        "stars": 9150,
         "archived": false,
         "branch": "main",
         "sha": "123037ec8aed26f0d86327cc39137ee5043e5deb",
@@ -1152,7 +1152,7 @@
           "network": true,
           "review": false
         },
-        "checked": "2026-12-24T16:31:41.480Z"
+        "checked": "2026-12-25T16:37:09.609Z"
       }
     },
     {
@@ -1174,7 +1174,7 @@
           "Glob",
           "Bash"
         ],
-        "stars": 9131,
+        "stars": 9150,
         "archived": false,
         "branch": "main",
         "sha": "123037ec8aed26f0d86327cc39137ee5043e5deb",
@@ -1203,7 +1203,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-24T16:31:41.840Z"
+        "checked": "2026-12-25T16:37:09.844Z"
       }
     },
     {
@@ -1226,7 +1226,7 @@
           "Bash",
           "Task"
         ],
-        "stars": 1271,
+        "stars": 1272,
         "archived": false,
         "branch": "main",
         "sha": "b11ee5163295996fa6449c4842749811c82ac77c",
@@ -1250,7 +1250,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-24T16:31:42.129Z"
+        "checked": "2026-12-25T16:37:10.054Z"
       }
     },
     {
@@ -1296,7 +1296,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-24T16:31:42.871Z"
+        "checked": "2026-12-25T16:37:10.761Z"
       }
     },
     {
@@ -1313,7 +1313,7 @@
         "description": "Implement secure secrets management for CI/CD pipelines using Vault, AWS Secrets Manager, or native platform solutions. Use when handling sensitive credentials, rotating secrets, or securing CI/CD environments.",
         "license": "MIT",
         "allowedTools": [],
-        "stars": 44085,
+        "stars": 44108,
         "archived": false,
         "branch": "main",
         "sha": "0f73766f80b0b5eb6aa9faaa2fdf90df85a6793f",
@@ -1328,7 +1328,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-24T16:31:43.217Z"
+        "checked": "2026-12-25T16:37:11.007Z"
       }
     },
     {
@@ -1345,7 +1345,7 @@
         "description": "Azure Key Vault SDK for Python. Use for secrets, keys, and certificates management with secure storage.\nTriggers: \"key vault\", \"SecretClient\", \"KeyClient\", \"CertificateClient\", \"secrets\", \"encryption keys\".",
         "license": "MIT",
         "allowedTools": [],
-        "stars": 3369,
+        "stars": 3375,
         "archived": false,
         "branch": "main",
         "sha": "e19efc27887e5f1a6380b9135cdbdbf10648fba7",
@@ -1362,7 +1362,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-24T16:31:43.612Z"
+        "checked": "2026-12-25T16:37:11.307Z"
       }
     },
     {
@@ -1409,7 +1409,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-24T16:31:43.925Z"
+        "checked": "2026-12-25T16:37:11.555Z"
       }
     },
     {
@@ -1426,7 +1426,7 @@
         "description": "Expert knowledge for Azure Sentinel development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when configuring Sentinel data connectors, ASIM/KQL analytics, playbooks/Logic Apps, UEBA/SAP, or data lake setups, and other Azure Sentinel related development tasks. Not for Azure Defender For Cloud (use azure-defender-for-cloud), Azure Security (use azure-security), Azure External Attack Surface Management (use azure-external-attack-surface-management), Azure N",
         "license": "CC-BY-4.0",
         "allowedTools": [],
-        "stars": 844,
+        "stars": 845,
         "archived": false,
         "branch": "main",
         "sha": "245898aba94172cac5b2853283b207299ad8dd01",
@@ -1441,7 +1441,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-24T16:31:44.952Z"
+        "checked": "2026-12-25T16:37:12.382Z"
       }
     },
     {
@@ -1458,7 +1458,7 @@
         "description": "Expert knowledge for Azure Defender For Cloud development including troubleshooting, best practices, decision making, architecture & design patterns, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when securing VMs/containers, integrating SIEM via APIs/ARG, enabling multicloud plans, or exporting alerts, and other Azure Defender For Cloud related development tasks. Not for Azure Security (use azure-security), Azure Sentinel (use azure-sentinel), Azure DDoS Protection (use azure-ddos-protection), Azure Firewall (use azure-firewall).",
         "license": "CC-BY-4.0",
         "allowedTools": [],
-        "stars": 844,
+        "stars": 845,
         "archived": false,
         "branch": "main",
         "sha": "245898aba94172cac5b2853283b207299ad8dd01",
@@ -1473,7 +1473,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-24T16:31:45.407Z"
+        "checked": "2026-12-25T16:37:12.686Z"
       }
     },
     {
@@ -1490,7 +1490,7 @@
         "description": "Expert knowledge for Azure Key Vault development including troubleshooting, best practices, decision making, limits & quotas, security, configuration, integrations & coding patterns, and deployment. Use when using secrets/keys APIs, Managed HSM, private endpoints, Event Grid, or BYOK/secure key release, and other Azure Key Vault related development tasks. Not for Azure Dedicated HSM (use azure-dedicated-hsm), Azure Cloud Hsm (use azure-cloud-hsm), Azure Attestation (use azure-attestation), Azure Information Protection (use azure-information-protection).",
         "license": "CC-BY-4.0",
         "allowedTools": [],
-        "stars": 844,
+        "stars": 845,
         "archived": false,
         "branch": "main",
         "sha": "245898aba94172cac5b2853283b207299ad8dd01",
@@ -1505,7 +1505,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-24T16:31:45.806Z"
+        "checked": "2026-12-25T16:37:12.982Z"
       }
     },
     {
@@ -1522,7 +1522,7 @@
         "description": "Expert knowledge for Azure Security development including best practices, decision making, security, configuration, integrations & coding patterns, and deployment. Use when securing Azure workloads with antimalware, container SBOM/signing, TLS/certs, logging/auditing, or Key Vault/HSM, and other Azure Security related development tasks. Not for Azure Defender For Cloud (use azure-defender-for-cloud), Azure DDoS Protection (use azure-ddos-protection), Azure Firewall (use azure-firewall), Azure Web Application Firewall (use azure-web-application-firewall).",
         "license": "CC-BY-4.0",
         "allowedTools": [],
-        "stars": 844,
+        "stars": 845,
         "archived": false,
         "branch": "main",
         "sha": "245898aba94172cac5b2853283b207299ad8dd01",
@@ -1537,7 +1537,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-24T16:31:46.136Z"
+        "checked": "2026-12-25T16:37:13.282Z"
       }
     },
     {
@@ -1579,7 +1579,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-24T16:31:47.080Z"
+        "checked": "2026-12-25T16:37:13.763Z"
       }
     },
     {
@@ -1596,7 +1596,7 @@
         "description": "Create structured incident response runbooks with step-by-step procedures, escalation paths, and recovery actions. Use this skill when building a service outage runbook for a payment processing system; creating database incident procedures covering connection pool exhaustion, replication lag, and disk space alerts; onboarding new on-call engineers who need step-by-step recovery guides written for a 3 AM brain; or standardizing escalation matrices across multiple engineering teams.",
         "license": "MIT",
         "allowedTools": [],
-        "stars": 44085,
+        "stars": 44108,
         "archived": false,
         "branch": "main",
         "sha": "3276341fdc23d1a322d099e20177d70df6b2caa4",
@@ -1613,7 +1613,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-24T16:31:47.438Z"
+        "checked": "2026-12-25T16:37:14.020Z"
       }
     },
     {
@@ -1630,7 +1630,7 @@
         "description": "Designs and documents structured incident response playbooks with step-by-step procedures per incident type, decision trees, escalation criteria, RACI matrices, and SOAR platform integration, aligned to NIST SP 800-61r3 and SANS PICERL. Use when creating or maturing an IR program, documenting response runbooks for a new incident type, or designing SOAR playbooks.",
         "license": "Apache-2.0",
         "allowedTools": [],
-        "stars": 38106,
+        "stars": 38159,
         "archived": false,
         "branch": "main",
         "sha": "2fb6a9faff42977f9e64b1f0dcb97bb2a1e67267",
@@ -1648,7 +1648,7 @@
           "network": true,
           "review": false
         },
-        "checked": "2026-12-24T16:31:47.880Z"
+        "checked": "2026-12-25T16:37:14.319Z"
       }
     },
     {
@@ -1721,7 +1721,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-24T16:31:49.162Z"
+        "checked": "2026-12-25T16:37:15.238Z"
       },
       "hidden": true
     },
@@ -1746,7 +1746,7 @@
           "Write",
           "AskUserQuestion"
         ],
-        "stars": 118,
+        "stars": 119,
         "archived": false,
         "branch": "main",
         "sha": "a75734e0c66e790d22aa9f46e125685341716f4e",
@@ -1762,7 +1762,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-24T16:31:50.107Z"
+        "checked": "2026-12-25T16:37:16.054Z"
       }
     },
     {
@@ -1798,7 +1798,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-24T16:31:51.439Z"
+        "checked": "2026-12-25T16:37:17.051Z"
       }
     },
     {
@@ -1840,7 +1840,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-24T16:31:52.389Z"
+        "checked": "2026-12-25T16:37:17.845Z"
       },
       "hidden": true
     },
@@ -1905,7 +1905,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-24T16:31:53.299Z"
+        "checked": "2026-12-25T16:37:18.651Z"
       },
       "hidden": true
     },
@@ -1941,7 +1941,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-24T16:31:54.364Z"
+        "checked": "2026-12-25T16:37:19.464Z"
       }
     },
     {
@@ -2036,7 +2036,7 @@
           "network": true,
           "review": false
         },
-        "checked": "2026-12-24T16:31:56.264Z"
+        "checked": "2026-12-25T16:37:20.820Z"
       }
     },
     {
@@ -2069,7 +2069,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-24T16:31:57.319Z"
+        "checked": "2026-12-25T16:37:21.533Z"
       },
       "hidden": true
     },
@@ -2128,7 +2128,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-24T16:31:58.587Z"
+        "checked": "2026-12-25T16:37:22.395Z"
       }
     },
     {
@@ -2165,7 +2165,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-24T16:31:59.644Z"
+        "checked": "2026-12-25T16:37:23.211Z"
       },
       "hidden": true
     },
@@ -2205,7 +2205,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-24T16:32:00.866Z"
+        "checked": "2026-12-25T16:37:24.902Z"
       },
       "hidden": true
     },
@@ -2240,7 +2240,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-24T16:32:01.972Z"
+        "checked": "2026-12-25T16:37:25.730Z"
       },
       "hidden": true
     },
@@ -2287,7 +2287,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-24T16:32:03.293Z"
+        "checked": "2026-12-25T16:37:26.600Z"
       },
       "hidden": true
     },
@@ -2331,7 +2331,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-24T16:32:03.645Z"
+        "checked": "2026-12-25T16:37:26.922Z"
       },
       "hidden": true
     },
@@ -2380,7 +2380,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-24T16:32:04.151Z"
+        "checked": "2026-12-25T16:37:27.218Z"
       },
       "hidden": true
     },
@@ -2419,7 +2419,7 @@
           "assignment",
           "list:*)"
         ],
-        "stars": 583,
+        "stars": 584,
         "archived": false,
         "branch": "main",
         "sha": "e00916e62d94f0ed85934e6e151dc8fb62f43b13",
@@ -2441,7 +2441,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-24T16:32:05.408Z"
+        "checked": "2026-12-25T16:37:28.134Z"
       }
     },
     {
@@ -2473,7 +2473,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-24T16:32:06.446Z"
+        "checked": "2026-12-25T16:37:28.875Z"
       },
       "note": "Covers managed identities, service principals and federated credentials that replace client secrets.",
       "hidden": false
@@ -2510,7 +2510,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-24T16:32:07.548Z"
+        "checked": "2026-12-25T16:37:29.616Z"
       },
       "hidden": true
     },
@@ -2543,7 +2543,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-24T16:32:07.896Z"
+        "checked": "2026-12-25T16:37:29.855Z"
       },
       "note": "Covers Apple Business Manager enrollment, Platform SSO with Entra and FileVault, bridging Apple and Entra.",
       "hidden": false
@@ -2577,7 +2577,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-24T16:32:08.313Z"
+        "checked": "2026-12-25T16:37:30.108Z"
       },
       "note": "Broad Entra ID tenant, authentication methods and hybrid identity guidance that anchors the Entra content.",
       "hidden": false
@@ -2611,7 +2611,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-24T16:32:08.872Z"
+        "checked": "2026-12-25T16:37:30.387Z"
       },
       "note": "Covers Entra External ID customer identity and B2B guests, the successor to Azure AD B2C.",
       "hidden": false
@@ -2645,7 +2645,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-24T16:32:09.222Z"
+        "checked": "2026-12-25T16:37:30.626Z"
       },
       "note": "Covers lifecycle governance of AI agent and non-human identities in Entra.",
       "hidden": false
@@ -2664,7 +2664,7 @@
         "description": "Microsoft 365 / Entra ID red-team attack chain — current 2026 reality. AADSTS code reference, user enumeration vectors (with hardening status), Smart Lockout math, Conditional Access bypass options, ROPC + SAML SSO browser flow, Burp/Playwright templates. Built from authorized red-team work where ROPC spray surfaced pre-existing lockouts and CA-blocked credentials, plus real-time external attacker activity correlation. Use for any M365/Entra credential attack, password spray, user enumeration, CA-bypass exploration, or active-attacker-detection scenario.",
         "license": "MIT",
         "allowedTools": [],
-        "stars": 1510,
+        "stars": 1518,
         "archived": false,
         "branch": "main",
         "sha": "caeff98290ccb8508fde67fd7681c8d00ce8c903",
@@ -2679,7 +2679,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-24T16:32:10.221Z"
+        "checked": "2026-12-25T16:37:31.403Z"
       },
       "hidden": true
     },
@@ -2712,7 +2712,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-24T16:32:10.570Z"
+        "checked": "2026-12-25T16:37:31.660Z"
       },
       "note": "Covers risk-based sign-in and user risk policies that pair with Conditional Access.",
       "hidden": false
@@ -2746,7 +2746,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-24T16:32:10.960Z"
+        "checked": "2026-12-25T16:37:31.898Z"
       },
       "note": "Gives a baseline Conditional Access policy set and MFA enforcement design for Entra tenants.",
       "hidden": false
@@ -2780,7 +2780,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-24T16:32:11.292Z"
+        "checked": "2026-12-25T16:37:32.118Z"
       },
       "note": "Covers Entra passkey and FIDO2 key rollout, the core topic of a passkeys-focused identity site.",
       "hidden": false
@@ -2815,7 +2815,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-24T16:32:12.202Z"
+        "checked": "2026-12-25T16:37:32.914Z"
       }
     },
     {
@@ -2847,7 +2847,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-24T16:32:13.591Z"
+        "checked": "2026-12-25T16:37:34.110Z"
       }
     },
     {
@@ -2864,7 +2864,7 @@
         "description": "Okta-as-IdP red-team attack chain — tenant discovery, user enumeration (multiple vectors), authentication flow analysis (factors enumeration, push-notification fatigue, SMS bypass), password spray with lockout discipline, Okta-specific phishing primitives (kits, FastPass abuse, OIDC redirect_uri tampering), MFA enumeration, post-compromise admin API surface. Many enterprise orgs use Okta instead of (or alongside) Entra ID. Distinct endpoints, distinct rate-limiting, distinct factor flows. Use when recon shows `<tenant>.okta.com`, `<tenant>.okta-emea.com`, `<tenant>.oktapreview.com`, or autodis",
         "license": "MIT",
         "allowedTools": [],
-        "stars": 1510,
+        "stars": 1518,
         "archived": false,
         "branch": "main",
         "sha": "1fa632be6e15e5d10e175d3c3a486552b85c84d9",
@@ -2879,7 +2879,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-24T16:32:13.953Z"
+        "checked": "2026-12-25T16:37:34.395Z"
       },
       "hidden": true
     },
@@ -2912,7 +2912,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-24T16:32:14.304Z"
+        "checked": "2026-12-25T16:37:34.635Z"
       }
     },
     {
@@ -2944,7 +2944,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-24T16:32:14.627Z"
+        "checked": "2026-12-25T16:37:34.897Z"
       }
     },
     {
@@ -2976,7 +2976,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-24T16:32:14.932Z"
+        "checked": "2026-12-25T16:37:35.153Z"
       }
     },
     {
@@ -3008,7 +3008,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-24T16:32:15.275Z"
+        "checked": "2026-12-25T16:37:35.401Z"
       }
     },
     {
@@ -3040,7 +3040,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-24T16:32:15.612Z"
+        "checked": "2026-12-25T16:37:35.659Z"
       }
     },
     {
@@ -3072,7 +3072,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-24T16:32:15.928Z"
+        "checked": "2026-12-25T16:37:35.889Z"
       }
     },
     {
@@ -3104,7 +3104,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-24T16:32:16.972Z"
+        "checked": "2026-12-25T16:37:36.766Z"
       }
     },
     {
@@ -3121,7 +3121,7 @@
         "description": "WebAuthn lets users sign in with passkeys (Face ID, Touch ID, Windows Hello, security keys) instead of passwords, using public-key credentials checked by your server. Use when adding passkey or biometric login, implementing FIDO2 authentication, replacing password forms, or verifying credentials with the SimpleWebAuthn library for Node.js, py_webauthn for Python or WebAuthn4J for Java.",
         "license": "Apache-2.0",
         "allowedTools": [],
-        "stars": 246,
+        "stars": 247,
         "archived": false,
         "branch": "main",
         "sha": "33b765f0904561257112a98d21df5383a6e77113",
@@ -3137,7 +3137,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-24T16:32:17.960Z"
+        "checked": "2026-12-25T16:37:37.568Z"
       }
     },
     {
@@ -3154,7 +3154,7 @@
         "description": "Assists with implementing OAuth 2.0 and OpenID Connect for secure authentication and authorization. Use when configuring authorization flows, validating tokens, implementing PKCE for public clients, setting up social login, or building secure token handling for SPAs, mobile apps, and APIs. Trigger words: oauth, oidc, openid connect, authorization code, pkce, jwt, access token, refresh token.",
         "license": "Apache-2.0",
         "allowedTools": [],
-        "stars": 246,
+        "stars": 247,
         "archived": false,
         "branch": "main",
         "sha": "33b765f0904561257112a98d21df5383a6e77113",
@@ -3170,7 +3170,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-24T16:32:18.312Z"
+        "checked": "2026-12-25T16:37:37.904Z"
       }
     },
     {
@@ -3187,7 +3187,7 @@
         "description": "Keycloak is an open-source identity and access management server that gives applications single sign-on with OAuth 2.0, OpenID Connect and SAML 2.0. Use when a user asks to set up or self-host Keycloak, add SSO or social login, create a realm or client, connect LDAP or Active Directory, require MFA, log in to a Next.js app with Keycloak, or manage users with kcadm or the Admin REST API.",
         "license": "Apache-2.0",
         "allowedTools": [],
-        "stars": 246,
+        "stars": 247,
         "archived": false,
         "branch": "main",
         "sha": "33b765f0904561257112a98d21df5383a6e77113",
@@ -3203,7 +3203,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-24T16:32:18.712Z"
+        "checked": "2026-12-25T16:37:38.199Z"
       }
     },
     {
@@ -3235,7 +3235,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-24T16:32:19.756Z"
+        "checked": "2026-12-25T16:37:39.096Z"
       }
     },
     {
@@ -3252,7 +3252,7 @@
         "description": "'Implements passwordless authentication using Microsoft Entra ID with FIDO2 security keys, Windows Hello for Business, Microsoft Authenticator passkeys, and certificate-based authentication to eliminate password-based attacks. Use when deploying passwordless sign-in, configuring FIDO2 passkeys, enforcing phishing-resistant MFA, or setting Microsoft Entra authentication method policies.",
         "license": "Apache-2.0",
         "allowedTools": [],
-        "stars": 38106,
+        "stars": 38159,
         "archived": false,
         "branch": "main",
         "sha": "2fb6a9faff42977f9e64b1f0dcb97bb2a1e67267",
@@ -3270,7 +3270,7 @@
           "network": true,
           "review": false
         },
-        "checked": "2026-12-24T16:32:20.166Z"
+        "checked": "2026-12-25T16:37:39.422Z"
       }
     },
     {
@@ -3287,7 +3287,7 @@
         "description": "Implement SAML 2.0 Single Sign-On using Okta as the Identity Provider, covering SP-initiated and IdP-initiated flows, attribute mapping, certificate management, SHA-256 signature enforcement, and Single Logout. Use when configuring Okta SAML SSO for an application, hardening SAML certificate rotation and signing, or testing and troubleshooting SAML assertion flows with a tracer tool.",
         "license": "Apache-2.0",
         "allowedTools": [],
-        "stars": 38106,
+        "stars": 38159,
         "archived": false,
         "branch": "main",
         "sha": "2fb6a9faff42977f9e64b1f0dcb97bb2a1e67267",
@@ -3309,7 +3309,7 @@
           "network": true,
           "review": false
         },
-        "checked": "2026-12-24T16:32:20.747Z"
+        "checked": "2026-12-25T16:37:39.869Z"
       }
     },
     {
@@ -3326,7 +3326,7 @@
         "description": "Design identity governance and lifecycle (IGA) programs on platforms like SailPoint, Saviynt, or Entra ID Governance, covering joiner-mover-leaver (JML) automation, role mining, access requests, periodic recertification, and orphaned-account remediation sourced from an HR feed. Use when automating cross-system JML provisioning, remediating former-employee access, or building lifecycle processes for SOX, HIPAA, or GDPR compliance.",
         "license": "Apache-2.0",
         "allowedTools": [],
-        "stars": 38106,
+        "stars": 38159,
         "archived": false,
         "branch": "main",
         "sha": "2fb6a9faff42977f9e64b1f0dcb97bb2a1e67267",
@@ -3344,7 +3344,7 @@
           "network": true,
           "review": false
         },
-        "checked": "2026-12-24T16:32:21.244Z"
+        "checked": "2026-12-25T16:37:40.178Z"
       }
     },
     {
@@ -3361,7 +3361,7 @@
         "description": "Configure Microsoft Entra Privileged Identity Management (PIM) to convert standing privileged assignments into eligible, time-bound roles requiring justification, MFA, and approval, covering Entra roles, Azure resource roles, and PIM for Groups, plus access reviews. Use for role-assignment audits, just-in-time admin activation, or Zero Trust identity governance in Entra/Azure AD.",
         "license": "Apache-2.0",
         "allowedTools": [],
-        "stars": 38106,
+        "stars": 38159,
         "archived": false,
         "branch": "main",
         "sha": "2fb6a9faff42977f9e64b1f0dcb97bb2a1e67267",
@@ -3383,7 +3383,7 @@
           "network": true,
           "review": false
         },
-        "checked": "2026-12-24T16:32:21.779Z"
+        "checked": "2026-12-25T16:37:40.616Z"
       }
     },
     {
@@ -3400,7 +3400,7 @@
         "description": "Implement sign-in and reauthentication with AuthenticationServices and LocalAuthentication. Use when adding Sign in with Apple, passkeys, WebAuthn, OAuth with ASWebAuthenticationSession, Password AutoFill, credential revocation checks, identity-token validation, or LAContext biometric prompts.",
         "license": null,
         "allowedTools": [],
-        "stars": 1376,
+        "stars": 1379,
         "archived": false,
         "branch": "main",
         "sha": "d2e920d6c43d7bc346c963c84ae13bdcd3af6b35",
@@ -3418,7 +3418,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-24T16:32:22.736Z"
+        "checked": "2026-12-25T16:37:41.404Z"
       }
     },
     {
@@ -3464,7 +3464,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-24T16:32:23.610Z"
+        "checked": "2026-12-25T16:37:42.177Z"
       }
     },
     {
@@ -3481,7 +3481,7 @@
         "description": "Manage and secure company devices with MDM solutions — enroll macOS, Windows, iOS, and Android devices, enforce security policies, and automate software deployment. Use when setting up device management for a growing team.",
         "license": "MIT",
         "allowedTools": [],
-        "stars": 1306,
+        "stars": 1310,
         "archived": false,
         "branch": "main",
         "sha": "ba9e4895841eaf14549d924dd232c2c73483b5d6",
@@ -3496,7 +3496,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-24T16:32:24.534Z"
+        "checked": "2026-12-25T16:37:42.867Z"
       }
     },
     {
@@ -3528,7 +3528,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-24T16:32:26.272Z"
+        "checked": "2026-12-25T16:37:44.147Z"
       }
     },
     {
@@ -3570,7 +3570,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-24T16:32:27.186Z"
+        "checked": "2026-12-25T16:37:45.000Z"
       }
     },
     {
@@ -3602,7 +3602,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-24T16:32:28.154Z"
+        "checked": "2026-12-25T16:37:45.834Z"
       }
     },
     {
@@ -3634,7 +3634,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-24T16:32:29.185Z"
+        "checked": "2026-12-25T16:37:46.667Z"
       }
     },
     {
@@ -3666,7 +3666,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-24T16:32:30.337Z"
+        "checked": "2026-12-25T16:37:47.714Z"
       }
     },
     {
@@ -3713,7 +3713,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-24T16:32:31.654Z"
+        "checked": "2026-12-25T16:37:48.888Z"
       }
     },
     {
@@ -3746,7 +3746,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-24T16:32:32.758Z"
+        "checked": "2026-12-25T16:37:49.822Z"
       }
     },
     {
@@ -3779,7 +3779,7 @@
           "network": true,
           "review": false
         },
-        "checked": "2026-12-24T16:32:33.809Z"
+        "checked": "2026-12-25T16:37:50.751Z"
       }
     },
     {
@@ -3813,7 +3813,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-24T16:32:34.907Z"
+        "checked": "2026-12-25T16:37:51.610Z"
       }
     },
     {
@@ -3845,7 +3845,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-24T16:32:35.998Z"
+        "checked": "2026-12-25T16:37:52.989Z"
       }
     },
     {
@@ -3875,7 +3875,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-24T16:32:40.146Z"
+        "checked": "2026-12-25T16:37:56.855Z"
       }
     },
     {
@@ -3905,7 +3905,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-24T16:32:43.786Z"
+        "checked": "2026-12-25T16:38:00.071Z"
       }
     },
     {
@@ -3937,7 +3937,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-24T16:32:45.565Z"
+        "checked": "2026-12-25T16:38:00.926Z"
       }
     },
     {
@@ -4009,7 +4009,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-24T16:32:45.930Z"
+        "checked": "2026-12-25T16:38:01.282Z"
       }
     },
     {
@@ -4026,7 +4026,7 @@
         "description": "Audits any codebase, server, or website for quantum-vulnerable cryptography (RSA, ECDSA, ECDH, DH, Ed25519) and produces a prioritized migration plan to post-quantum cryptography (ML-KEM, ML-DSA, SLH-DSA, hybrid TLS). Use this skill whenever the user mentions post-quantum, PQC, quantum-safe, quantum-resistant, Kyber, Dilithium, ML-KEM, ML-DSA, \"harvest now decrypt later\", migrating off RSA, crypto agility, or asks whether their app, API, website, TLS setup, JWTs, SSH keys, or code signing are safe from quantum computers, even if they don't say \"audit\" or \"migration\". Do not use for symmetric-o",
         "license": "MIT",
         "allowedTools": [],
-        "stars": 35,
+        "stars": 37,
         "archived": false,
         "branch": "main",
         "sha": "9b00071033054513eb6e6eed66a5424707eb48a5",
@@ -4085,7 +4085,7 @@
           "network": true,
           "review": false
         },
-        "checked": "2026-12-24T16:32:47.722Z"
+        "checked": "2026-12-25T16:38:02.982Z"
       }
     },
     {
@@ -4129,7 +4129,7 @@
           "network": true,
           "review": false
         },
-        "checked": "2026-12-24T16:32:49.697Z"
+        "checked": "2026-12-25T16:38:04.573Z"
       }
     },
     {
@@ -4159,7 +4159,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-24T16:32:51.016Z"
+        "checked": "2026-12-25T16:38:05.838Z"
       }
     },
     {
@@ -4195,7 +4195,7 @@
           "network": false,
           "review": true
         },
-        "checked": "2026-12-24T16:32:52.006Z"
+        "checked": "2026-12-25T16:38:06.685Z"
       }
     },
     {
@@ -4229,7 +4229,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-24T16:32:54.581Z"
+        "checked": "2026-12-25T16:38:08.998Z"
       }
     },
     {
@@ -4270,7 +4270,7 @@
           "network": true,
           "review": false
         },
-        "checked": "2026-12-24T16:32:55.782Z"
+        "checked": "2026-12-25T16:38:10.135Z"
       }
     },
     {
@@ -4311,7 +4311,7 @@
           "network": true,
           "review": false
         },
-        "checked": "2026-12-24T16:32:56.251Z"
+        "checked": "2026-12-25T16:38:10.727Z"
       }
     },
     {
@@ -4349,7 +4349,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-24T16:32:57.378Z"
+        "checked": "2026-12-25T16:38:11.585Z"
       }
     },
     {
@@ -4395,7 +4395,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-24T16:32:57.758Z"
+        "checked": "2026-12-25T16:38:11.849Z"
       }
     },
     {
@@ -4427,7 +4427,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-24T16:32:58.970Z"
+        "checked": "2026-12-25T16:38:12.805Z"
       }
     },
     {
@@ -4459,7 +4459,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-24T16:32:59.353Z"
+        "checked": "2026-12-25T16:38:13.099Z"
       }
     },
     {
@@ -4491,7 +4491,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-24T16:32:59.686Z"
+        "checked": "2026-12-25T16:38:13.348Z"
       }
     },
     {
@@ -4523,7 +4523,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-24T16:33:00.084Z"
+        "checked": "2026-12-25T16:38:13.623Z"
       }
     },
     {
@@ -4555,7 +4555,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-24T16:33:00.437Z"
+        "checked": "2026-12-25T16:38:13.854Z"
       }
     },
     {
@@ -4587,7 +4587,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-24T16:33:00.817Z"
+        "checked": "2026-12-25T16:38:14.125Z"
       }
     },
     {
@@ -4617,7 +4617,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-24T16:33:03.321Z"
+        "checked": "2026-12-25T16:38:16.591Z"
       }
     },
     {
@@ -4656,7 +4656,7 @@
           "network": true,
           "review": false
         },
-        "checked": "2026-12-24T16:33:03.721Z"
+        "checked": "2026-12-25T16:38:16.828Z"
       }
     },
     {
@@ -4688,7 +4688,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-24T16:33:04.094Z"
+        "checked": "2026-12-25T16:38:17.114Z"
       }
     },
     {
@@ -4720,7 +4720,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-24T16:33:04.444Z"
+        "checked": "2026-12-25T16:38:17.343Z"
       }
     },
     {
@@ -4752,7 +4752,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-24T16:33:04.867Z"
+        "checked": "2026-12-25T16:38:17.596Z"
       }
     },
     {
@@ -4786,7 +4786,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-24T16:33:05.257Z"
+        "checked": "2026-12-25T16:38:17.853Z"
       }
     },
     {
@@ -4823,7 +4823,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-24T16:33:05.590Z"
+        "checked": "2026-12-25T16:38:18.124Z"
       }
     },
     {
@@ -4891,7 +4891,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-24T16:33:05.934Z"
+        "checked": "2026-12-25T16:38:18.406Z"
       }
     },
     {
@@ -4923,7 +4923,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-24T16:33:06.996Z"
+        "checked": "2026-12-25T16:38:19.225Z"
       }
     },
     {
@@ -4955,7 +4955,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-24T16:33:07.325Z"
+        "checked": "2026-12-25T16:38:19.470Z"
       }
     },
     {
@@ -4987,7 +4987,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-24T16:33:08.551Z"
+        "checked": "2026-12-25T16:38:20.424Z"
       }
     },
     {
@@ -5004,7 +5004,7 @@
         "description": "Hunting skill for OAuth 2.0 / 2.1, OpenID Connect (OIDC), SAML SSO, and JWT authentication. Built from 365 public OAuth/SSO bug bounty reports across HackerOne, GitHub Security Advisories, PortSwigger Research, GitHub Security Lab, Detectify, Doyensec, Salt Labs, Semperis, Obsidian Security, Trace37 plus 2024-2026 meta verified against NVD — ruby-saml parser differentials (CVE-2025-25291/25292, GHSL-2024-329/330), Authentik regex redirect_uri (CVE-2024-52289), workers-oauth-provider PKCE downgrade and redirect_uri (CVE-2025-4143/4144), Entra ID actor token cross-tenant impersonation (CVE-2025-",
         "license": null,
         "allowedTools": [],
-        "stars": 1469,
+        "stars": 1471,
         "archived": false,
         "branch": "main",
         "sha": "63787a43c8df05a5ff83882adfc4161981a1e5d4",
@@ -5019,7 +5019,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-24T16:33:09.480Z"
+        "checked": "2026-12-25T16:38:21.213Z"
       }
     },
     {
@@ -5036,7 +5036,7 @@
         "description": "Set up and manage SSO, SCIM provisioning, and MFA for startup teams using Google Workspace, Okta, or Azure AD. Use when centralizing authentication, onboarding SSO, or meeting compliance requirements.",
         "license": "MIT",
         "allowedTools": [],
-        "stars": 1306,
+        "stars": 1310,
         "archived": false,
         "branch": "main",
         "sha": "ba9e4895841eaf14549d924dd232c2c73483b5d6",
@@ -5051,7 +5051,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-24T16:33:10.368Z"
+        "checked": "2026-12-25T16:38:21.980Z"
       }
     },
     {
@@ -5083,7 +5083,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-24T16:33:10.734Z"
+        "checked": "2026-12-25T16:38:22.255Z"
       }
     },
     {
@@ -5106,7 +5106,7 @@
           "WebSearch",
           "WebFetch"
         ],
-        "stars": 583,
+        "stars": 584,
         "archived": false,
         "branch": "main",
         "sha": "903b8462249d273e449fa79802543be4ece8e199",
@@ -5122,7 +5122,7 @@
           "network": true,
           "review": false
         },
-        "checked": "2026-12-24T16:33:11.116Z"
+        "checked": "2026-12-25T16:38:23.001Z"
       }
     },
     {
@@ -5154,7 +5154,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-24T16:33:11.488Z"
+        "checked": "2026-12-25T16:38:23.234Z"
       }
     },
     {
@@ -5186,7 +5186,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-24T16:33:12.463Z"
+        "checked": "2026-12-25T16:38:23.994Z"
       }
     },
     {
@@ -5218,7 +5218,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-24T16:33:13.687Z"
+        "checked": "2026-12-25T16:38:24.810Z"
       }
     },
     {
@@ -5255,7 +5255,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-24T16:33:14.071Z"
+        "checked": "2026-12-25T16:38:25.075Z"
       }
     },
     {
@@ -5287,7 +5287,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-24T16:33:14.458Z"
+        "checked": "2026-12-25T16:38:25.352Z"
       }
     },
     {
@@ -5319,7 +5319,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-24T16:33:14.923Z"
+        "checked": "2026-12-25T16:38:25.579Z"
       }
     },
     {
@@ -5351,7 +5351,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-24T16:33:15.306Z"
+        "checked": "2026-12-25T16:38:25.803Z"
       }
     },
     {
@@ -5383,7 +5383,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-24T16:33:15.651Z"
+        "checked": "2026-12-25T16:38:26.072Z"
       }
     },
     {
@@ -5415,7 +5415,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-24T16:33:16.002Z"
+        "checked": "2026-12-25T16:38:26.298Z"
       }
     },
     {
@@ -5445,7 +5445,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-24T16:33:18.960Z"
+        "checked": "2026-12-25T16:38:28.909Z"
       }
     },
     {
@@ -5477,7 +5477,7 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-24T16:33:19.323Z"
+        "checked": "2026-12-25T16:38:29.146Z"
       }
     },
     {
@@ -5542,7 +5542,7 @@
           "network": true,
           "review": true
         },
-        "checked": "2026-12-24T16:35:44.365Z"
+        "checked": "2026-12-25T16:38:31.064Z"
       }
     },
     {
@@ -5578,7 +5578,179 @@
           "network": false,
           "review": false
         },
-        "checked": "2026-12-24T16:35:19.956Z"
+        "checked": "2026-12-25T16:38:31.349Z"
+      }
+    },
+    {
+      "id": "Mindrally/skills/security-devsecops",
+      "repo": "Mindrally/skills",
+      "path": "security-devsecops",
+      "category": "identity",
+      "source": "discovered",
+      "added": "2026-12-25",
+      "reviewed": false,
+      "score": 12,
+      "meta": {
+        "name": "security-devsecops",
+        "description": "DevSecOps, secure software development lifecycle (SSDLC), and application security (AppSec) practices covering secret handling, input validation, dependency hygiene, authentication/authorization, and CI/CD security tooling (SAST, SCA, DAST, secret scanning, IaC scanning). Use when writing code that handles credentials, user input, database queries, or authentication, when setting up a CI/CD pipeline, or when reviewing code or infrastructure for security issues.",
+        "license": "Apache-2.0",
+        "allowedTools": [],
+        "stars": 338,
+        "archived": false,
+        "branch": "main",
+        "sha": "7682ca77710e0971eab4e0ae5dddfa281aea0ba5",
+        "updated": "2026-10-08T23:37:42Z",
+        "files": [
+          "SKILL.md"
+        ],
+        "flags": {
+          "scripts": false,
+          "shell": false,
+          "writes": false,
+          "network": false,
+          "review": false
+        },
+        "checked": "2026-12-25T16:40:16.699Z"
+      }
+    },
+    {
+      "id": "geekatron/jerry/skills/eng-team",
+      "repo": "geekatron/jerry",
+      "path": "skills/eng-team",
+      "category": "appsec",
+      "source": "discovered",
+      "added": "2026-12-25",
+      "reviewed": false,
+      "score": 8,
+      "meta": {
+        "name": "eng-team",
+        "description": "Secure engineering team skill providing methodology guidance for building security-hardened software. Invoked when users request system design, implementation, code review, testing, CI/CD security, or incident response with security considerations. Routes to 10 specialized agents covering architecture through post-deployment. Integrates NIST SSDF governance, Microsoft SDL phases, OWASP ASVS verification, SLSA supply chain integrity, and DevSecOps automation patterns.",
+        "license": null,
+        "allowedTools": [
+          "Read",
+          "Write",
+          "Edit",
+          "Glob",
+          "Grep",
+          "Bash",
+          "WebSearch",
+          "WebFetch",
+          "mcp__context7__resolve-library-id",
+          "mcp__context7__query-docs"
+        ],
+        "stars": 38,
+        "archived": false,
+        "branch": "main",
+        "sha": "028f5294d95feeeb51de01e5f3ea7895e6151a7c",
+        "updated": "2026-08-06T01:11:34Z",
+        "files": [
+          "SKILL.md",
+          "adversary-integration.md",
+          "agents/eng-architect.governance.yaml",
+          "agents/eng-architect.md",
+          "agents/eng-backend.governance.yaml",
+          "agents/eng-backend.md",
+          "agents/eng-devsecops.governance.yaml",
+          "agents/eng-devsecops.md",
+          "agents/eng-frontend.governance.yaml",
+          "agents/eng-frontend.md",
+          "agents/eng-incident.governance.yaml",
+          "agents/eng-incident.md",
+          "agents/eng-infra.governance.yaml",
+          "agents/eng-infra.md",
+          "agents/eng-lead.governance.yaml",
+          "agents/eng-lead.md",
+          "agents/eng-qa.governance.yaml",
+          "agents/eng-qa.md",
+          "agents/eng-reviewer.governance.yaml",
+          "agents/eng-reviewer.md",
+          "agents/eng-security.governance.yaml",
+          "agents/eng-security.md",
+          "composition/eng-architect.agent.yaml",
+          "composition/eng-architect.prompt.md",
+          "composition/eng-backend.agent.yaml",
+          "composition/eng-backend.prompt.md",
+          "composition/eng-devsecops.agent.yaml",
+          "composition/eng-devsecops.prompt.md",
+          "composition/eng-frontend.agent.yaml",
+          "composition/eng-frontend.prompt.md",
+          "composition/eng-incident.agent.yaml",
+          "composition/eng-incident.prompt.md",
+          "composition/eng-infra.agent.yaml",
+          "composition/eng-infra.prompt.md",
+          "composition/eng-lead.agent.yaml",
+          "composition/eng-lead.prompt.md",
+          "composition/eng-qa.agent.yaml",
+          "composition/eng-qa.prompt.md",
+          "composition/eng-reviewer.agent.yaml",
+          "composition/eng-reviewer.prompt.md",
+          "composition/eng-security.agent.yaml",
+          "composition/eng-security.prompt.md",
+          "templates/code-review-security-checklist.md",
+          "templates/engagement-playbook.md",
+          "templates/secure-design-review.md",
+          "templates/security-test-plan.md",
+          "templates/threat-model.md"
+        ],
+        "flags": {
+          "scripts": false,
+          "shell": true,
+          "writes": true,
+          "network": true,
+          "review": false
+        },
+        "checked": "2026-12-25T16:40:38.374Z"
+      }
+    },
+    {
+      "id": "modbender/skill-library-mcp/data/clawdstrike",
+      "repo": "modbender/skill-library-mcp",
+      "path": "data/clawdstrike",
+      "category": "appsec",
+      "source": "discovered",
+      "added": "2026-12-25",
+      "reviewed": false,
+      "score": 6,
+      "meta": {
+        "name": "ClawdStrike",
+        "description": "Security audit and threat model for OpenClaw gateway hosts. Use to verify OpenClaw configuration, exposure, skills/plugins, filesystem hygiene, and to produce an OK/VULNERABLE report with evidence and fixes.",
+        "license": "MIT",
+        "allowedTools": [],
+        "stars": 24,
+        "archived": false,
+        "branch": "main",
+        "sha": "613e443422aa995c562ac5d8053f8504db66fa2f",
+        "updated": "2026-03-06T18:33:57Z",
+        "files": [
+          "SKILL.md",
+          "references/canvas-browser.md",
+          "references/channels.md",
+          "references/config-keys.md",
+          "references/discovery.md",
+          "references/evidence-template.md",
+          "references/filesystem.md",
+          "references/gateway.md",
+          "references/network.md",
+          "references/redaction.md",
+          "references/report-format.md",
+          "references/required-checks.md",
+          "references/supply-chain.md",
+          "references/threat-model.md",
+          "references/tools.md",
+          "references/verified-allowlist.md",
+          "references/version-risk.md",
+          "scripts/collect_verified.sh",
+          "scripts/config_summary.py",
+          "scripts/redact_helpers.sh"
+        ],
+        "flags": {
+          "scripts": true,
+          "shell": false,
+          "writes": false,
+          "network": true,
+          "review": false
+        },
+        "checked": "2026-12-25T16:40:36.175Z"
       }
     }
   ],
